@@ -462,7 +462,12 @@
       "a": "tap-215286-hiromi-wajima",
       "aName": "Hiromi Wajima",
       "b": "tap-288712-mohammad-siasaranikojouri",
-      "bName": "Mohammed Siasarani"
+      "bName": "Mohammed Siasarani",
+      "odds": {
+       "a": 105,
+       "b": -138,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -472,7 +477,12 @@
       "a": "tap-118882-koha-minowa",
       "aName": "Hiroba Minowa",
       "b": "tap-133942-fbio-henrique-the-giant",
-      "bName": "Fábio Henrique"
+      "bName": "Fábio Henrique",
+      "odds": {
+       "a": -163,
+       "b": 120,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -492,7 +502,12 @@
       "a": "tap-245260-ryuya-okuwaki",
       "aName": "Ryuya Okuwaki",
       "b": "tap-246019-thongpoon-phetphortoraor",
-      "bName": "Thongpoon Petchportoror"
+      "bName": "Thongpoon Petchportoror",
+      "odds": {
+       "a": -450,
+       "b": 300,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -502,7 +517,12 @@
       "a": "tap-495939-taiga-orii",
       "aName": "Taiga Orii",
       "b": "tap-418453-ryo-hirayama",
-      "bName": "Ryo Hirayama"
+      "bName": "Ryo Hirayama",
+      "odds": {
+       "a": -250,
+       "b": 175,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -512,7 +532,12 @@
       "a": "tap-205288-taiju-shiratori",
       "aName": "Taiju Shiratori",
       "b": "tap-211874-shota-tezuka",
-      "bName": "Shota Tezuka"
+      "bName": "Shota Tezuka",
+      "odds": {
+       "a": -200,
+       "b": 150,
+       "books": 1
+      }
      }
     ],
     "note": "Partially announced card (7 bouts confirmed on Tapology); remaining bouts TBA."
@@ -523,7 +548,13 @@
      "label": "Card start per Tapology (unofficial; may be prelims)",
      "startUTC": "2026-12-02T08:30:00Z"
     }
-   ]
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/one-championship-4479",
+    "asOf": "2026-11-29 14:10 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
   },
   {
    "name": "ONE Friday Fights 181",
@@ -727,9 +758,9 @@
       "b": "tap-81129-yaroslav-amosov",
       "bName": "Yaroslav Amosov",
       "odds": {
-       "a": -182,
-       "b": 147,
-       "books": 6
+       "a": -178,
+       "b": 145,
+       "books": 7
       }
      },
      {
@@ -742,9 +773,9 @@
       "b": "tap-143542-islam-dultakov",
       "bName": "Islam Dulatov",
       "odds": {
-       "a": 145,
-       "b": -177,
-       "books": 6
+       "a": 148,
+       "b": -183,
+       "books": 7
       }
      },
      {
@@ -757,9 +788,9 @@
       "b": "tap-219695-magomed-tuchalov",
       "bName": "Magomed Tuchalov",
       "odds": {
-       "a": 146,
-       "b": -175,
-       "books": 5
+       "a": 148,
+       "b": -181,
+       "books": 6
       }
      },
      {
@@ -773,8 +804,8 @@
       "bName": "Akbar Abdullaev",
       "odds": {
        "a": 230,
-       "b": -307,
-       "books": 6
+       "b": -305,
+       "books": 7
       }
      },
      {
@@ -787,9 +818,9 @@
       "b": "tap-181550-mario-pinto",
       "bName": "Mario Pinto",
       "odds": {
-       "a": 257,
-       "b": -347,
-       "books": 6
+       "a": 255,
+       "b": -345,
+       "books": 7
       }
      },
      {
@@ -802,9 +833,9 @@
       "b": "tap-55253-bruno-gustavo-aparecido-da-silva-bulldog",
       "bName": "Bruno Silva",
       "odds": {
-       "a": -143,
-       "b": 114,
-       "books": 6
+       "a": -148,
+       "b": 113,
+       "books": 7
       }
      },
      {
@@ -817,9 +848,9 @@
       "b": "tap-321755-modestino-rodrigues-the-slenderman",
       "bName": "Modestino Rodrigues",
       "odds": {
-       "a": -149,
-       "b": 118,
-       "books": 6
+       "a": -143,
+       "b": 116,
+       "books": 7
       }
      },
      {
@@ -832,9 +863,9 @@
       "b": "tap-128530-hecher-sosa",
       "bName": "Hecher Sosa",
       "odds": {
-       "a": -177,
+       "a": -180,
        "b": 143,
-       "books": 6
+       "books": 7
       }
      },
      {
@@ -849,7 +880,7 @@
       "odds": {
        "a": -127,
        "b": 102,
-       "books": 5
+       "books": 6
       }
      },
      {
@@ -862,9 +893,9 @@
       "b": "tap-165750-marco-tulio-silva",
       "bName": "Marco Tulio",
       "odds": {
-       "a": 141,
-       "b": -179,
-       "books": 6
+       "a": 140,
+       "b": -180,
+       "books": 7
       }
      },
      {
@@ -877,9 +908,9 @@
       "b": "tap-288273-pavel-andrusca",
       "bName": "Pavel Andrusca",
       "odds": {
-       "a": 104,
-       "b": -124,
-       "books": 6
+       "a": 114,
+       "b": -141,
+       "books": 7
       }
      }
     ],
@@ -899,7 +930,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
-    "asOf": "2026-11-27 14:20 UTC",
+    "asOf": "2026-11-29 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1644,7 +1675,7 @@
       "odds": {
        "a": -155,
        "b": 123,
-       "books": 5
+       "books": 7
       }
      },
      {
@@ -1659,7 +1690,7 @@
       "odds": {
        "a": -200,
        "b": 160,
-       "books": 5
+       "books": 7
       }
      },
      {
@@ -1759,7 +1790,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-335-4394",
-    "asOf": "2026-11-27 14:20 UTC",
+    "asOf": "2026-11-29 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    },
    "times": [

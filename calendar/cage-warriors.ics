@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cage-warriors-211-bellandi-vs-pereira@getcagetime.com
-DTSTAMP:20261117T000000Z
-LAST-MODIFIED:20261117T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:Cage Warriors 211: Bellandi vs. Pereira
@@ -41,8 +41,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-212-spanish-showcase@getcagetime.com
-DTSTAMP:20261117T000000Z
-LAST-MODIFIED:20261117T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T230000Z
 SUMMARY:Cage Warriors 212: Spanish Showcase
@@ -71,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-213-london@getcagetime.com
-DTSTAMP:20261117T000000Z
-LAST-MODIFIED:20261117T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:Cage Warriors 213: London (Countdown on official event page (likely
@@ -101,30 +101,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-214-unplugged@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Cage Warriors 214: Unplugged (Countdown on official event page (lik
  ely prelims\; main card time not yet published))
 LOCATION:BEC Arena\, Manchester\, England
-DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
- card time not yet published): Fri Nov 27 3:00 PM EST (20:00 UTC)\nMain car
- d time not published yet\; this entry starts at the earliest listed time.\
- n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Figh
- t Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fi
- ght Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Figh
- t Pass\n\nFIGHT CARD\n— Main card —\nTanio Pagliariccio vs. Igor Wojta
- s (Flyweight)\nElsa Cerezo vs. Chloe Crozier (Women's Flyweight)\nChasen B
- lair vs. Nathan Jones (Welterweight)\nJordan O'Neill vs. Christopher Bajo 
- (Welterweight)\nAlexander Lööf vs. Oscar Ownsworth (Featherweight)\nJord
- an Molinari vs. Mariano Neto (Flyweight)\nVictor Yeo vs. Charlie Boulton (
- Featherweight)\nMohamed El Karchouh vs. Kevin Kehoe (Catchweight (150 lb))
- \nNathanael Woods vs. Angelo Terenzio (Flyweight)\nCraig Rawlins vs. Graha
- m Sheehan (Middleweight)\nMichael Pagani vs. Yusuf Ali-Taleb (Welterweight
- )\n\nEvent page: https://getcagetime.com/events/cage-warriors-214-unplugge
- d/\nTimes and broadcasters can change\; check the event page. From CageTim
- e (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-214-unpl
+ ugged/\nMain event: Tanio Pagliariccio def. Igor Wojtas by Decision (R3 5:
+ 00)\n\nTIMES\nCountdown on official event page (likely prelims\; main card
+  time not yet published): Fri Nov 27 3:00 PM EST (20:00 UTC)\nMain card ti
+ me not published yet\; this entry starts at the earliest listed time.\n\nW
+ HERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight Pa
+ ss\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fight 
+ Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight Pa
+ ss\n\nFIGHT CARD\n— Main card —\nTanio Pagliariccio vs. Igor Wojtas (F
+ lyweight)\nElsa Cerezo vs. Chloe Crozier (Women's Flyweight)\nChasen Blair
+  vs. Nathan Jones (Welterweight)\nJordan O'Neill vs. Christopher Bajo (Wel
+ terweight)\nAlexander Lööf vs. Oscar Ownsworth (Featherweight)\nJordan M
+ olinari vs. Mariano Neto (Flyweight)\nVictor Yeo vs. Charlie Boulton (Feat
+ herweight)\nMohamed El Karchouh vs. Kevin Kehoe (Catchweight (150 lb))\nNa
+ thanael Woods vs. Angelo Terenzio (Flyweight)\nCraig Rawlins vs. Graham Sh
+ eehan (Middleweight)\nMichael Pagani vs. Yusuf Ali-Taleb (Welterweight)\n\
+ nEvent page: https://getcagetime.com/events/cage-warriors-214-unplugged/\n
+ Times and broadcasters can change\; check the event page. From CageTime (g
+ etcagetime.com).
 URL:https://getcagetime.com/events/cage-warriors-214-unplugged/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
@@ -132,32 +134,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-215-davies-vs-vucenic@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261128T173000Z
 DTEND:20261128T203000Z
 SUMMARY:Cage Warriors 215: Davies vs. Vucenic (Countdown on official event 
  page (likely prelims\; main card time not yet published))
 LOCATION:BEC Arena\, Manchester\, England
-DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
- card time not yet published): Sat Nov 28 12:30 PM EST (17:30 UTC)\nMain ca
- rd time not published yet\; this entry starts at the earliest listed time.
- \n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fig
- ht Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC F
- ight Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fig
- ht Pass\n\nFIGHT CARD\n— Main card —\nIeuan Davies vs. Jordan Vucenic 
- (Lightweight)\nConnor Wilson vs. Davi Santos (Flyweight)\nOmiel Brown vs. 
- Konstantinos Ntelis (Lightweight)\nJoe Fields vs. Samir Faiddine (Flyweigh
- t)\nJack McCloughlin vs. Jack Corr (Bantamweight)\nBranden Guest vs. Owen 
- Cartridge (Light Heavyweight)\nShay Ingram vs. Steffen Rossevatn (Welterwe
- ight)\nNathan Fletcher vs. Anderson Soares (Bantamweight)\nSheldon Ryan vs
- . Gary Rooney (Flyweight)\nCharlie Dando vs. Jordan Walters (Featherweight
- )\nAdam Cullen vs. Jefferson André (Lightweight)\nEmile Vujakovic vs. Mar
- io Mingaj (Middleweight)\nTeddy Stringer vs. Stefano Catacoli (Lightweight
- )\nJack Humphries vs. João Antônio (Catchweight (140 lb))\n\nEvent page:
-  https://getcagetime.com/events/cage-warriors-215-davies-vs-vucenic/\nTime
- s and broadcasters can change\; check the event page. From CageTime (getca
- getime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-215-davi
+ es-vs-vucenic/\nMain event: Jordan Vucenic def. Ieuan Davies by KO/TKO (R1
+  0:53)\n\nTIMES\nCountdown on official event page (likely prelims\; main c
+ ard time not yet published): Sat Nov 28 12:30 PM EST (17:30 UTC)\nMain car
+ d time not published yet\; this entry starts at the earliest listed time.\
+ n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Figh
+ t Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fi
+ ght Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Figh
+ t Pass\n\nFIGHT CARD\n— Main card —\nIeuan Davies vs. Jordan Vucenic (
+ Lightweight)\nConnor Wilson vs. Davi Santos (Flyweight)\nOmiel Brown vs. K
+ onstantinos Ntelis (Lightweight)\nJoe Fields vs. Samir Faiddine (Flyweight
+ )\nJack McCloughlin vs. Jack Corr (Bantamweight)\nBranden Guest vs. Owen C
+ artridge (Light Heavyweight)\nShay Ingram vs. Steffen Rossevatn (Welterwei
+ ght)\nNathan Fletcher vs. Anderson Soares (Bantamweight)\nSheldon Ryan vs.
+  Gary Rooney (Flyweight)\nCharlie Dando vs. Jordan Walters (Featherweight)
+ \nAdam Cullen vs. Jefferson André (Lightweight)\nEmile Vujakovic vs. Mari
+ o Mingaj (Middleweight)\nTeddy Stringer vs. Stefano Catacoli (Lightweight)
+ \nJack Humphries vs. João Antônio (Catchweight (140 lb))\n\nEvent page: 
+ https://getcagetime.com/events/cage-warriors-215-davies-vs-vucenic/\nTimes
+  and broadcasters can change\; check the event page. From CageTime (getcag
+ etime.com).
 URL:https://getcagetime.com/events/cage-warriors-215-davies-vs-vucenic/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
@@ -165,8 +169,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-216-newcastle@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261205T183000Z
 DTEND:20261205T213000Z
 SUMMARY:Cage Warriors 216: Newcastle (Countdown on official event page (lik

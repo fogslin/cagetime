@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:xtb-ksw-123-bartosinski-vs-lopaczyk@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:XTB KSW 123: Mircea vs. Held
@@ -41,28 +41,53 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ksw-124-pawlak-vs-kuberski@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
-SUMMARY:KSW 124: Pawlak vs. Kuberski (Card start per Tapology (unofficial\;
-  may be prelims))
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:KSW 124: Pawlak vs. Kuberski (Event start per official KSW page (19
+ :00 Warsaw\; main-card time not separately published))
 LOCATION:PreZero Arena\, Gliwice\, Poland
-DESCRIPTION:TIMES\nCard start per Tapology (unofficial\; may be prelims): S
- at Dec 19 12:00 PM EST (17:00 UTC)\nMain card time not published yet\; thi
- s entry starts at the earliest listed time.\n\nWHERE TO WATCH\nUnited Stat
- es: KSW TV (PPV)\nUnited Kingdom: KSW TV (PPV)\nCanada: KSW TV (PPV)\nAust
- ralia: KSW TV (PPV)\nIreland: KSW TV (PPV)\nIndia: KSW TV (PPV)\nGermany: 
- KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\nFIGHT CARD\n— Main card —\nPawe
- ł Pawlak vs. Piotr Kuberski (Middleweight)\nPatryk Kaczmarczyk vs. Josef 
- Štummer (Featherweight)\nŠtefan Vojčák vs. Artur Szpilka (Heavyweight
- )\nRafał Haratyk vs. Andi Vrtačić (Middleweight)\nAdam Soldaev vs. Hugo
-  Deux (Lightweight)\nDawid Kuczmarski vs. Adam Niedźwiedź (Welterweight)
- \nOleksiy Polischuck vs. Souheil Kaouchen (Featherweight)\nKacper Sochacki
-  vs. Aleksander Winiarski (Light Heavyweight)\n\nEvent page: https://getca
- getime.com/events/ksw-124-pawlak-vs-kuberski/\nTimes and broadcasters can 
- change\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
+ ard time not separately published): Sat Dec 19 1:00 PM EST (18:00 UTC)\nMa
+ in card time not published yet\; this entry starts at the earliest listed 
+ time.\n\nWHERE TO WATCH\nUnited States: KSW TV (PPV)\nUnited Kingdom: KSW 
+ TV (PPV)\nCanada: KSW TV (PPV)\nAustralia: KSW TV (PPV)\nIreland: KSW TV (
+ PPV)\nIndia: KSW TV (PPV)\nGermany: KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\n
+ FIGHT CARD\n— Main card —\nPaweł Pawlak vs. Piotr Kuberski (Middlewei
+ ght)\nPatryk Kaczmarczyk vs. Josef Štummer (Featherweight)\nŠtefan Voj
+ čák vs. Artur Szpilka (Heavyweight)\nRafał Haratyk vs. Andi Vrtačić (
+ Middleweight)\nAdam Soldaev vs. Hugo Deux (Lightweight)\nDawid Kuczmarski 
+ vs. Adam Niedźwiedź (Welterweight)\nOleksiy Polischuck vs. Souheil Kaouc
+ hen (Featherweight)\nKacper Sochacki vs. Aleksander Winiarski (Light Heavy
+ weight)\n\nEvent page: https://getcagetime.com/events/ksw-124-pawlak-vs-ku
+ berski/\nTimes and broadcasters can change\; check the event page. From Ca
+ geTime (getcagetime.com).
 URL:https://getcagetime.com/events/ksw-124-pawlak-vs-kuberski/
+CATEGORIES:KSW,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ksw-125-lesko-vs-rozanski@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T210000Z
+SUMMARY:XTB KSW 125: Leśko vs. Różański (Event start per official KSW p
+ age (19:00 Warsaw\; main-card time not separately published))
+LOCATION:ATM Studio\, Warszawa\, Poland
+DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
+ ard time not separately published): Sat Jan 23 1:00 PM EST (18:00 UTC)\nMa
+ in card time not published yet\; this entry starts at the earliest listed 
+ time.\n\nWHERE TO WATCH\nUnited States: KSW TV (PPV)\nUnited Kingdom: KSW 
+ TV (PPV)\nCanada: KSW TV (PPV)\nAustralia: KSW TV (PPV)\nIreland: KSW TV (
+ PPV)\nIndia: KSW TV (PPV)\nGermany: KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\n
+ FIGHT CARD\n— Main card —\nBartosz Leśko vs. Maciej Różański\n\nEv
+ ent page: https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/\nTimes
+  and broadcasters can change\; check the event page. From CageTime (getcag
+ etime.com).
+URL:https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/
 CATEGORIES:KSW,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

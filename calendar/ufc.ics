@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ufc-fight-night-buckley-vs-malott@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261018T000000Z
 DTEND:20261018T030000Z
 SUMMARY:UFC Fight Night: Buckley vs. Malott
@@ -42,8 +42,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-333-volkanovski-vs-evloev@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261024T180000Z
 DTEND:20261024T210000Z
 SUMMARY:UFC 333: Volkanovski vs. Evloev
@@ -76,8 +76,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-moicano-vs-nolan@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261101T000000Z
 DTEND:20261101T030000Z
 SUMMARY:UFC Fight Night: Moicano vs. Nolan
@@ -107,8 +107,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261108T010000Z
 DTEND:20261108T040000Z
 SUMMARY:UFC Fight Night: Cortes-Acosta vs. Walker
@@ -140,8 +140,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-334-gane-vs-hokit@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261115T020000Z
 DTEND:20261115T050000Z
 SUMMARY:UFC 334: Gane vs. Hokit
@@ -174,8 +174,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-prochazka-vs-stirling@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:UFC Fight Night: Procházka vs. Stirling
@@ -205,8 +205,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-riyadh@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Riyadh: Adesanya vs. Magomedov
@@ -218,13 +218,13 @@ DESCRIPTION:TIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card:
  \nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsra
  el Adesanya vs. Shara Magomedov (Middleweight)\nIan Machado Garry vs. Yaro
  slav Amosov (Welterweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight
- )\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweight)\nMairon Santos vs
- . Akbar Abdullaev (Lightweight)\nSerghei Spivac vs. Mario Pinto (Heavyweig
- ht)\n— Prelims —\nJafel Filho vs. Bruno Silva (Flyweight)\nMatthieu Du
- clos vs. Modestino Rodrigues (Middleweight)\nAbdul Hussein vs. Hecher Sosa
-  (Bantamweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)
- \nJun Yong Park vs. Marco Tulio (Middleweight)\nMahammadali Osmanli vs. Pa
- vel Andrusca (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
+ )\nSerghei Spivac vs. Mario Pinto (Heavyweight)\nMairon Santos vs. Akbar A
+ bdullaev (Lightweight)\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweig
+ ht)\n— Prelims —\nJafel Filho vs. Bruno Silva (Flyweight)\nUran Satyba
+ ldiev vs. Ivan Gnizditskiy (Light Heavyweight)\nJun Yong Park vs. Marco Tu
+ lio (Middleweight)\nMahammadali Osmanli vs. Pavel Andrusca (Bantamweight)\
+ nMatthieu Duclos vs. Modestino Rodrigues (Middleweight)\nAbdul Hussein vs.
+  Hecher Sosa (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
  ufc-fight-night-riyadh/\nTimes and broadcasters can change\; check the eve
  nt page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-riyadh/
@@ -234,8 +234,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-oliveira-vs-lopes@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:UFC 335: Oliveira vs. Lopes
@@ -249,13 +249,13 @@ DESCRIPTION:TIMES\nEarly prelims: Sat Dec 12 5:00 PM EST (22:00 UTC)\nPreli
  fice (main card)\nIndia: Sony TEN 2\nGermany: DAZN / UFC PPV on UFC Fight 
  Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nCharles Oliveir
  a vs. Diego Lopes (Lightweight)\nSergei Pavlovich vs. Alex Pereira (Heavyw
- eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nKyler Phillips vs.
-  Ethyn Ewing (Bantamweight)\nBaisangur Susurkaev vs. Damian Pinas (Middlew
- eight)\n— Early prelims —\nJunior Tafa vs. Quentin Pasley (Light Heavy
- weight)\n— Prelims —\nChris Padilla vs. Chase Hooper (Lightweight)\nNi
- kolay Veretennikov vs. Ronald Humphrey (Welterweight)\nNilson Rojas vs. Ro
- que Conceição (Flyweight)\nAngela Hill vs. Shanelle Dyer (Women's Straww
- eight)\nJacqueline Cavalcanti vs. Michelle Montague (Women's Bantamweight)
+ eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nBaisangur Susurkae
+ v vs. Damian Pinas (Middleweight)\nKyler Phillips vs. Ethyn Ewing (Bantamw
+ eight)\n— Early prelims —\nJacqueline Cavalcanti vs. Michelle Montague
+  (Women's Bantamweight)\nJunior Tafa vs. Quentin Pasley (Light Heavyweight
+ )\nNilson Rojas vs. Roque Conceição (Flyweight)\n— Prelims —\nChris 
+ Padilla vs. Chase Hooper (Lightweight)\nNikolay Veretennikov vs. Ronald Hu
+ mphrey (Welterweight)\nAngela Hill vs. Shanelle Dyer (Women's Strawweight)
  \n\nEvent page: https://getcagetime.com/events/ufc-335-oliveira-vs-lopes/\
  nTimes and broadcasters can change\; check the event page. From CageTime (
  getcagetime.com).
@@ -266,8 +266,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
@@ -290,8 +290,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady-jan-2027@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
@@ -314,8 +314,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-van-vs-kape@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20270131T020000Z
 DTEND:20270131T050000Z
 SUMMARY:UFC 336: Van vs. Kape
@@ -333,6 +333,28 @@ DESCRIPTION:TIMES\nEarly prelims: Sat Jan 30 5:00 PM EST (22:00 UTC)\nPreli
  nd broadcasters can change\; check the event page. From CageTime (getcaget
  ime.com).
 URL:https://getcagetime.com/events/ufc-336-van-vs-kape/
+CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-salkilld-vs-saint-denis@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
+SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
+LOCATION:Sydney SuperDome (Afterpay Arena)\, Sydney\, Australia
+DESCRIPTION:TIMES\nPrelims: Sat Feb 6 5:00 PM EST (22:00 UTC)\nMain card: S
+ at Feb 6 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramou
+ nt+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / 
+ TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\
+ nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nQuill
+ an Salkilld vs. Benoit Saint Denis (Lightweight)\nBogdan Guskov vs. Robert
+  Whittaker (Light Heavyweight)\n\nEvent page: https://getcagetime.com/even
+ ts/ufc-fight-night-salkilld-vs-saint-denis/\nTimes and broadcasters can ch
+ ange\; check the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-fight-night-salkilld-vs-saint-denis/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

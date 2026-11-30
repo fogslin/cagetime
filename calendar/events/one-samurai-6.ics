@@ -10,25 +10,26 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:one-samurai-6@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261202T083000Z
 DTEND:20261202T113000Z
-SUMMARY:ONE Samurai 6 (Card start per Tapology (unofficial\; may be prelims
- ))
+SUMMARY:ONE Samurai 6 (Event start per ONE Championship schedule (17:30 JST
+ \; may be prelims))
 LOCATION:Yokohama Buntai\, Yokohama\, Kanagawa\, Japan
-DESCRIPTION:TIMES\nCard start per Tapology (unofficial\; may be prelims): W
- ed Dec 2 3:30 AM EST (08:30 UTC)\nMain card time not published yet\; this 
- entry starts at the earliest listed time.\n\nWHERE TO WATCH\nUnited States
- : TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: TBA\nInd
- ia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nChihi
- ro Sawada vs. Anastasia Nikolakakos (Women's Atomweight)\nHiromi Wajima vs
- . Mohammed Siasarani (Featherweight)\nHiroba Minowa vs. Fábio Henrique (S
- trawweight)\nMisaki Morita vs. Kanyarat Yoohanngoh (Atomweight)\nRyuya Oku
- waki vs. Thongpoon Petchportoror (Atomweight)\nTaiga Orii vs. Ryo Hirayama
-  (Bantamweight)\nTaiju Shiratori vs. Shota Tezuka (Bantamweight)\n\nEvent 
- page: https://getcagetime.com/events/one-samurai-6/\nTimes and broadcaster
- s can change\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
+ ay be prelims): Wed Dec 2 3:30 AM EST (08:30 UTC)\nMain card time not publ
+ ished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WAT
+ CH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\n
+ Ireland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Mai
+ n card —\nChihiro Sawada vs. Anastasia Nikolakakos (Women's Atomweight)\
+ nHiromi Wajima vs. Mohammed Siasarani (Featherweight)\nHiroba Minowa vs. F
+ ábio Henrique (Strawweight)\nMisaki Morita vs. Kanyarat Yoohanngoh (Atomw
+ eight)\nRyuya Okuwaki vs. Thongpoon Petchportoror (Atomweight)\nTaiga Orii
+  vs. Ryo Hirayama (Bantamweight)\nTaiju Shiratori vs. Shota Tezuka (Bantam
+ weight)\n\nEvent page: https://getcagetime.com/events/one-samurai-6/\nTime
+ s and broadcasters can change\; check the event page. From CageTime (getca
+ getime.com).
 URL:https://getcagetime.com/events/one-samurai-6/
 CATEGORIES:ONE,MMA
 STATUS:CONFIRMED

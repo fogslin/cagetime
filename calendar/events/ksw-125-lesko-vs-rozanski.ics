@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XTB KSW 125: Leśko vs. Różański
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ksw-125-lesko-vs-rozanski@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T210000Z
+SUMMARY:XTB KSW 125: Leśko vs. Różański (Event start per official KSW p
+ age (19:00 Warsaw\; main-card time not separately published))
+LOCATION:ATM Studio\, Warszawa\, Poland
+DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
+ ard time not separately published): Sat Jan 23 1:00 PM EST (18:00 UTC)\nMa
+ in card time not published yet\; this entry starts at the earliest listed 
+ time.\n\nWHERE TO WATCH\nUnited States: KSW TV (PPV)\nUnited Kingdom: KSW 
+ TV (PPV)\nCanada: KSW TV (PPV)\nAustralia: KSW TV (PPV)\nIreland: KSW TV (
+ PPV)\nIndia: KSW TV (PPV)\nGermany: KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\n
+ FIGHT CARD\n— Main card —\nBartosz Leśko vs. Maciej Różański\n\nEv
+ ent page: https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/\nTimes
+  and broadcasters can change\; check the event page. From CageTime (getcag
+ etime.com).
+URL:https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/
+CATEGORIES:KSW,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

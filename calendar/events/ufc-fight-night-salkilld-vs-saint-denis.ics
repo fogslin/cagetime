@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UFC Fight Night: Salkilld vs. Saint Denis
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ufc-fight-night-salkilld-vs-saint-denis@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
+SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
+LOCATION:Sydney SuperDome (Afterpay Arena)\, Sydney\, Australia
+DESCRIPTION:TIMES\nPrelims: Sat Feb 6 5:00 PM EST (22:00 UTC)\nMain card: S
+ at Feb 6 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramou
+ nt+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / 
+ TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\
+ nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nQuill
+ an Salkilld vs. Benoit Saint Denis (Lightweight)\nBogdan Guskov vs. Robert
+  Whittaker (Light Heavyweight)\n\nEvent page: https://getcagetime.com/even
+ ts/ufc-fight-night-salkilld-vs-saint-denis/\nTimes and broadcasters can ch
+ ange\; check the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-fight-night-salkilld-vs-saint-denis/
+CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

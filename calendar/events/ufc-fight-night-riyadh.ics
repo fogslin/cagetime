@@ -10,8 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ufc-fight-night-riyadh@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Riyadh: Adesanya vs. Magomedov
@@ -23,13 +23,13 @@ DESCRIPTION:TIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card:
  \nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsra
  el Adesanya vs. Shara Magomedov (Middleweight)\nIan Machado Garry vs. Yaro
  slav Amosov (Welterweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight
- )\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweight)\nMairon Santos vs
- . Akbar Abdullaev (Lightweight)\nSerghei Spivac vs. Mario Pinto (Heavyweig
- ht)\n— Prelims —\nJafel Filho vs. Bruno Silva (Flyweight)\nMatthieu Du
- clos vs. Modestino Rodrigues (Middleweight)\nAbdul Hussein vs. Hecher Sosa
-  (Bantamweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)
- \nJun Yong Park vs. Marco Tulio (Middleweight)\nMahammadali Osmanli vs. Pa
- vel Andrusca (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
+ )\nSerghei Spivac vs. Mario Pinto (Heavyweight)\nMairon Santos vs. Akbar A
+ bdullaev (Lightweight)\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweig
+ ht)\n— Prelims —\nJafel Filho vs. Bruno Silva (Flyweight)\nUran Satyba
+ ldiev vs. Ivan Gnizditskiy (Light Heavyweight)\nJun Yong Park vs. Marco Tu
+ lio (Middleweight)\nMahammadali Osmanli vs. Pavel Andrusca (Bantamweight)\
+ nMatthieu Duclos vs. Modestino Rodrigues (Middleweight)\nAbdul Hussein vs.
+  Hecher Sosa (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
  ufc-fight-night-riyadh/\nTimes and broadcasters can change\; check the eve
  nt page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-riyadh/

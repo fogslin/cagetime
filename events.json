@@ -148,7 +148,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/one-championship-4479",
-    "asOf": "2026-11-30 15:28 UTC",
+    "asOf": "2026-12-01 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -339,7 +339,7 @@
       "b": "tap-218307-sharaputdin-magomedov-golden-boy",
       "bName": "Shara Magomedov",
       "odds": {
-       "a": -161,
+       "a": -165,
        "b": 138,
        "books": 7
       }
@@ -369,8 +369,8 @@
       "b": "tap-143542-islam-dultakov",
       "bName": "Islam Dulatov",
       "odds": {
-       "a": 145,
-       "b": -177,
+       "a": 140,
+       "b": -174,
        "books": 7
       }
      },
@@ -385,8 +385,8 @@
       "bName": "Mario Pinto",
       "odds": {
        "a": 255,
-       "b": -339,
-       "books": 6
+       "b": -345,
+       "books": 4
       }
      },
      {
@@ -399,8 +399,8 @@
       "b": "tap-275039-akbar-abdullaev",
       "bName": "Akbar Abdullaev",
       "odds": {
-       "a": 230,
-       "b": -305,
+       "a": 250,
+       "b": -323,
        "books": 7
       }
      },
@@ -429,8 +429,8 @@
       "b": "tap-55253-bruno-gustavo-aparecido-da-silva-bulldog",
       "bName": "Bruno Silva",
       "odds": {
-       "a": -138,
-       "b": 113,
+       "a": -134,
+       "b": 110,
        "books": 7
       }
      },
@@ -444,8 +444,8 @@
       "b": "tap-192710-ivan-gnizditskiy",
       "bName": "Ivan Gnizditskiy",
       "odds": {
-       "a": -135,
-       "b": 112,
+       "a": -147,
+       "b": 120,
        "books": 6
       }
      },
@@ -459,8 +459,8 @@
       "b": "tap-165750-marco-tulio-silva",
       "bName": "Marco Tulio",
       "odds": {
-       "a": 140,
-       "b": -176,
+       "a": 142,
+       "b": -180,
        "books": 7
       }
      },
@@ -475,7 +475,7 @@
       "bName": "Pavel Andrusca",
       "odds": {
        "a": 114,
-       "b": -140,
+       "b": -141,
        "books": 7
       }
      },
@@ -505,7 +505,7 @@
       "bName": "Hecher Sosa",
       "odds": {
        "a": -180,
-       "b": 143,
+       "b": 146,
        "books": 7
       }
      }
@@ -526,7 +526,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
-    "asOf": "2026-11-30 15:28 UTC",
+    "asOf": "2026-12-01 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -721,7 +721,12 @@
       "a": "tap-203409-kasim-aras",
       "aName": "Kasim Aras",
       "b": "tap-80553-tyler-flores",
-      "bName": "Ty Flores"
+      "bName": "Ty Flores",
+      "odds": {
+       "a": 163,
+       "b": -225,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -731,7 +736,12 @@
       "a": "tap-331748-patrick-vespaziani",
       "aName": "Patrick Vespaziani",
       "b": "tap-40739-nikolaj-wagner",
-      "bName": "Nicolaj Wagner"
+      "bName": "Nicolaj Wagner",
+      "odds": {
+       "a": -450,
+       "b": 300,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -741,7 +751,12 @@
       "a": "tap-273407-emir-can-al",
       "aName": "Emir-Can Al",
       "b": "tap-400912-adam-havran",
-      "bName": "Adam Havran"
+      "bName": "Adam Havran",
+      "odds": {
+       "a": -175,
+       "b": 130,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -751,7 +766,12 @@
       "a": "tap-222410-altan-zenuni",
       "aName": "Altin Zenuni",
       "b": "tap-199593-tomas-ciganik",
-      "bName": "Tomáš Cigánik"
+      "bName": "Tomáš Cigánik",
+      "odds": {
+       "a": -163,
+       "b": 120,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -761,7 +781,12 @@
       "a": "tap-139737-mo-eter",
       "aName": "Moh Eter",
       "b": "tap-209231-tomas-holecek",
-      "bName": "Tomáš Holeček"
+      "bName": "Tomáš Holeček",
+      "odds": {
+       "a": 110,
+       "b": -150,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -781,7 +806,12 @@
       "a": "tap-341786-ali-gunduz",
       "aName": "Ali Gündüz",
       "b": "tap-390307-abdullah-sultani",
-      "bName": "Abdullah Sultani"
+      "bName": "Abdullah Sultani",
+      "odds": {
+       "a": -250,
+       "b": 175,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -791,7 +821,12 @@
       "a": "tap-341218-murat-tuysuz",
       "aName": "Murat Tüysüz",
       "b": "tap-197428-jan-stanovsky",
-      "bName": "Jan Stanovský"
+      "bName": "Jan Stanovský",
+      "odds": {
+       "a": 163,
+       "b": -225,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -801,7 +836,12 @@
       "a": "tap-342410-iwan-tagner",
       "aName": "Iwan Tagner",
       "b": "tap-428088-bedirhan-kabak",
-      "bName": "Bedirhan Kabak"
+      "bName": "Bedirhan Kabak",
+      "odds": {
+       "a": -350,
+       "b": 240,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -811,7 +851,12 @@
       "a": "tap-319289-harun-uzun",
       "aName": "Harun Uzun",
       "b": "tap-4762-alexander-stefanovic",
-      "bName": "Aleksandar Stefanovic"
+      "bName": "Aleksandar Stefanovic",
+      "odds": {
+       "a": -225,
+       "b": 163,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -821,7 +866,12 @@
       "a": "tap-49979-khalid-taha",
       "aName": "Khalid Taha",
       "b": "tap-116070-joo-pedro-saldanha",
-      "bName": "João Pedro Saldanha"
+      "bName": "João Pedro Saldanha",
+      "odds": {
+       "a": -225,
+       "b": 163,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -831,7 +881,12 @@
       "a": "tap-112719-matj-pez",
       "aName": "Matěj Peňáz",
       "b": "tap-139161-jonathan-figueroa-el-picante",
-      "bName": "Jonathan Figueroa"
+      "bName": "Jonathan Figueroa",
+      "odds": {
+       "a": -2000,
+       "b": 700,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -841,7 +896,12 @@
       "a": "tap-312903-ahmad-chikh-mousa-golden-boy",
       "aName": "Ahmad Chikh Mousa",
       "b": "tap-349914-zinedine-elmahdi",
-      "bName": "Zinedine El Mahdi"
+      "bName": "Zinedine El Mahdi",
+      "odds": {
+       "a": -1000,
+       "b": 500,
+       "books": 1
+      }
      },
      {
       "segment": "Prelims",
@@ -862,7 +922,13 @@
      "label": "Event start (official; no separate main-card time published)",
      "startUTC": "2026-12-05T17:00:00Z"
     }
-   ]
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/oktagon-4484",
+    "asOf": "2026-12-01 14:15 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
   },
   {
    "name": "PFL MENA 12: Al Khobar",
@@ -1163,8 +1229,8 @@
       "b": "tap-85643-diego-lopes",
       "bName": "Diego Lopes",
       "odds": {
-       "a": -155,
-       "b": 125,
+       "a": -150,
+       "b": 123,
        "books": 7
       }
      },
@@ -1280,7 +1346,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-335-4394",
-    "asOf": "2026-11-30 15:28 UTC",
+    "asOf": "2026-12-01 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    },
    "times": [

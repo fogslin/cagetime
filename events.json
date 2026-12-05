@@ -12,147 +12,6 @@
  },
  "events": [
   {
-   "name": "ONE Samurai 6",
-   "promotion": "ONE",
-   "date": "2026-12-02",
-   "startUTC": null,
-   "venue": "Yokohama Buntai, Yokohama, Kanagawa, Japan",
-   "broadcasters": {
-    "US": "TBA",
-    "UK": "TBA",
-    "CA": "TBA",
-    "AU": "TBA",
-    "IE": "TBA",
-    "IN": "TBA",
-    "DE": "TBA",
-    "BR": "TBA"
-   },
-   "sources": [
-    "https://www.onefc.com/events/one-samurai-6/",
-    "https://www.tapology.com/fightcenter/events/147563-one-samurai-6"
-   ],
-   "notes": "Start time 5:30 PM JST (Dec 2) per the official ONE event page, which does not publish a separate main-card time. Broadcasters TBA: ONE has not published a per-country watch guide yet.",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-16",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/147563-one-samurai-6"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Women's Atomweight",
-      "title": "ONE Vacant Strawweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-289752-chihiro-sawada",
-      "aName": "Chihiro Sawada",
-      "b": "tap-103541-anastasia-nikolakakos",
-      "bName": "Anastasia Nikolakakos"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "Kickboxing",
-      "a": "tap-215286-hiromi-wajima",
-      "aName": "Hiromi Wajima",
-      "b": "tap-288712-mohammad-siasaranikojouri",
-      "bName": "Mohammed Siasarani",
-      "odds": {
-       "a": 105,
-       "b": -138,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Strawweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-118882-koha-minowa",
-      "aName": "Hiroba Minowa",
-      "b": "tap-133942-fbio-henrique-the-giant",
-      "bName": "Fábio Henrique",
-      "odds": {
-       "a": -163,
-       "b": 120,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Atomweight",
-      "rounds": 3,
-      "discipline": "Kickboxing",
-      "a": "tap-136158-misaki",
-      "aName": "Misaki Morita",
-      "b": "tap-255605-kanyarat-yoohanngoh",
-      "bName": "Kanyarat Yoohanngoh"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Atomweight",
-      "rounds": 3,
-      "discipline": "Muay Thai",
-      "a": "tap-245260-ryuya-okuwaki",
-      "aName": "Ryuya Okuwaki",
-      "b": "tap-246019-thongpoon-phetphortoraor",
-      "bName": "Thongpoon Petchportoror",
-      "odds": {
-       "a": -450,
-       "b": 300,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Bantamweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-495939-taiga-orii",
-      "aName": "Taiga Orii",
-      "b": "tap-418453-ryo-hirayama",
-      "bName": "Ryo Hirayama",
-      "odds": {
-       "a": -250,
-       "b": 175,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Bantamweight",
-      "rounds": 3,
-      "discipline": "Kickboxing",
-      "a": "tap-205288-taiju-shiratori",
-      "aName": "Taiju Shiratori",
-      "b": "tap-211874-shota-tezuka",
-      "bName": "Shota Tezuka",
-      "odds": {
-       "a": -200,
-       "b": 150,
-       "books": 1
-      }
-     }
-    ],
-    "note": "Partially announced card (7 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "one-samurai-6",
-   "times": [
-    {
-     "label": "Event start per ONE Championship schedule (17:30 JST; may be prelims)",
-     "startUTC": "2026-12-02T08:30:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/one-championship-4479",
-    "asOf": "2026-12-01 14:15 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
    "name": "ONE Friday Fights 181",
    "promotion": "ONE",
    "date": "2026-12-04",
@@ -341,7 +200,7 @@
       "odds": {
        "a": -167,
        "b": 135,
-       "books": 3
+       "books": 7
       }
      },
      {
@@ -354,8 +213,8 @@
       "b": "tap-81129-yaroslav-amosov",
       "bName": "Yaroslav Amosov",
       "odds": {
-       "a": -175,
-       "b": 143,
+       "a": -154,
+       "b": 123,
        "books": 7
       }
      },
@@ -369,8 +228,8 @@
       "b": "tap-143542-islam-dultakov",
       "bName": "Islam Dulatov",
       "odds": {
-       "a": 135,
-       "b": -163,
+       "a": 130,
+       "b": -162,
        "books": 7
       }
      },
@@ -384,8 +243,8 @@
       "b": "tap-275039-akbar-abdullaev",
       "bName": "Akbar Abdullaev",
       "odds": {
-       "a": 255,
-       "b": -333,
+       "a": 250,
+       "b": -320,
        "books": 7
       }
      },
@@ -400,7 +259,7 @@
       "bName": "Magomed Tuchalov",
       "odds": {
        "a": 150,
-       "b": -180,
+       "b": -190,
        "books": 7
       }
      },
@@ -414,8 +273,8 @@
       "b": "tap-55253-bruno-gustavo-aparecido-da-silva-bulldog",
       "bName": "Bruno Silva",
       "odds": {
-       "a": -134,
-       "b": 110,
+       "a": -139,
+       "b": 112,
        "books": 7
       }
      },
@@ -429,8 +288,8 @@
       "b": "tap-192710-ivan-gnizditskiy",
       "bName": "Ivan Gnizditskiy",
       "odds": {
-       "a": -149,
-       "b": 120,
+       "a": -150,
+       "b": 125,
        "books": 7
       }
      },
@@ -444,8 +303,8 @@
       "b": "tap-165750-marco-tulio-silva",
       "bName": "Marco Tulio",
       "odds": {
-       "a": 148,
-       "b": -183,
+       "a": 160,
+       "b": -190,
        "books": 7
       }
      },
@@ -474,8 +333,8 @@
       "b": "tap-321755-modestino-rodrigues-the-slenderman",
       "bName": "Modestino Rodrigues",
       "odds": {
-       "a": -127,
-       "b": 109,
+       "a": -126,
+       "b": 105,
        "books": 7
       }
      },
@@ -489,8 +348,8 @@
       "b": "tap-128530-hecher-sosa",
       "bName": "Hecher Sosa",
       "odds": {
-       "a": -186,
-       "b": 152,
+       "a": -200,
+       "b": 170,
        "books": 7
       }
      }
@@ -511,7 +370,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
-    "asOf": "2026-12-03 14:15 UTC",
+    "asOf": "2026-12-05 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -557,8 +416,8 @@
       "bName": "Miguel Haro",
       "odds": {
        "a": -175,
-       "b": 130,
-       "books": 1
+       "b": 126,
+       "books": 2
       }
      },
      {
@@ -571,9 +430,9 @@
       "b": "tap-312676-cristiano-oliveira",
       "bName": "Cristiano Oliveira",
       "odds": {
-       "a": -649,
+       "a": -659,
        "b": 400,
-       "books": 1
+       "books": 2
       }
      },
      {
@@ -586,9 +445,9 @@
       "b": "tap-71975-gavin-hughes",
       "bName": "Gavin Hughes",
       "odds": {
-       "a": -549,
-       "b": 350,
-       "books": 1
+       "a": -637,
+       "b": 400,
+       "books": 2
       }
      },
      {
@@ -611,9 +470,9 @@
       "b": "tap-348322-lewis-urquhart",
       "bName": "Lewis Urquhart",
       "odds": {
-       "a": 163,
-       "b": -225,
-       "books": 1
+       "a": 180,
+       "b": -254,
+       "books": 2
       }
      },
      {
@@ -626,9 +485,9 @@
       "b": "tap-84854-alexander-osullivan",
       "bName": "Alexander O'Sullivan",
       "odds": {
-       "a": 110,
-       "b": -150,
-       "books": 1
+       "a": -101,
+       "b": -135,
+       "books": 2
       }
      },
      {
@@ -641,9 +500,9 @@
       "b": "tap-319632-farshad-nazarnia",
       "bName": "Farshad Nazarnia",
       "odds": {
-       "a": -138,
-       "b": 105,
-       "books": 1
+       "a": -161,
+       "b": 117,
+       "books": 2
       }
      },
      {
@@ -656,9 +515,9 @@
       "b": "tap-86653-manny-akpan",
       "bName": "Manny Akpan",
       "odds": {
-       "a": -120,
-       "b": -110,
-       "books": 1
+       "a": -184,
+       "b": 134,
+       "books": 2
       }
      },
      {
@@ -681,9 +540,9 @@
       "b": "tap-145465-leon-aliu",
       "bName": "Leon Aliu",
       "odds": {
-       "a": -350,
+       "a": -347,
        "b": 240,
-       "books": 1
+       "books": 2
       }
      },
      {
@@ -696,9 +555,9 @@
       "b": "tap-135152-kai-holmes",
       "bName": "Kai Holmes",
       "odds": {
-       "a": -138,
-       "b": 105,
-       "books": 1
+       "a": -202,
+       "b": 147,
+       "books": 2
       }
      }
     ],
@@ -714,7 +573,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/cage-warriors-216-4488",
-    "asOf": "2026-12-03 14:15 UTC",
+    "asOf": "2026-12-05 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -759,8 +618,8 @@
       "b": "tap-80553-tyler-flores",
       "bName": "Ty Flores",
       "odds": {
-       "a": -110,
-       "b": -120,
+       "a": 120,
+       "b": -163,
        "books": 1
       }
      },
@@ -789,8 +648,8 @@
       "b": "tap-400912-adam-havran",
       "bName": "Adam Havran",
       "odds": {
-       "a": -175,
-       "b": 130,
+       "a": -225,
+       "b": 163,
        "books": 1
       }
      },
@@ -804,8 +663,8 @@
       "b": "tap-199593-tomas-ciganik",
       "bName": "Tomáš Cigánik",
       "odds": {
-       "a": -275,
-       "b": 200,
+       "a": -300,
+       "b": 210,
        "books": 1
       }
      },
@@ -819,8 +678,8 @@
       "b": "tap-209231-tomas-holecek",
       "bName": "Tomáš Holeček",
       "odds": {
-       "a": 110,
-       "b": -150,
+       "a": 175,
+       "b": -250,
        "books": 1
       }
      },
@@ -844,8 +703,8 @@
       "b": "tap-390307-abdullah-sultani",
       "bName": "Abdullah Sultani",
       "odds": {
-       "a": -200,
-       "b": 150,
+       "a": -175,
+       "b": 130,
        "books": 1
       }
      },
@@ -859,8 +718,8 @@
       "b": "tap-197428-jan-stanovsky",
       "bName": "Jan Stanovský",
       "odds": {
-       "a": 225,
-       "b": -333,
+       "a": 163,
+       "b": -225,
        "books": 1
       }
      },
@@ -889,8 +748,8 @@
       "b": "tap-4762-alexander-stefanovic",
       "bName": "Aleksandar Stefanovic",
       "odds": {
-       "a": -225,
-       "b": 163,
+       "a": -163,
+       "b": 120,
        "books": 1
       }
      },
@@ -904,8 +763,8 @@
       "b": "tap-116070-joo-pedro-saldanha",
       "bName": "João Pedro Saldanha",
       "odds": {
-       "a": -275,
-       "b": 200,
+       "a": -350,
+       "b": 250,
        "books": 1
       }
      },
@@ -962,7 +821,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4484",
-    "asOf": "2026-12-03 14:15 UTC",
+    "asOf": "2026-12-05 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1266,7 +1125,7 @@
       "bName": "Diego Lopes",
       "odds": {
        "a": -150,
-       "b": 123,
+       "b": 122,
        "books": 7
       }
      },
@@ -1295,9 +1154,9 @@
       "b": "tap-117993-charles-johnson",
       "bName": "Charles Johnson",
       "odds": {
-       "a": -225,
-       "b": 163,
-       "books": 3
+       "a": -220,
+       "b": 170,
+       "books": 6
       }
      },
      {
@@ -1320,9 +1179,9 @@
       "b": "tap-200313-ethyn-ewing",
       "bName": "Ethyn Ewing",
       "odds": {
-       "a": 207,
-       "b": -275,
-       "books": 3
+       "a": 216,
+       "b": -278,
+       "books": 6
       }
      },
      {
@@ -1335,8 +1194,8 @@
       "b": "tap-237486-michell-montague",
       "bName": "Michelle Montague",
       "odds": {
-       "a": 105,
-       "b": -143,
+       "a": 123,
+       "b": -138,
        "books": 3
       }
      },
@@ -1350,8 +1209,8 @@
       "b": "tap-322970-quentin-parsley",
       "bName": "Quentin Pasley",
       "odds": {
-       "a": 295,
-       "b": -365,
+       "a": 272,
+       "b": -335,
        "books": 2
       }
      },
@@ -1393,7 +1252,12 @@
       "a": "tap-57525-angela-hill-overkill",
       "aName": "Angela Hill",
       "b": "tap-221195-shanelle-dyer",
-      "bName": "Shanelle Dyer"
+      "bName": "Shanelle Dyer",
+      "odds": {
+       "a": 198,
+       "b": -323,
+       "books": 1
+      }
      }
     ],
     "note": "Partially announced card (11 bouts confirmed on Tapology); remaining bouts TBA."
@@ -1402,7 +1266,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-335-4394",
-    "asOf": "2026-12-03 14:15 UTC",
+    "asOf": "2026-12-05 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    },
    "times": [

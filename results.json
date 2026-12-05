@@ -1,7 +1,230 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-05",
  "note": "Results from Tapology event pages (fallback: the fighters' Tapology careers). result=null = no result published in those sources yet.",
  "events": [
+  {
+   "name": "ONE Samurai 6",
+   "promotion": "ONE",
+   "date": "2026-12-02",
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (17:30 JST; may be prelims)",
+     "startUTC": "2026-12-02T08:30:00Z"
+    }
+   ],
+   "venue": "Yokohama Buntai, Yokohama, Kanagawa, Japan",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-samurai-6/",
+    "https://www.tapology.com/fightcenter/events/147563-one-samurai-6"
+   ],
+   "notes": "Start time 5:30 PM JST (Dec 2) per the official ONE event page, which does not publish a separate main-card time. Broadcasters TBA: ONE has not published a per-country watch guide yet.",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/one-championship-4479",
+    "asOf": "2026-12-01 14:15 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "one-samurai-6",
+   "tapology": "https://www.tapology.com/fightcenter/events/147563-one-samurai-6",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "a": "tap-215286-hiromi-wajima",
+     "aName": "Hiromi Wajima",
+     "b": "tap-288712-mohammad-siasaranikojouri",
+     "bName": "Mohammed Siasarani",
+     "odds": {
+      "a": 105,
+      "b": -138,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-288712-mohammad-siasaranikojouri",
+      "winnerName": "Mohammed Siasarani"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "a": "tap-205288-taiju-shiratori",
+     "aName": "Taiju Shiratori",
+     "b": "tap-211874-shota-tezuka",
+     "bName": "Shota Tezuka",
+     "odds": {
+      "a": -200,
+      "b": 150,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "3 Knockdowns",
+      "round": 2,
+      "time": "2:46",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-205288-taiju-shiratori",
+      "winnerName": "Taiju Shiratori"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Atomweight",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "a": "tap-245260-ryuya-okuwaki",
+     "aName": "Ryuya Okuwaki",
+     "b": "tap-246019-thongpoon-phetphortoraor",
+     "bName": "Thongpoon Petchportoror",
+     "odds": {
+      "a": -450,
+      "b": 300,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches (Standing TKO)",
+      "round": 3,
+      "time": "1:28",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-245260-ryuya-okuwaki",
+      "winnerName": "Ryuya Okuwaki"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Strawweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-118882-koha-minowa",
+     "aName": "Hiroba Minowa",
+     "b": "tap-133942-fbio-henrique-the-giant",
+     "bName": "Fábio Henrique",
+     "odds": {
+      "a": -163,
+      "b": 120,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Modified Twister",
+      "round": 3,
+      "time": "4:13",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-118882-koha-minowa",
+      "winnerName": "Hiroba Minowa"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "145 lb",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "aName": "Ranma",
+     "bName": "Masahito Okuyama",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Ranma"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "105 lb",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "aName": "Duangdawnoi Looksaikongdin",
+     "bName": "Misaki Morita",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Duangdawnoi Looksaikongdin"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-495939-taiga-orii",
+     "aName": "Taiga Orii",
+     "b": "tap-418453-ryo-hirayama",
+     "bName": "Ryo Hirayama",
+     "odds": {
+      "a": -250,
+      "b": 175,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Ground and Pound",
+      "round": 2,
+      "time": "1:25",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-495939-taiga-orii",
+      "winnerName": "Taiga Orii"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-05",
+   "cardDroppedFromTapology": [
+    "Misaki Morita vs Kanyarat Yoohanngoh"
+   ],
+   "cancelledBouts": [
+    {
+     "a": "tap-289752-chihiro-sawada",
+     "aName": "Chihiro Sawada",
+     "b": "tap-103541-anastasia-nikolakakos",
+     "bName": "Anastasia Nikolakakos"
+    }
+   ],
+   "resultCount": 7
+  },
   {
    "name": "Cage Warriors 215: Davies vs. Vucenic",
    "promotion": "Cage Warriors",

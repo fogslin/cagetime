@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cage-warriors-211-bellandi-vs-pereira@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:Cage Warriors 211: Bellandi vs. Pereira
@@ -41,8 +41,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-212-spanish-showcase@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T230000Z
 SUMMARY:Cage Warriors 212: Spanish Showcase
@@ -71,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-213-london@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:Cage Warriors 213: London (Countdown on official event page (likely
@@ -101,8 +101,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-214-unplugged@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Cage Warriors 214: Unplugged (Countdown on official event page (lik
@@ -134,8 +134,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-215-davies-vs-vucenic@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261128T173000Z
 DTEND:20261128T203000Z
 SUMMARY:Cage Warriors 215: Davies vs. Vucenic (Countdown on official event 
@@ -169,30 +169,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-216-newcastle@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T183000Z
 DTEND:20261205T213000Z
 SUMMARY:Cage Warriors 216: Newcastle (Countdown on official event page (lik
  ely prelims\; main card time not yet published))
 LOCATION:Vertu Arena\, Newcastle\, England
-DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
- card time not yet published): Sat Dec 5 1:30 PM EST (18:30 UTC)\nMain card
-  time not published yet\; this entry starts at the earliest listed time.\n
- \nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight
-  Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fig
- ht Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight
-  Pass\n\nFIGHT CARD\n— Main card —\nJosh Abraham vs. Miguel Haro (Feat
- herweight)\nStevie Lee vs. Cristiano Oliveira (Featherweight)\nGeorge Hard
- wick vs. Gavin Hughes (Lightweight)\nMichael Blair vs. Thomas Paull (Light
- weight)\nGeoff Pavey vs. Lewis Urquhart (Welterweight)\nMilad Ahady vs. Al
- exander O'Sullivan (Featherweight)\nJustin Burlinson vs. Farshad Nazarnia 
- (Middleweight)\nLeon Armes vs. Manny Akpan (Catchweight (148 lb))\nBailey 
- Gilbert vs. Julien Lopez (Featherweight)\nChris Bungard vs. Leon Aliu (Wel
- terweight)\nZanyar Kamaran vs. Kai Holmes (Featherweight)\n\nEvent page: h
- ttps://getcagetime.com/events/cage-warriors-216-newcastle/\nTimes and broa
- dcasters can change\; check the event page. From CageTime (getcagetime.com
- ).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-216-newc
+ astle/\nMain event: George Hardwick def. Gavin Hughes by KO/TKO (R1 2:50)\
+ n\nTIMES\nCountdown on official event page (likely prelims\; main card tim
+ e not yet published): Sat Dec 5 1:30 PM EST (18:30 UTC)\nMain card time no
+ t published yet\; this entry starts at the earliest listed time.\n\nWHERE 
+ TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight Pass\nC
+ anada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fight Pass\
+ nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight Pass\n\
+ nFIGHT CARD\n— Main card —\nGeorge Hardwick vs. Gavin Hughes (Lightwei
+ ght)\nJustin Burlinson vs. Farshad Nazarnia (Middleweight)\nJack Foote vs.
+  Sofian Bougamoun (135 lb)\nJosh Abraham vs. Miguel Haro (Featherweight)\n
+ Milad Ahady vs. Alexander O'Sullivan (Featherweight)\nStevie Lee vs. Crist
+ iano Oliveira (Featherweight)\nChris Bungard vs. Leon Aliu (Welterweight)\
+ nZanyar Kamaran vs. Kai Holmes (Featherweight)\nGeoff Pavey vs. Lewis Urqu
+ hart (Welterweight)\n— Prelims —\nFraser Paterson vs. Erick Alves (190
+  lb)\n— Main card —\nLeon Armes vs. Manny Akpan (Catchweight (148 lb))
+ \n— Fight card —\nChris Morris vs. Morgann Gbolou (170 lb)\n\nEvent pa
+ ge: https://getcagetime.com/events/cage-warriors-216-newcastle/\nTimes and
+  broadcasters can change\; check the event page. From CageTime (getcagetim
+ e.com).
 URL:https://getcagetime.com/events/cage-warriors-216-newcastle/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED

@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ufc-fight-night-buckley-vs-malott@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261018T000000Z
 DTEND:20261018T030000Z
 SUMMARY:UFC Fight Night: Buckley vs. Malott
@@ -42,8 +42,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-333-volkanovski-vs-evloev@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261024T180000Z
 DTEND:20261024T210000Z
 SUMMARY:UFC 333: Volkanovski vs. Evloev
@@ -76,8 +76,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-moicano-vs-nolan@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261101T000000Z
 DTEND:20261101T030000Z
 SUMMARY:UFC Fight Night: Moicano vs. Nolan
@@ -107,8 +107,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261108T010000Z
 DTEND:20261108T040000Z
 SUMMARY:UFC Fight Night: Cortes-Acosta vs. Walker
@@ -140,8 +140,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-334-gane-vs-hokit@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261115T020000Z
 DTEND:20261115T050000Z
 SUMMARY:UFC 334: Gane vs. Hokit
@@ -174,8 +174,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-prochazka-vs-stirling@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:UFC Fight Night: Procházka vs. Stirling
@@ -205,27 +205,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-riyadh@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Riyadh: Adesanya vs. Kopylov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:TIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card: 
- Sat Dec 5 1:00 PM EST (18:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramo
- unt+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV /
-  TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2
- \nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsra
- el Adesanya vs. Roman Kopylov (Middleweight)\nIan Machado Garry vs. Yarosl
- av Amosov (Welterweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight)\
- nMairon Santos vs. Akbar Abdullaev (Lightweight)\nIon Cutelaba vs. Magomed
-  Tuchalov (Light Heavyweight)\n— Prelims —\nJafel Filho vs. Bruno Silv
- a (Flyweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)\n
- Jun Yong Park vs. Marco Tulio (Middleweight)\nMahammadali Osmanli vs. Pave
- l Andrusca (Bantamweight)\nMatthieu Duclos vs. Modestino Rodrigues (Middle
- weight)\nAbdul Hussein vs. Hecher Sosa (Bantamweight)\n\nEvent page: https
- ://getcagetime.com/events/ufc-fight-night-riyadh/\nTimes and broadcasters 
- can change\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/ufc-fight-night-riyadh
+ /\nMain event: Roman Kopylov def. Israel Adesanya by Decision (R5 5:00)\n\
+ nTIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card: Sat Dec 5 
+ 1:00 PM EST (18:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramount+\nUnit
+ ed Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / TVA Sport
+ s\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\nGermany:
+  DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsrael Adesany
+ a vs. Roman Kopylov (Middleweight)\nIan Machado Garry vs. Yaroslav Amosov 
+ (Welterweight)\nLuke Riley vs. Gabriel Santos (145 lb)\nLevan Chokheli vs.
+  Islam Dulatov (Welterweight)\nMairon Santos vs. Akbar Abdullaev (Lightwei
+ ght)\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweight)\n— Prelims 
+ —\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)\nAbdul Huss
+ ein vs. Hecher Sosa (Bantamweight)\nElves Brener vs. Mateusz Rębecki (155
+  lb)\nMatthieu Duclos vs. Modestino Rodrigues (Middleweight)\nJafel Filho 
+ vs. Bruno Silva (Flyweight)\nMahammadali Osmanli vs. Pavel Andrusca (Banta
+ mweight)\nJun Yong Park vs. Marco Tulio (Middleweight)\nAnvarbek Daniyalbe
+ kov vs. Robert Bryczek (185 lb)\n\nEvent page: https://getcagetime.com/eve
+ nts/ufc-fight-night-riyadh/\nTimes and broadcasters can change\; check the
+  event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-riyadh/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
@@ -248,16 +252,16 @@ DESCRIPTION:TIMES\nEarly prelims: Sat Dec 12 5:00 PM EST (22:00 UTC)\nPreli
  fice (main card)\nIndia: Sony TEN 2\nGermany: DAZN / UFC PPV on UFC Fight 
  Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nCharles Oliveir
  a vs. Diego Lopes (Lightweight)\nSergei Pavlovich vs. Alex Pereira (Heavyw
- eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nBaisangur Susurkae
- v vs. Damian Pinas (Middleweight)\nKyler Phillips vs. Ethyn Ewing (Bantamw
- eight)\n— Early prelims —\nJacqueline Cavalcanti vs. Michelle Montague
-  (Women's Bantamweight)\nJunior Tafa vs. Quentin Pasley (Light Heavyweight
- )\nNilson Rojas vs. Roque Conceição (Flyweight)\n— Prelims —\nChris 
- Padilla vs. Chase Hooper (Lightweight)\nNikolay Veretennikov vs. Ronald Hu
- mphrey (Welterweight)\nAngela Hill vs. Shanelle Dyer (Women's Strawweight)
- \n\nEvent page: https://getcagetime.com/events/ufc-335-oliveira-vs-lopes/\
- nTimes and broadcasters can change\; check the event page. From CageTime (
- getcagetime.com).
+ eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nDamian Pinas vs. C
+ hris Ewert (Light Heavyweight)\nKyler Phillips vs. Ethyn Ewing (Bantamweig
+ ht)\n— Early prelims —\nJacqueline Cavalcanti vs. Michelle Montague (W
+ omen's Bantamweight)\nJunior Tafa vs. Quentin Pasley (Light Heavyweight)\n
+ Malcolm Wellmaker vs. John Yannis (Featherweight)\nNilson Rojas vs. Roque 
+ Conceição (Flyweight)\n— Prelims —\nChris Padilla vs. Chase Hooper (
+ Lightweight)\nChris Gutierrez vs. Cody Haddon (Bantamweight)\nAngela Hill 
+ vs. Shanelle Dyer (Women's Strawweight)\n\nEvent page: https://getcagetime
+ .com/events/ufc-335-oliveira-vs-lopes/\nTimes and broadcasters can change\
+ ; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-335-oliveira-vs-lopes/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED

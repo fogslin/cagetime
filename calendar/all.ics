@@ -12,8 +12,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:one-samurai-4-haggerty-vs-akimoto@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T063000Z
 DTEND:20261017T093000Z
 SUMMARY:ONE Samurai 4: Haggerty vs. Akimoto
@@ -45,8 +45,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-95-skvor-vs-narkun@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:OKTAGON 95: Škvor vs. Narkun
@@ -73,8 +73,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-211-bellandi-vs-pereira@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:Cage Warriors 211: Bellandi vs. Pereira
@@ -103,8 +103,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-buckley-vs-malott@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261018T000000Z
 DTEND:20261018T030000Z
 SUMMARY:UFC Fight Night: Buckley vs. Malott
@@ -134,8 +134,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-95-herring-vs-dodson@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261018T010000Z
 DTEND:20261018T040000Z
 SUMMARY:BKFC 95: Herring vs. Dodson
@@ -162,8 +162,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-clearwater-reber-vs-street@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261024T000000Z
 DTEND:20261024T030000Z
 SUMMARY:BKFC Fight Night Clearwater: Reber vs. Street
@@ -188,8 +188,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfa-244-woodley-vs-havener@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261024T010000Z
 DTEND:20261024T040000Z
 SUMMARY:LFA 244: Woodley vs. Havener
@@ -216,8 +216,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-333-volkanovski-vs-evloev@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261024T180000Z
 DTEND:20261024T210000Z
 SUMMARY:UFC 333: Volkanovski vs. Evloev
@@ -250,8 +250,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-176@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261030T133000Z
 DTEND:20261030T163000Z
 SUMMARY:ONE Friday Fights 176
@@ -283,8 +283,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfa-245-khamzaev-vs-prescendo@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261031T010000Z
 DTEND:20261031T040000Z
 SUMMARY:LFA 245: Khamzaev vs. Prescendo
@@ -311,8 +311,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-96-gogoladze-vs-klinkhammer@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261031T160000Z
 DTEND:20261031T190000Z
 SUMMARY:OKTAGON 96: Gogoladze vs. Ayari
@@ -342,8 +342,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-moicano-vs-nolan@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261101T000000Z
 DTEND:20261101T030000Z
 SUMMARY:UFC Fight Night: Moicano vs. Nolan
@@ -373,8 +373,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-177@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261106T133000Z
 DTEND:20261106T163000Z
 SUMMARY:ONE Friday Fights 177
@@ -408,8 +408,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-fight-night-49-gabriel-vs-rasulov@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T020000Z
 DTEND:20261107T050000Z
 SUMMARY:ONE Fight Night 49: Gabriel vs. Magomedov
@@ -438,8 +438,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-97-severino-vs-holzer@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T170000Z
 DTEND:20261107T200000Z
 SUMMARY:OKTAGON 97: Severino vs. Holzer
@@ -469,8 +469,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-96-glasgow-cooke-vs-weir@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 SUMMARY:BKFC 96 Glasgow: Weir vs. Cohoon
@@ -497,8 +497,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-212-spanish-showcase@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T230000Z
 SUMMARY:Cage Warriors 212: Spanish Showcase
@@ -527,8 +527,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261108T010000Z
 DTEND:20261108T040000Z
 SUMMARY:UFC Fight Night: Cortes-Acosta vs. Walker
@@ -560,8 +560,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abc-presents-rizin-55-shinryu-vs-laramie@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261108T050000Z
 DTEND:20261108T080000Z
 SUMMARY:abc presents RIZIN.55: Shinryu vs. Laramie
@@ -595,8 +595,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-178@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261113T133000Z
 DTEND:20261113T163000Z
 SUMMARY:ONE Friday Fights 178
@@ -630,8 +630,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfa-246-tba@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261114T020000Z
 DTEND:20261114T050000Z
 SUMMARY:LFA 246: Alves vs. Vinuto
@@ -660,8 +660,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-dubai-nemkov-vs-bilostenniy@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:PFL Dubai: Nemkov vs. Bilostenniy
@@ -692,8 +692,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-213-london@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:Cage Warriors 213: London (Countdown on official event page (likely
@@ -722,8 +722,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-334-gane-vs-hokit@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261115T020000Z
 DTEND:20261115T050000Z
 SUMMARY:UFC 334: Gane vs. Hokit
@@ -756,8 +756,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-samurai-5-pacio-vs-yamakita@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261118T083000Z
 DTEND:20261118T113000Z
 SUMMARY:ONE Samurai 5: Pacio vs. Yamakita
@@ -787,8 +787,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-179@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261120T133000Z
 DTEND:20261120T163000Z
 SUMMARY:ONE Friday Fights 179
@@ -822,8 +822,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-myrtle-beach-richardson-vs-oxendine@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T020000Z
 DTEND:20261121T050000Z
 SUMMARY:BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine
@@ -852,8 +852,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfa-247-breno-vs-torres@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T020000Z
 DTEND:20261121T050000Z
 SUMMARY:LFA 247: Breno vs Torres
@@ -884,8 +884,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-prochazka-vs-stirling@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:UFC Fight Night: Procházka vs. Stirling
@@ -915,8 +915,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-98-legierski-vs-buchinger@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T170000Z
 DTEND:20261121T200000Z
 SUMMARY:OKTAGON 98: Legierski vs. Buchinger
@@ -945,8 +945,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xtb-ksw-123-bartosinski-vs-lopaczyk@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:XTB KSW 123: Mircea vs. Held
@@ -975,8 +975,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-180@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261127T133000Z
 DTEND:20261127T163000Z
 SUMMARY:ONE Friday Fights 180
@@ -1001,8 +1001,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-214-unplugged@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Cage Warriors 214: Unplugged (Countdown on official event page (lik
@@ -1034,8 +1034,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-215-davies-vs-vucenic@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261128T173000Z
 DTEND:20261128T203000Z
 SUMMARY:Cage Warriors 215: Davies vs. Vucenic (Countdown on official event 
@@ -1069,8 +1069,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-samurai-6@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261202T083000Z
 DTEND:20261202T113000Z
 SUMMARY:ONE Samurai 6 (Event start per ONE Championship schedule (17:30 JST
@@ -1097,21 +1097,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-181@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261204T133000Z
 DTEND:20261204T163000Z
 SUMMARY:ONE Friday Fights 181
 LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
-DESCRIPTION:TIMES\nThe Inner Circle pre-show (live.onefc.com): Fri Dec 4 6:
- 30 AM EST (11:30 UTC)\nONE Friday Fights: Fri Dec 4 8:30 AM EST (13:30 UTC
- )\n\nWHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sky Sport
- s (app / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / Foxtel 
- / Kayo)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Select 2 
- / JioHotstar\nGermany: watch.onefc.com (free)\nBrazil: ONE YouTube / Faceb
- ook / watch.onefc.com (free)\n\nFight card TBA\n\nEvent page: https://getc
- agetime.com/events/one-friday-fights-181/\nTimes and broadcasters can chan
- ge\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/one-friday-fights-181/
+ \nMain event: Petchsangwan Sor SamanGarmet def. Jomhod Wor. Uracha by Deci
+ sion (R3 3:00)\n\nTIMES\nThe Inner Circle pre-show (live.onefc.com): Fri D
+ ec 4 6:30 AM EST (11:30 UTC)\nONE Friday Fights: Fri Dec 4 8:30 AM EST (13
+ :30 UTC)\n\nWHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sk
+ y Sports (app / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / 
+ Foxtel / Kayo)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Se
+ lect 2 / JioHotstar\nGermany: watch.onefc.com (free)\nBrazil: ONE YouTube 
+ / Facebook / watch.onefc.com (free)\n\nFIGHT CARD\n— Main card —\nPetc
+ hsangwan Sor SamanGarmet vs. Jomhod Wor. Uracha (125 lb)\nPetsuphan Lookmu
+ angpetch vs. Anusorn Jitmuangnon (135 lb)\nKompikart Sor Tawanrung vs. Mar
+ ley Zwanenberg (170 lb)\n— Fight card —\nBurengnong Lukjaoporongtom vs
+ . Kritngern Gigpraram7 (135 lb)\nEduard Khubezhov vs. Oliver Axelsson (155
+  lb)\n— Main card —\nKumarnthong Jitmuangnon vs. Berkbarn Lukmuangpetc
+ h (135 lb)\nOscar Marquez vs. Julian Mayorga (155 lb)\nKosei Yoshida vs. W
+ alid Sakhraji (145 lb)\n— Prelims —\nPanpayak Jitmuangnon vs. Lamnamoo
+ nlek Or Atchariya (135 lb)\nPetchmuangsri Aodtukdaeng vs. Gingsanglek (135
+  lb)\nYonis Anane vs. Abdessamie Rhenimi (135 lb)\nCherry Duangjaiphor vs.
+  Kritpetch PK.Saenchai (125 lb)\n— Fight card —\nIlyas Musaev vs. Laur
+ i Suomela (145 lb)\n\nEvent page: https://getcagetime.com/events/one-frida
+ y-fights-181/\nTimes and broadcasters can change\; check the event page. F
+ rom CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/one-friday-fights-181/
 CATEGORIES:ONE,MMA
 STATUS:CONFIRMED
@@ -1119,21 +1132,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-hershey@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:BKFC Fight Night Hershey: Pague vs. Richman
 LOCATION:Giant Center\, Hershey\, Pennsylvania
-DESCRIPTION:TIMES\nMain card: Fri Dec 4 8:00 PM EST (01:00 UTC)\n\nWHERE TO
-  WATCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: T
- BA\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n—
-  Main card —\nDustin Pague vs. Mike Richman\nSam Alvey vs. Johnathan Mil
- ler\nMatthew Semelsberger vs. Michael Manno\nPat Carroll vs. Nelson Best\n
- Elijah Harris vs. Stevo Morris\nJay Haas vs. Eduardo Peralta\nColin Reeser
-  vs. Fabricio Berrun\n\nEvent page: https://getcagetime.com/events/bkfc-fi
- ght-night-hershey/\nTimes and broadcasters can change\; check the event pa
- ge. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/bkfc-fight-night-hersh
+ ey/\nMain event: Dustin Pague def. Mike Richman by KO/TKO (R4 2:00)\n\nTIM
+ ES\nMain card: Fri Dec 4 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited
+  States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: T
+ BA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —
+ \nDustin Pague vs. Mike Richman (170 lb)\nSam Alvey vs. Johnathan Miller\n
+ Matthew Semelsberger vs. Michael Manno (175 lb)\nBenjamin Moser vs. Julian
+  Valencia (135 lb)\nPat Carroll vs. Nelson Best\nBlaine Shutt vs. Hunter S
+ tarner (135 lb)\nJay Haas vs. Eduardo Peralta (145 lb)\nElijah Harris vs. 
+ Stevo Morris (155 lb)\n— Prelims —\nLex Ludlow vs. Mike Liberto (155 l
+ b)\nBrian Newman vs. Dale Reed\, Jr.\n\nEvent page: https://getcagetime.co
+ m/events/bkfc-fight-night-hershey/\nTimes and broadcasters can change\; ch
+ eck the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfc-fight-night-hershey/
 CATEGORIES:BKFC,MMA
 STATUS:CONFIRMED
@@ -1141,27 +1158,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-riyadh@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Riyadh: Adesanya vs. Kopylov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:TIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card: 
- Sat Dec 5 1:00 PM EST (18:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramo
- unt+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV /
-  TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2
- \nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsra
- el Adesanya vs. Roman Kopylov (Middleweight)\nIan Machado Garry vs. Yarosl
- av Amosov (Welterweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight)\
- nMairon Santos vs. Akbar Abdullaev (Lightweight)\nIon Cutelaba vs. Magomed
-  Tuchalov (Light Heavyweight)\n— Prelims —\nJafel Filho vs. Bruno Silv
- a (Flyweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)\n
- Jun Yong Park vs. Marco Tulio (Middleweight)\nMahammadali Osmanli vs. Pave
- l Andrusca (Bantamweight)\nMatthieu Duclos vs. Modestino Rodrigues (Middle
- weight)\nAbdul Hussein vs. Hecher Sosa (Bantamweight)\n\nEvent page: https
- ://getcagetime.com/events/ufc-fight-night-riyadh/\nTimes and broadcasters 
- can change\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/ufc-fight-night-riyadh
+ /\nMain event: Roman Kopylov def. Israel Adesanya by Decision (R5 5:00)\n\
+ nTIMES\nPrelims: Sat Dec 5 10:00 AM EST (15:00 UTC)\nMain card: Sat Dec 5 
+ 1:00 PM EST (18:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramount+\nUnit
+ ed Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / TVA Sport
+ s\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\nGermany:
+  DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nIsrael Adesany
+ a vs. Roman Kopylov (Middleweight)\nIan Machado Garry vs. Yaroslav Amosov 
+ (Welterweight)\nLuke Riley vs. Gabriel Santos (145 lb)\nLevan Chokheli vs.
+  Islam Dulatov (Welterweight)\nMairon Santos vs. Akbar Abdullaev (Lightwei
+ ght)\nIon Cutelaba vs. Magomed Tuchalov (Light Heavyweight)\n— Prelims 
+ —\nUran Satybaldiev vs. Ivan Gnizditskiy (Light Heavyweight)\nAbdul Huss
+ ein vs. Hecher Sosa (Bantamweight)\nElves Brener vs. Mateusz Rębecki (155
+  lb)\nMatthieu Duclos vs. Modestino Rodrigues (Middleweight)\nJafel Filho 
+ vs. Bruno Silva (Flyweight)\nMahammadali Osmanli vs. Pavel Andrusca (Banta
+ mweight)\nJun Yong Park vs. Marco Tulio (Middleweight)\nAnvarbek Daniyalbe
+ kov vs. Robert Bryczek (185 lb)\n\nEvent page: https://getcagetime.com/eve
+ nts/ufc-fight-night-riyadh/\nTimes and broadcasters can change\; check the
+  event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-riyadh/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
@@ -1169,30 +1190,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-99@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:OKTAGON 99: Aras vs. Flores
 LOCATION:Westfalenhalle\, Dortmund\, Germany
-DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
- shed): Sat Dec 5 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited States
- : OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (
- PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAG
- ON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Ma
- in card —\nKasim Aras vs. Ty Flores (Heavyweight)\nPatrick Vespaziani vs
- . Nicolaj Wagner (Heavyweight)\nEmir-Can Al vs. Adam Havran (Welterweight)
- \nAltin Zenuni vs. Tomáš Cigánik (Lightweight)\nMoh Eter vs. Tomáš Ho
- leček (Featherweight)\nAdam Pałasz vs. Marc Doussis (Heavyweight)\nAli G
- ündüz vs. Abdullah Sultani (Bantamweight)\nMurat Tüysüz vs. Jan Stanov
- ský (Lightweight)\nIwan Tagner vs. Bedirhan Kabak (Welterweight)\nHarun U
- zun vs. Aleksandar Stefanovic (Light Heavyweight)\nKhalid Taha vs. João P
- edro Saldanha (Catchweight (152 lb))\nMatěj Peňáz vs. Jonathan Figueroa
-  (Catchweight (190 lb))\nAhmad Chikh Mousa vs. Zinedine El Mahdi (Catchwei
- ght (151 lb))\n— Prelims —\nFurkan Ugur vs. Said Osmanov (Lightweight)
- \n\nEvent page: https://getcagetime.com/events/oktagon-99/\nTimes and broa
- dcasters can change\; check the event page. From CageTime (getcagetime.com
- ).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/oktagon-99/\nMain even
+ t: Kasim Aras def. Ty Flores by Decision (R5 5:00)\n\nTIMES\nEvent start (
+ official\; no separate main-card time published): Sat Dec 5 12:00 PM EST (
+ 17:00 UTC)\n\nWHERE TO WATCH\nUnited States: OKTAGON.TV (PPV)\nUnited King
+ dom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (PPV)\nAustralia: OKTAGON.TV (PP
+ V)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAGON.TV (PPV)\nGermany: RTL+\nBra
+ zil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Main card —\nKasim Aras vs. Ty 
+ Flores (Heavyweight)\nKhalid Taha vs. João Pedro Saldanha (Catchweight (1
+ 52 lb))\nPatrick Vespaziani vs. Nicolaj Wagner (Heavyweight)\nAltin Zenuni
+  vs. Tomáš Cigánik (Lightweight)\nAli Gündüz vs. Abdullah Sultani (Ba
+ ntamweight)\nMatěj Peňáz vs. Jonathan Figueroa (Catchweight (190 lb))\n
+ — Prelims —\nIwan Tagner vs. Jahn Blazejewski (170 lb)\n— Main card 
+ —\nMurat Tüysüz vs. Jan Stanovský (Lightweight)\nEmir-Can Al vs. Adam
+  Havran (Welterweight)\nAhmad Chikh Mousa vs. Zinedine El Mahdi (Catchweig
+ ht (151 lb))\nHarun Uzun vs. Aleksandar Stefanovic (Light Heavyweight)\nMo
+ h Eter vs. Tomáš Holeček (Featherweight)\n— Prelims —\nFurkan Ugur 
+ vs. Said Osmanov (Lightweight)\n\nEvent page: https://getcagetime.com/even
+ ts/oktagon-99/\nTimes and broadcasters can change\; check the event page. 
+ From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-99/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED
@@ -1200,30 +1222,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-216-newcastle@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T183000Z
 DTEND:20261205T213000Z
 SUMMARY:Cage Warriors 216: Newcastle (Countdown on official event page (lik
  ely prelims\; main card time not yet published))
 LOCATION:Vertu Arena\, Newcastle\, England
-DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
- card time not yet published): Sat Dec 5 1:30 PM EST (18:30 UTC)\nMain card
-  time not published yet\; this entry starts at the earliest listed time.\n
- \nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight
-  Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fig
- ht Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight
-  Pass\n\nFIGHT CARD\n— Main card —\nJosh Abraham vs. Miguel Haro (Feat
- herweight)\nStevie Lee vs. Cristiano Oliveira (Featherweight)\nGeorge Hard
- wick vs. Gavin Hughes (Lightweight)\nMichael Blair vs. Thomas Paull (Light
- weight)\nGeoff Pavey vs. Lewis Urquhart (Welterweight)\nMilad Ahady vs. Al
- exander O'Sullivan (Featherweight)\nJustin Burlinson vs. Farshad Nazarnia 
- (Middleweight)\nLeon Armes vs. Manny Akpan (Catchweight (148 lb))\nBailey 
- Gilbert vs. Julien Lopez (Featherweight)\nChris Bungard vs. Leon Aliu (Wel
- terweight)\nZanyar Kamaran vs. Kai Holmes (Featherweight)\n\nEvent page: h
- ttps://getcagetime.com/events/cage-warriors-216-newcastle/\nTimes and broa
- dcasters can change\; check the event page. From CageTime (getcagetime.com
- ).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-216-newc
+ astle/\nMain event: George Hardwick def. Gavin Hughes by KO/TKO (R1 2:50)\
+ n\nTIMES\nCountdown on official event page (likely prelims\; main card tim
+ e not yet published): Sat Dec 5 1:30 PM EST (18:30 UTC)\nMain card time no
+ t published yet\; this entry starts at the earliest listed time.\n\nWHERE 
+ TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight Pass\nC
+ anada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fight Pass\
+ nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight Pass\n\
+ nFIGHT CARD\n— Main card —\nGeorge Hardwick vs. Gavin Hughes (Lightwei
+ ght)\nJustin Burlinson vs. Farshad Nazarnia (Middleweight)\nJack Foote vs.
+  Sofian Bougamoun (135 lb)\nJosh Abraham vs. Miguel Haro (Featherweight)\n
+ Milad Ahady vs. Alexander O'Sullivan (Featherweight)\nStevie Lee vs. Crist
+ iano Oliveira (Featherweight)\nChris Bungard vs. Leon Aliu (Welterweight)\
+ nZanyar Kamaran vs. Kai Holmes (Featherweight)\nGeoff Pavey vs. Lewis Urqu
+ hart (Welterweight)\n— Prelims —\nFraser Paterson vs. Erick Alves (190
+  lb)\n— Main card —\nLeon Armes vs. Manny Akpan (Catchweight (148 lb))
+ \n— Fight card —\nChris Morris vs. Morgann Gbolou (170 lb)\n\nEvent pa
+ ge: https://getcagetime.com/events/cage-warriors-216-newcastle/\nTimes and
+  broadcasters can change\; check the event page. From CageTime (getcagetim
+ e.com).
 URL:https://getcagetime.com/events/cage-warriors-216-newcastle/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
@@ -1333,16 +1358,16 @@ DESCRIPTION:TIMES\nEarly prelims: Sat Dec 12 5:00 PM EST (22:00 UTC)\nPreli
  fice (main card)\nIndia: Sony TEN 2\nGermany: DAZN / UFC PPV on UFC Fight 
  Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nCharles Oliveir
  a vs. Diego Lopes (Lightweight)\nSergei Pavlovich vs. Alex Pereira (Heavyw
- eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nBaisangur Susurkae
- v vs. Damian Pinas (Middleweight)\nKyler Phillips vs. Ethyn Ewing (Bantamw
- eight)\n— Early prelims —\nJacqueline Cavalcanti vs. Michelle Montague
-  (Women's Bantamweight)\nJunior Tafa vs. Quentin Pasley (Light Heavyweight
- )\nNilson Rojas vs. Roque Conceição (Flyweight)\n— Prelims —\nChris 
- Padilla vs. Chase Hooper (Lightweight)\nNikolay Veretennikov vs. Ronald Hu
- mphrey (Welterweight)\nAngela Hill vs. Shanelle Dyer (Women's Strawweight)
- \n\nEvent page: https://getcagetime.com/events/ufc-335-oliveira-vs-lopes/\
- nTimes and broadcasters can change\; check the event page. From CageTime (
- getcagetime.com).
+ eight)\nBrandon Moreno vs. Charles Johnson (Flyweight)\nDamian Pinas vs. C
+ hris Ewert (Light Heavyweight)\nKyler Phillips vs. Ethyn Ewing (Bantamweig
+ ht)\n— Early prelims —\nJacqueline Cavalcanti vs. Michelle Montague (W
+ omen's Bantamweight)\nJunior Tafa vs. Quentin Pasley (Light Heavyweight)\n
+ Malcolm Wellmaker vs. John Yannis (Featherweight)\nNilson Rojas vs. Roque 
+ Conceição (Flyweight)\n— Prelims —\nChris Padilla vs. Chase Hooper (
+ Lightweight)\nChris Gutierrez vs. Cody Haddon (Bantamweight)\nAngela Hill 
+ vs. Shanelle Dyer (Women's Strawweight)\n\nEvent page: https://getcagetime
+ .com/events/ufc-335-oliveira-vs-lopes/\nTimes and broadcasters can change\
+ ; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-335-oliveira-vs-lopes/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED

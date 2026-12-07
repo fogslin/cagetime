@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bkfc-95-herring-vs-dodson@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261018T010000Z
 DTEND:20261018T040000Z
 SUMMARY:BKFC 95: Herring vs. Dodson
@@ -39,8 +39,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-clearwater-reber-vs-street@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261024T000000Z
 DTEND:20261024T030000Z
 SUMMARY:BKFC Fight Night Clearwater: Reber vs. Street
@@ -65,8 +65,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-96-glasgow-cooke-vs-weir@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T190000Z
 DTEND:20261107T220000Z
 SUMMARY:BKFC 96 Glasgow: Weir vs. Cohoon
@@ -93,8 +93,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-myrtle-beach-richardson-vs-oxendine@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T020000Z
 DTEND:20261121T050000Z
 SUMMARY:BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine
@@ -123,21 +123,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-hershey@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:BKFC Fight Night Hershey: Pague vs. Richman
 LOCATION:Giant Center\, Hershey\, Pennsylvania
-DESCRIPTION:TIMES\nMain card: Fri Dec 4 8:00 PM EST (01:00 UTC)\n\nWHERE TO
-  WATCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: T
- BA\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n—
-  Main card —\nDustin Pague vs. Mike Richman\nSam Alvey vs. Johnathan Mil
- ler\nMatthew Semelsberger vs. Michael Manno\nPat Carroll vs. Nelson Best\n
- Elijah Harris vs. Stevo Morris\nJay Haas vs. Eduardo Peralta\nColin Reeser
-  vs. Fabricio Berrun\n\nEvent page: https://getcagetime.com/events/bkfc-fi
- ght-night-hershey/\nTimes and broadcasters can change\; check the event pa
- ge. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/bkfc-fight-night-hersh
+ ey/\nMain event: Dustin Pague def. Mike Richman by KO/TKO (R4 2:00)\n\nTIM
+ ES\nMain card: Fri Dec 4 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited
+  States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: T
+ BA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —
+ \nDustin Pague vs. Mike Richman (170 lb)\nSam Alvey vs. Johnathan Miller\n
+ Matthew Semelsberger vs. Michael Manno (175 lb)\nBenjamin Moser vs. Julian
+  Valencia (135 lb)\nPat Carroll vs. Nelson Best\nBlaine Shutt vs. Hunter S
+ tarner (135 lb)\nJay Haas vs. Eduardo Peralta (145 lb)\nElijah Harris vs. 
+ Stevo Morris (155 lb)\n— Prelims —\nLex Ludlow vs. Mike Liberto (155 l
+ b)\nBrian Newman vs. Dale Reed\, Jr.\n\nEvent page: https://getcagetime.co
+ m/events/bkfc-fight-night-hershey/\nTimes and broadcasters can change\; ch
+ eck the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfc-fight-night-hershey/
 CATEGORIES:BKFC,MMA
 STATUS:CONFIRMED

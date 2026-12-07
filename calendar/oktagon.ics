@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:oktagon-95-skvor-vs-narkun@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:OKTAGON 95: Škvor vs. Narkun
@@ -39,8 +39,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-96-gogoladze-vs-klinkhammer@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261031T160000Z
 DTEND:20261031T190000Z
 SUMMARY:OKTAGON 96: Gogoladze vs. Ayari
@@ -70,8 +70,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-97-severino-vs-holzer@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T170000Z
 DTEND:20261107T200000Z
 SUMMARY:OKTAGON 97: Severino vs. Holzer
@@ -101,8 +101,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-98-legierski-vs-buchinger@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261121T170000Z
 DTEND:20261121T200000Z
 SUMMARY:OKTAGON 98: Legierski vs. Buchinger
@@ -131,30 +131,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-99@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:OKTAGON 99: Aras vs. Flores
 LOCATION:Westfalenhalle\, Dortmund\, Germany
-DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
- shed): Sat Dec 5 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited States
- : OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (
- PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAG
- ON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Ma
- in card —\nKasim Aras vs. Ty Flores (Heavyweight)\nPatrick Vespaziani vs
- . Nicolaj Wagner (Heavyweight)\nEmir-Can Al vs. Adam Havran (Welterweight)
- \nAltin Zenuni vs. Tomáš Cigánik (Lightweight)\nMoh Eter vs. Tomáš Ho
- leček (Featherweight)\nAdam Pałasz vs. Marc Doussis (Heavyweight)\nAli G
- ündüz vs. Abdullah Sultani (Bantamweight)\nMurat Tüysüz vs. Jan Stanov
- ský (Lightweight)\nIwan Tagner vs. Bedirhan Kabak (Welterweight)\nHarun U
- zun vs. Aleksandar Stefanovic (Light Heavyweight)\nKhalid Taha vs. João P
- edro Saldanha (Catchweight (152 lb))\nMatěj Peňáz vs. Jonathan Figueroa
-  (Catchweight (190 lb))\nAhmad Chikh Mousa vs. Zinedine El Mahdi (Catchwei
- ght (151 lb))\n— Prelims —\nFurkan Ugur vs. Said Osmanov (Lightweight)
- \n\nEvent page: https://getcagetime.com/events/oktagon-99/\nTimes and broa
- dcasters can change\; check the event page. From CageTime (getcagetime.com
- ).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/oktagon-99/\nMain even
+ t: Kasim Aras def. Ty Flores by Decision (R5 5:00)\n\nTIMES\nEvent start (
+ official\; no separate main-card time published): Sat Dec 5 12:00 PM EST (
+ 17:00 UTC)\n\nWHERE TO WATCH\nUnited States: OKTAGON.TV (PPV)\nUnited King
+ dom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (PPV)\nAustralia: OKTAGON.TV (PP
+ V)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAGON.TV (PPV)\nGermany: RTL+\nBra
+ zil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Main card —\nKasim Aras vs. Ty 
+ Flores (Heavyweight)\nKhalid Taha vs. João Pedro Saldanha (Catchweight (1
+ 52 lb))\nPatrick Vespaziani vs. Nicolaj Wagner (Heavyweight)\nAltin Zenuni
+  vs. Tomáš Cigánik (Lightweight)\nAli Gündüz vs. Abdullah Sultani (Ba
+ ntamweight)\nMatěj Peňáz vs. Jonathan Figueroa (Catchweight (190 lb))\n
+ — Prelims —\nIwan Tagner vs. Jahn Blazejewski (170 lb)\n— Main card 
+ —\nMurat Tüysüz vs. Jan Stanovský (Lightweight)\nEmir-Can Al vs. Adam
+  Havran (Welterweight)\nAhmad Chikh Mousa vs. Zinedine El Mahdi (Catchweig
+ ht (151 lb))\nHarun Uzun vs. Aleksandar Stefanovic (Light Heavyweight)\nMo
+ h Eter vs. Tomáš Holeček (Featherweight)\n— Prelims —\nFurkan Ugur 
+ vs. Said Osmanov (Lightweight)\n\nEvent page: https://getcagetime.com/even
+ ts/oktagon-99/\nTimes and broadcasters can change\; check the event page. 
+ From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-99/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED

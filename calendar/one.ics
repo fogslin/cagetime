@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:one-samurai-4-haggerty-vs-akimoto@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261017T063000Z
 DTEND:20261017T093000Z
 SUMMARY:ONE Samurai 4: Haggerty vs. Akimoto
@@ -44,8 +44,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-176@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261030T133000Z
 DTEND:20261030T163000Z
 SUMMARY:ONE Friday Fights 176
@@ -77,8 +77,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-177@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261106T133000Z
 DTEND:20261106T163000Z
 SUMMARY:ONE Friday Fights 177
@@ -112,8 +112,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-fight-night-49-gabriel-vs-rasulov@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261107T020000Z
 DTEND:20261107T050000Z
 SUMMARY:ONE Fight Night 49: Gabriel vs. Magomedov
@@ -142,8 +142,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-178@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261113T133000Z
 DTEND:20261113T163000Z
 SUMMARY:ONE Friday Fights 178
@@ -177,8 +177,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-samurai-5-pacio-vs-yamakita@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261118T083000Z
 DTEND:20261118T113000Z
 SUMMARY:ONE Samurai 5: Pacio vs. Yamakita
@@ -208,8 +208,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-179@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261120T133000Z
 DTEND:20261120T163000Z
 SUMMARY:ONE Friday Fights 179
@@ -243,8 +243,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-180@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261127T133000Z
 DTEND:20261127T163000Z
 SUMMARY:ONE Friday Fights 180
@@ -269,8 +269,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-samurai-6@getcagetime.com
-DTSTAMP:20261205T000000Z
-LAST-MODIFIED:20261205T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261202T083000Z
 DTEND:20261202T113000Z
 SUMMARY:ONE Samurai 6 (Event start per ONE Championship schedule (17:30 JST
@@ -297,21 +297,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-181@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART:20261204T133000Z
 DTEND:20261204T163000Z
 SUMMARY:ONE Friday Fights 181
 LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
-DESCRIPTION:TIMES\nThe Inner Circle pre-show (live.onefc.com): Fri Dec 4 6:
- 30 AM EST (11:30 UTC)\nONE Friday Fights: Fri Dec 4 8:30 AM EST (13:30 UTC
- )\n\nWHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sky Sport
- s (app / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / Foxtel 
- / Kayo)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Select 2 
- / JioHotstar\nGermany: watch.onefc.com (free)\nBrazil: ONE YouTube / Faceb
- ook / watch.onefc.com (free)\n\nFight card TBA\n\nEvent page: https://getc
- agetime.com/events/one-friday-fights-181/\nTimes and broadcasters can chan
- ge\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/one-friday-fights-181/
+ \nMain event: Petchsangwan Sor SamanGarmet def. Jomhod Wor. Uracha by Deci
+ sion (R3 3:00)\n\nTIMES\nThe Inner Circle pre-show (live.onefc.com): Fri D
+ ec 4 6:30 AM EST (11:30 UTC)\nONE Friday Fights: Fri Dec 4 8:30 AM EST (13
+ :30 UTC)\n\nWHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sk
+ y Sports (app / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / 
+ Foxtel / Kayo)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Se
+ lect 2 / JioHotstar\nGermany: watch.onefc.com (free)\nBrazil: ONE YouTube 
+ / Facebook / watch.onefc.com (free)\n\nFIGHT CARD\n— Main card —\nPetc
+ hsangwan Sor SamanGarmet vs. Jomhod Wor. Uracha (125 lb)\nPetsuphan Lookmu
+ angpetch vs. Anusorn Jitmuangnon (135 lb)\nKompikart Sor Tawanrung vs. Mar
+ ley Zwanenberg (170 lb)\n— Fight card —\nBurengnong Lukjaoporongtom vs
+ . Kritngern Gigpraram7 (135 lb)\nEduard Khubezhov vs. Oliver Axelsson (155
+  lb)\n— Main card —\nKumarnthong Jitmuangnon vs. Berkbarn Lukmuangpetc
+ h (135 lb)\nOscar Marquez vs. Julian Mayorga (155 lb)\nKosei Yoshida vs. W
+ alid Sakhraji (145 lb)\n— Prelims —\nPanpayak Jitmuangnon vs. Lamnamoo
+ nlek Or Atchariya (135 lb)\nPetchmuangsri Aodtukdaeng vs. Gingsanglek (135
+  lb)\nYonis Anane vs. Abdessamie Rhenimi (135 lb)\nCherry Duangjaiphor vs.
+  Kritpetch PK.Saenchai (125 lb)\n— Fight card —\nIlyas Musaev vs. Laur
+ i Suomela (145 lb)\n\nEvent page: https://getcagetime.com/events/one-frida
+ y-fights-181/\nTimes and broadcasters can change\; check the event page. F
+ rom CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/one-friday-fights-181/
 CATEGORIES:ONE,MMA
 STATUS:CONFIRMED

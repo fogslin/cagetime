@@ -1,7 +1,1691 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "note": "Results from Tapology event pages (fallback: the fighters' Tapology careers). result=null = no result published in those sources yet.",
  "events": [
+  {
+   "name": "UFC Fight Night Riyadh: Adesanya vs. Kopylov",
+   "promotion": "UFC",
+   "date": "2026-12-05",
+   "startUTC": "2026-12-05T18:00:00Z",
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2026-12-05T18:00:00Z"
+    },
+    {
+     "label": "Prelims",
+     "startUTC": "2026-12-05T15:00:00Z"
+    }
+   ],
+   "venue": "ANB Arena, Riyadh, Saudi Arabia",
+   "broadcasters": {
+    "US": "Paramount+",
+    "UK": "TNT Sports / HBO Max",
+    "IE": "TNT Sports",
+    "CA": "Sportsnet+ / City TV / TVA Sports",
+    "AU": "Paramount+",
+    "IN": "Sony TEN 2",
+    "DE": "DAZN",
+    "BR": "Paramount+"
+   },
+   "sources": [
+    "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+    "https://www.tapology.com/fightcenter/events/148816-ufc-fight-night",
+    "https://www.ufc.com/events",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026",
+    "https://en.wikipedia.org/wiki/List_of_UFC_events"
+   ],
+   "notes": "Times from the UFC.com event page (now listed): headline = main card 1:00 PM ET, prelims 10:00 AM ET. UFC.com lists the same 11 bouts as our card (Adesanya vs. Kopylov, Machado Garry vs. Amosov, ...). Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event. Wikipedia lists this as UFC Fight Night 295. Dec 3 update: Shara Magomedov was not cleared by UFC medical; Roman Kopylov replaces him vs. Adesanya (UFC.com Updates to UFC Saudi Arabia). Serghei Spivac vs. Mario Pinto was cancelled (Spivac injury).",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+    "asOf": "2026-12-05 14:12 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "ufc-fight-night-riyadh",
+   "tapology": "https://www.tapology.com/fightcenter/events/148816-ufc-fight-night",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 5,
+     "discipline": "MMA",
+     "a": "tap-79163-israel-adesanya",
+     "aName": "Israel Adesanya",
+     "b": "tap-138424-roman-kopylov",
+     "bName": "Roman Kopylov",
+     "odds": {
+      "a": -167,
+      "b": 135,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 5,
+      "time": "5:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-138424-roman-kopylov",
+      "winnerName": "Roman Kopylov"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 5,
+     "discipline": "MMA",
+     "a": "tap-171377-ian-garry",
+     "aName": "Ian Machado Garry",
+     "b": "tap-81129-yaroslav-amosov",
+     "bName": "Yaroslav Amosov",
+     "odds": {
+      "a": -154,
+      "b": 123,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 4,
+      "time": "3:48",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-171377-ian-garry",
+      "winnerName": "Ian Machado Garry"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "145 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Luke Riley",
+     "bName": "Gabriel Santos",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Luke Riley"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-198568-levan-chokheli",
+     "aName": "Levan Chokheli",
+     "b": "tap-143542-islam-dultakov",
+     "bName": "Islam Dulatov",
+     "odds": {
+      "a": 130,
+      "b": -162,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-198568-levan-chokheli",
+      "winnerName": "Levan Chokheli"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-194524-mairon-santos",
+     "aName": "Mairon Santos",
+     "b": "tap-275039-akbar-abdullaev",
+     "bName": "Akbar Abdullaev",
+     "odds": {
+      "a": 250,
+      "b": -320,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Head Kick",
+      "round": 2,
+      "time": "0:44",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-194524-mairon-santos",
+      "winnerName": "Mairon Santos"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-34843-ion-cutelaba",
+     "aName": "Ion Cutelaba",
+     "b": "tap-219695-magomed-tuchalov",
+     "bName": "Magomed Tuchalov",
+     "odds": {
+      "a": 150,
+      "b": -190,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-219695-magomed-tuchalov",
+      "winnerName": "Magomed Tuchalov"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-253924-uran-satybaldiev",
+     "aName": "Uran Satybaldiev",
+     "b": "tap-192710-ivan-gnizditskiy",
+     "bName": "Ivan Gnizditskiy",
+     "odds": {
+      "a": -150,
+      "b": 125,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Back Control",
+      "round": 2,
+      "time": "4:03",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-253924-uran-satybaldiev",
+      "winnerName": "Uran Satybaldiev"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-119949-abdul-hussein",
+     "aName": "Abdul Hussein",
+     "b": "tap-128530-hecher-sosa",
+     "bName": "Hecher Sosa",
+     "odds": {
+      "a": -200,
+      "b": 170,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-119949-abdul-hussein",
+      "winnerName": "Abdul Hussein"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "155 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Elves Brener",
+     "bName": "Mateusz Rębecki",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Back Mount",
+      "round": 2,
+      "time": "4:01",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Elves Brener"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-239830-matthieu-letho",
+     "aName": "Matthieu Duclos",
+     "b": "tap-321755-modestino-rodrigues-the-slenderman",
+     "bName": "Modestino Rodrigues",
+     "odds": {
+      "a": -126,
+      "b": 105,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-239830-matthieu-letho",
+      "winnerName": "Matthieu Duclos"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Flyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-46690-jafel-cavalcante-filho",
+     "aName": "Jafel Filho",
+     "b": "tap-55253-bruno-gustavo-aparecido-da-silva-bulldog",
+     "bName": "Bruno Silva",
+     "odds": {
+      "a": -139,
+      "b": 112,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Triangle Choke",
+      "round": 1,
+      "time": "3:23",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-46690-jafel-cavalcante-filho",
+      "winnerName": "Jafel Filho"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-382346-mehemmedeli-osmanali",
+     "aName": "Mahammadali Osmanli",
+     "b": "tap-288273-pavel-andrusca",
+     "bName": "Pavel Andrusca",
+     "odds": {
+      "a": 112,
+      "b": -137,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-288273-pavel-andrusca",
+      "winnerName": "Pavel Andrusca"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-64589-yoon-yong-park",
+     "aName": "Jun Yong Park",
+     "b": "tap-165750-marco-tulio-silva",
+     "bName": "Marco Tulio",
+     "odds": {
+      "a": 160,
+      "b": -190,
+      "books": 7
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-64589-yoon-yong-park",
+      "winnerName": "Jun Yong Park"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "185 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Anvarbek Daniyalbekov",
+     "bName": "Robert Bryczek",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Anvarbek Daniyalbekov"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-07",
+   "resultCount": 14
+  },
+  {
+   "name": "OKTAGON 99: Aras vs. Flores",
+   "promotion": "OKTAGON",
+   "date": "2026-12-05",
+   "startUTC": "2026-12-05T17:00:00Z",
+   "times": [
+    {
+     "label": "Event start (official; no separate main-card time published)",
+     "startUTC": "2026-12-05T17:00:00Z"
+    }
+   ],
+   "venue": "Westfalenhalle, Dortmund, Germany",
+   "broadcasters": {
+    "US": "OKTAGON.TV (PPV)",
+    "UK": "OKTAGON.TV (PPV)",
+    "CA": "OKTAGON.TV (PPV)",
+    "AU": "OKTAGON.TV (PPV)",
+    "IE": "OKTAGON.TV (PPV)",
+    "IN": "OKTAGON.TV (PPV)",
+    "DE": "RTL+",
+    "BR": "OKTAGON.TV (PPV)"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/145012-oktagon-98",
+    "https://blogs.rdxsports.com/oktagon-mma-strikes-multi-year-deal-with-rtl-in-germany/",
+    "https://plus.rtl.de/rtlplus-root/oktagon-mma-main-root-service-f_19",
+    "https://oktagonmma.com/en/events/oktagon-99-dortmund/",
+    "https://oktagonmma.com/en/my-first-ppv/"
+   ],
+   "notes": "Start 17:00 local per the official event page. Official: PPV live stream on OKTAGON.TV worldwide (not geo-blocked), except Germany/Austria/Switzerland (RTL+, exclusive DACH deal) and Poland (TVP Sport).",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/oktagon-4484",
+    "asOf": "2026-12-05 14:12 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "oktagon-99",
+   "tapology": "https://www.tapology.com/fightcenter/events/145012-oktagon-98",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Heavyweight",
+     "rounds": 5,
+     "discipline": "MMA",
+     "a": "tap-203409-kasim-aras",
+     "aName": "Kasim Aras",
+     "b": "tap-80553-tyler-flores",
+     "bName": "Ty Flores",
+     "odds": {
+      "a": 120,
+      "b": -163,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 5,
+      "time": "5:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-203409-kasim-aras",
+      "winnerName": "Kasim Aras"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (152 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-49979-khalid-taha",
+     "aName": "Khalid Taha",
+     "b": "tap-116070-joo-pedro-saldanha",
+     "bName": "João Pedro Saldanha",
+     "odds": {
+      "a": -350,
+      "b": 250,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Ground and Pound",
+      "round": 1,
+      "time": "3:08",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-49979-khalid-taha",
+      "winnerName": "Khalid Taha"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-331748-patrick-vespaziani",
+     "aName": "Patrick Vespaziani",
+     "b": "tap-40739-nikolaj-wagner",
+     "bName": "Nicolaj Wagner",
+     "odds": {
+      "a": -549,
+      "b": 350,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Right Hook to Ground Strikes",
+      "round": 2,
+      "time": "0:21",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-40739-nikolaj-wagner",
+      "winnerName": "Nicolaj Wagner"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-222410-altan-zenuni",
+     "aName": "Altin Zenuni",
+     "b": "tap-199593-tomas-ciganik",
+     "bName": "Tomáš Cigánik",
+     "odds": {
+      "a": -300,
+      "b": 210,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-199593-tomas-ciganik",
+      "winnerName": "Tomáš Cigánik"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-341786-ali-gunduz",
+     "aName": "Ali Gündüz",
+     "b": "tap-390307-abdullah-sultani",
+     "bName": "Abdullah Sultani",
+     "odds": {
+      "a": -175,
+      "b": 130,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-390307-abdullah-sultani",
+      "winnerName": "Abdullah Sultani"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (190 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-112719-matj-pez",
+     "aName": "Matěj Peňáz",
+     "b": "tap-139161-jonathan-figueroa-el-picante",
+     "bName": "Jonathan Figueroa",
+     "odds": {
+      "a": -2000,
+      "b": 700,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches, Kick and Ground Strikes",
+      "round": 1,
+      "time": "3:52",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-112719-matj-pez",
+      "winnerName": "Matěj Peňáz"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "170 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-342410-iwan-tagner",
+     "aName": "Iwan Tagner",
+     "bName": "Jahn Blazejewski",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Back Mount",
+      "round": 3,
+      "time": "1:28",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-342410-iwan-tagner",
+      "winnerName": "Iwan Tagner"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-341218-murat-tuysuz",
+     "aName": "Murat Tüysüz",
+     "b": "tap-197428-jan-stanovsky",
+     "bName": "Jan Stanovský",
+     "odds": {
+      "a": 163,
+      "b": -225,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-341218-murat-tuysuz",
+      "winnerName": "Murat Tüysüz"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-273407-emir-can-al",
+     "aName": "Emir-Can Al",
+     "b": "tap-400912-adam-havran",
+     "bName": "Adam Havran",
+     "odds": {
+      "a": -225,
+      "b": 163,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-400912-adam-havran",
+      "winnerName": "Adam Havran"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (151 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-312903-ahmad-chikh-mousa-golden-boy",
+     "aName": "Ahmad Chikh Mousa",
+     "b": "tap-349914-zinedine-elmahdi",
+     "bName": "Zinedine El Mahdi",
+     "odds": {
+      "a": -1000,
+      "b": 500,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-349914-zinedine-elmahdi",
+      "winnerName": "Zinedine El Mahdi"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-319289-harun-uzun",
+     "aName": "Harun Uzun",
+     "b": "tap-4762-alexander-stefanovic",
+     "bName": "Aleksandar Stefanovic",
+     "odds": {
+      "a": -163,
+      "b": 120,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 1,
+      "time": "0:59",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-319289-harun-uzun",
+      "winnerName": "Harun Uzun"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-139737-mo-eter",
+     "aName": "Moh Eter",
+     "b": "tap-209231-tomas-holecek",
+     "bName": "Tomáš Holeček",
+     "odds": {
+      "a": 175,
+      "b": -250,
+      "books": 1
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Retirement",
+      "round": 1,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-209231-tomas-holecek",
+      "winnerName": "Tomáš Holeček"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-381071-furkan-ugur",
+     "aName": "Furkan Ugur",
+     "b": "tap-213131-said-osmanov",
+     "bName": "Said Osmanov",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-213131-said-osmanov",
+      "winnerName": "Said Osmanov"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-07",
+   "cardDroppedFromTapology": [
+    "Iwan Tagner vs Bedirhan Kabak"
+   ],
+   "cancelledBouts": [
+    {
+     "a": "tap-199188-adam-palasz",
+     "aName": "Adam Pałasz",
+     "b": "tap-176334-marc-doussis",
+     "bName": "Marc Doussis"
+    }
+   ],
+   "resultCount": 13
+  },
+  {
+   "name": "Cage Warriors 216: Newcastle",
+   "promotion": "Cage Warriors",
+   "date": "2026-12-05",
+   "times": [
+    {
+     "label": "Countdown on official event page (likely prelims; main card time not yet published)",
+     "startUTC": "2026-12-05T18:30:00Z"
+    }
+   ],
+   "venue": "Vertu Arena, Newcastle, England",
+   "broadcasters": {
+    "US": "UFC Fight Pass",
+    "UK": "UFC Fight Pass",
+    "CA": "UFC Fight Pass",
+    "AU": "UFC Fight Pass",
+    "IE": "UFC Fight Pass",
+    "IN": "UFC Fight Pass",
+    "DE": "UFC Fight Pass",
+    "BR": "UFC Fight Pass"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/147408-cage-warriors",
+    "https://cagewarriors.com/cage-warriors-events/",
+    "https://cagewarriors.com/cw-newcastle-dec-5th/",
+    "https://cagewarriors.com/cw-211-rome-official-fight-card-broadcast-times/"
+   ],
+   "notes": "Start time = the official event page countdown (re-read 2026-11-02; it now ends 1 h later than when first read, after UK clocks went back). On CW 212 the countdown ended 30 min before the published prelims start, so treat it as approximate; main card time is announced in fight week. Cage Warriors events stream on UFC Fight Pass (official site).",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/cage-warriors-216-4488",
+    "asOf": "2026-12-05 14:12 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "cage-warriors-216-newcastle",
+   "tapology": "https://www.tapology.com/fightcenter/events/147408-cage-warriors",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-64203-george-hardwick",
+     "aName": "George Hardwick",
+     "b": "tap-71975-gavin-hughes",
+     "bName": "Gavin Hughes",
+     "odds": {
+      "a": -637,
+      "b": 400,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Body Kick to Ground Punches",
+      "round": 1,
+      "time": "2:50",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-64203-george-hardwick",
+      "winnerName": "George Hardwick"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-72469-justin-burlinson",
+     "aName": "Justin Burlinson",
+     "b": "tap-319632-farshad-nazarnia",
+     "bName": "Farshad Nazarnia",
+     "odds": {
+      "a": -161,
+      "b": 117,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Mounted Guillotine Choke",
+      "round": 1,
+      "time": "3:44",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-72469-justin-burlinson",
+      "winnerName": "Justin Burlinson"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Jack Foote",
+     "bName": "Sofian Bougamoun",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 1,
+      "time": "1:18",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Jack Foote"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-69897-josh-abraham",
+     "aName": "Josh Abraham",
+     "b": "tap-35730-miguel-haro",
+     "bName": "Miguel Haro",
+     "odds": {
+      "a": -175,
+      "b": 126,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 2,
+      "time": "0:52",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-69897-josh-abraham",
+      "winnerName": "Josh Abraham"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-72472-milad-ahady",
+     "aName": "Milad Ahady",
+     "b": "tap-84854-alexander-osullivan",
+     "bName": "Alexander O'Sullivan",
+     "odds": {
+      "a": -101,
+      "b": -135,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Knees and Punches",
+      "round": 1,
+      "time": "4:31",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-84854-alexander-osullivan",
+      "winnerName": "Alexander O'Sullivan"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-418424-stevie-lee",
+     "aName": "Stevie Lee",
+     "b": "tap-312676-cristiano-oliveira",
+     "bName": "Cristiano Oliveira",
+     "odds": {
+      "a": -659,
+      "b": 400,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Right Jab to Ground Punches",
+      "round": 3,
+      "time": "4:15",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-418424-stevie-lee",
+      "winnerName": "Stevie Lee"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-25330-chris-bungyard",
+     "aName": "Chris Bungard",
+     "b": "tap-145465-leon-aliu",
+     "bName": "Leon Aliu",
+     "odds": {
+      "a": -347,
+      "b": 240,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-145465-leon-aliu",
+      "winnerName": "Leon Aliu"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-344963-zanyar-kamaran",
+     "aName": "Zanyar Kamaran",
+     "b": "tap-135152-kai-holmes",
+     "bName": "Kai Holmes",
+     "odds": {
+      "a": -202,
+      "b": 147,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-344963-zanyar-kamaran",
+      "winnerName": "Zanyar Kamaran"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-317731-geoff-pavey",
+     "aName": "Geoff Pavey",
+     "b": "tap-348322-lewis-urquhart",
+     "bName": "Lewis Urquhart",
+     "odds": {
+      "a": 180,
+      "b": -254,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punches (Standing TKO)",
+      "round": 1,
+      "time": "3:06",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-348322-lewis-urquhart",
+      "winnerName": "Lewis Urquhart"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "190 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Fraser Paterson",
+     "bName": "Erick Alves",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Back Mount",
+      "round": 1,
+      "time": "0:29",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Fraser Paterson"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (148 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-304696-leon-armes",
+     "aName": "Leon Armes",
+     "b": "tap-86653-manny-akpan",
+     "bName": "Manny Akpan",
+     "odds": {
+      "a": -184,
+      "b": 134,
+      "books": 2
+     },
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-304696-leon-armes",
+      "winnerName": "Leon Armes"
+     }
+    },
+    {
+     "weightClass": "170 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Chris Morris",
+     "bName": "Morgann Gbolou",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Back Mount",
+      "round": 2,
+      "time": "3:48",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Chris Morris"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-07",
+   "cardDroppedFromTapology": [
+    "Bailey Gilbert vs Julien Lopez"
+   ],
+   "cancelledBouts": [
+    {
+     "a": "tap-171433-michael-blair",
+     "aName": "Michael Blair",
+     "b": "tap-71414-thomas-paul",
+     "bName": "Thomas Paull"
+    }
+   ],
+   "resultCount": 12
+  },
+  {
+   "name": "BKFC Fight Night Hershey: Pague vs. Richman",
+   "promotion": "BKFC",
+   "date": "2026-12-04",
+   "startUTC": "2026-12-05T01:00:00Z",
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2026-12-05T01:00:00Z"
+    }
+   ],
+   "venue": "Giant Center, Hershey, Pennsylvania",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/148983-bkfc-fight-night-hershey",
+    "https://www.bkfc.com/events/bkfc-fight-night-hershey"
+   ],
+   "notes": "Bare-knuckle. Main card 8:00 PM ET per BKFC.com event page (free-fights start time not yet listed). Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+).",
+   "id": "bkfc-fight-night-hershey",
+   "tapology": "https://www.tapology.com/fightcenter/events/148983-bkfc-fight-night-hershey",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "170 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-4059-dustin-pague-the-disciple",
+     "aName": "Dustin Pague",
+     "b": "tap-11407-mike-richman-the-marine",
+     "bName": "Mike Richman",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 4,
+      "time": "2:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-4059-dustin-pague-the-disciple",
+      "winnerName": "Dustin Pague"
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-sam-alvey",
+     "aName": "Sam Alvey",
+     "b": "tap-355473-jonathan-miller-slugga",
+     "bName": "Johnathan Miller",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 2,
+      "time": "2:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-sam-alvey",
+      "winnerName": "Sam Alvey"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "175 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-98220-matthew-semelsberger",
+     "aName": "Matthew Semelsberger",
+     "b": "tap-54916-michael-manno",
+     "bName": "Michael Manno",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 5,
+      "time": "2:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-98220-matthew-semelsberger",
+      "winnerName": "Matthew Semelsberger"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "135 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "aName": "Benjamin Moser",
+     "bName": "Julian Valencia",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 1,
+      "time": "1:58",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerName": "Benjamin Moser"
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-481626-pat-carroll",
+     "aName": "Pat Carroll",
+     "b": "tap-234705-nelson-best",
+     "bName": "Nelson Best",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 1,
+      "time": "1:46",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-481626-pat-carroll",
+      "winnerName": "Pat Carroll"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "135 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "aName": "Blaine Shutt",
+     "bName": "Hunter Starner",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 2,
+      "time": "2:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerName": "Blaine Shutt"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "145 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-jay-haas",
+     "aName": "Jay Haas",
+     "b": "tap-168153-eduardo-peralta",
+     "bName": "Eduardo Peralta",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 2,
+      "time": "2:00",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-168153-eduardo-peralta",
+      "winnerName": "Eduardo Peralta"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "155 lb",
+     "rounds": 5,
+     "discipline": "Bare-knuckle",
+     "a": "tap-77891-elijah-harris",
+     "aName": "Elijah Harris",
+     "b": "tap-128470-steve-morris",
+     "bName": "Stevo Morris",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 1,
+      "time": "0:25",
+      "of": 5,
+      "source": "tapology-event",
+      "winnerId": "tap-77891-elijah-harris",
+      "winnerName": "Elijah Harris"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "155 lb",
+     "rounds": 3,
+     "discipline": "Bare-knuckle",
+     "a": "tap-48538-lex-ludlow",
+     "aName": "Lex Ludlow",
+     "bName": "Mike Liberto",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": null,
+      "round": 1,
+      "time": "2:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerId": "tap-48538-lex-ludlow",
+      "winnerName": "Lex Ludlow"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "rounds": 3,
+     "discipline": "Bare-knuckle",
+     "aName": "Brian Newman",
+     "bName": "Dale Reed, Jr.",
+     "result": {
+      "outcome": "draw",
+      "winner": null,
+      "method": "Draw",
+      "detail": "Majority",
+      "round": 3,
+      "time": "2:00",
+      "of": 3,
+      "source": "tapology-event"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-07",
+   "cancelledBouts": [
+    {
+     "a": "tap-384032-colin-reeser",
+     "aName": "Colin Reeser",
+     "b": "tap-463043-fabricio-berrun",
+     "bName": "Fabricio Berrun"
+    }
+   ],
+   "resultCount": 10
+  },
+  {
+   "name": "ONE Friday Fights 181",
+   "promotion": "ONE",
+   "date": "2026-12-04",
+   "startUTC": "2026-12-04T13:30:00Z",
+   "times": [
+    {
+     "label": "ONE Friday Fights",
+     "startUTC": "2026-12-04T13:30:00Z"
+    },
+    {
+     "label": "The Inner Circle pre-show (live.onefc.com)",
+     "startUTC": "2026-12-04T11:30:00Z"
+    }
+   ],
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/147741-one-friday-fights-181",
+    "https://faq.beincontent.com/hc/en-us/articles/48622526939539-Which-events-does-beIN-SPORTS-in-North-America-have-broadcast-rights-to",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
+    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
+    "https://www.onefc.com/events/one-friday-fights-181/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-34-and-one-friday-fights-174-live-on-october-9/",
+    "https://live.onefc.com/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-36-and-one-friday-fights-176-live-on-october-30/"
+   ],
+   "notes": "Time = ONE Friday Fights broadcast (8:30 PM ICT). ONE.com lists this as a doubleheader starting 6:30 PM ICT with The Inner Circle 41 (live.onefc.com only); ONE's Friday Fights 174/175 guides put the Friday Fights broadcast 2 h after the opener — verify in fight week. Tapology lists broadcast: YouTube — not confirmed per country. Broadcasters from ONE's current rights deals (beIN SPORTS North America, ESPN Australia, Sky Sports UK & Ireland, Star/JioStar India), as confirmed on ONE's Friday Fights 175 watch guide; Germany (watch.onefc.com) and Brazil (ONE YouTube/Facebook/watch.onefc.com) as on ONE's Friday Fights 176 watch guide; the card-specific guide comes out in fight week.",
+   "id": "one-friday-fights-181",
+   "tapology": "https://www.tapology.com/fightcenter/events/147741-one-friday-fights-181",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "125 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Petchsangwan Sor SamanGarmet",
+     "bName": "Jomhod Wor. Uracha",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Petchsangwan Sor SamanGarmet"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Petsuphan Lookmuangpetch",
+     "bName": "Anusorn Jitmuangnon",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": null,
+      "round": null,
+      "time": null,
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Petsuphan Lookmuangpetch"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "170 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Kompikart Sor Tawanrung",
+     "bName": "Marley Zwanenberg",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Doctor Stoppage (Cut)",
+      "round": 1,
+      "time": "2:03",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Kompikart Sor Tawanrung"
+     }
+    },
+    {
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Burengnong Lukjaoporongtom",
+     "bName": "Kritngern Gigpraram7",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 1,
+      "time": "1:53",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Burengnong Lukjaoporongtom"
+     }
+    },
+    {
+     "weightClass": "155 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Eduard Khubezhov",
+     "bName": "Oliver Axelsson",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Ground and Pound",
+      "round": 2,
+      "time": "3:36",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Eduard Khubezhov"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Kumarnthong Jitmuangnon",
+     "bName": "Berkbarn Lukmuangpetch",
+     "result": {
+      "outcome": "nc",
+      "winner": null,
+      "method": "No contest",
+      "detail": "Accidental Eye Poke",
+      "round": 3,
+      "time": "0:30",
+      "of": 3,
+      "source": "tapology-event"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "155 lb",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Oscar Marquez",
+     "bName": "Julian Mayorga",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Oscar Marquez"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "145 lb",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "aName": "Kosei Yoshida",
+     "bName": "Walid Sakhraji",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Kosei Yoshida"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Kickboxing",
+     "aName": "Panpayak Jitmuangnon",
+     "bName": "Lamnamoonlek Or Atchariya",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Panpayak Jitmuangnon"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Petchmuangsri Aodtukdaeng",
+     "bName": "Gingsanglek",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Petchmuangsri Aodtukdaeng"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "135 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Yonis Anane",
+     "bName": "Abdessamie Rhenimi",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Yonis Anane"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "125 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Cherry Duangjaiphor",
+     "bName": "Kritpetch PK.Saenchai",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Cherry Duangjaiphor"
+     }
+    },
+    {
+     "weightClass": "145 lb",
+     "rounds": 3,
+     "discipline": "Muay Thai",
+     "aName": "Ilyas Musaev",
+     "bName": "Lauri Suomela",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "3 Knockdowns",
+      "round": 2,
+      "time": "2:18",
+      "of": 3,
+      "source": "tapology-event",
+      "winnerName": "Ilyas Musaev"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-07",
+   "resultCount": 13
+  },
   {
    "name": "ONE Samurai 6",
    "promotion": "ONE",

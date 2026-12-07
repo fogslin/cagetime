@@ -12,820 +12,6 @@
  },
  "events": [
   {
-   "name": "ONE Friday Fights 181",
-   "promotion": "ONE",
-   "date": "2026-12-04",
-   "startUTC": "2026-12-04T13:30:00Z",
-   "venue": "Lumpinee Stadium, Bangkok, Thailand",
-   "broadcasters": {
-    "US": "beIN SPORTS",
-    "UK": "Sky Sports (app / YouTube)",
-    "CA": "beIN SPORTS",
-    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
-    "IE": "Sky Sports (app / YouTube)",
-    "IN": "Star Sports Select 2 / JioHotstar",
-    "DE": "watch.onefc.com (free)",
-    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
-   },
-   "sources": [
-    "https://www.tapology.com/fightcenter/events/147741-one-friday-fights-181",
-    "https://faq.beincontent.com/hc/en-us/articles/48622526939539-Which-events-does-beIN-SPORTS-in-North-America-have-broadcast-rights-to",
-    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
-    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
-    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
-    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
-    "https://www.onefc.com/events/one-friday-fights-181/",
-    "https://www.onefc.com/news/how-to-watch-the-inner-circle-34-and-one-friday-fights-174-live-on-october-9/",
-    "https://live.onefc.com/",
-    "https://www.onefc.com/news/how-to-watch-the-inner-circle-36-and-one-friday-fights-176-live-on-october-30/"
-   ],
-   "notes": "Time = ONE Friday Fights broadcast (8:30 PM ICT). ONE.com lists this as a doubleheader starting 6:30 PM ICT with The Inner Circle 41 (live.onefc.com only); ONE's Friday Fights 174/175 guides put the Friday Fights broadcast 2 h after the opener — verify in fight week. Tapology lists broadcast: YouTube — not confirmed per country. Broadcasters from ONE's current rights deals (beIN SPORTS North America, ESPN Australia, Sky Sports UK & Ireland, Star/JioStar India), as confirmed on ONE's Friday Fights 175 watch guide; Germany (watch.onefc.com) and Brazil (ONE YouTube/Facebook/watch.onefc.com) as on ONE's Friday Fights 176 watch guide; the card-specific guide comes out in fight week.",
-   "card": {
-    "status": "tba",
-    "updated": "2026-10-17",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/147741-one-friday-fights-181"
-    ],
-    "bouts": []
-   },
-   "id": "one-friday-fights-181",
-   "times": [
-    {
-     "label": "ONE Friday Fights",
-     "startUTC": "2026-12-04T13:30:00Z"
-    },
-    {
-     "label": "The Inner Circle pre-show (live.onefc.com)",
-     "startUTC": "2026-12-04T11:30:00Z"
-    }
-   ]
-  },
-  {
-   "name": "BKFC Fight Night Hershey: Pague vs. Richman",
-   "promotion": "BKFC",
-   "date": "2026-12-04",
-   "startUTC": "2026-12-05T01:00:00Z",
-   "venue": "Giant Center, Hershey, Pennsylvania",
-   "broadcasters": {
-    "US": "TBA",
-    "UK": "TBA",
-    "CA": "TBA",
-    "AU": "TBA",
-    "IE": "TBA",
-    "IN": "TBA",
-    "DE": "TBA",
-    "BR": "TBA"
-   },
-   "sources": [
-    "https://www.tapology.com/fightcenter/events/148983-bkfc-fight-night-hershey",
-    "https://www.bkfc.com/events/bkfc-fight-night-hershey"
-   ],
-   "notes": "Bare-knuckle. Main card 8:00 PM ET per BKFC.com event page (free-fights start time not yet listed). Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+).",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-03",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/148983-bkfc-fight-night-hershey"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-4059-dustin-pague-the-disciple",
-      "aName": "Dustin Pague",
-      "b": "tap-11407-mike-richman-the-marine",
-      "bName": "Mike Richman"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-sam-alvey",
-      "aName": "Sam Alvey",
-      "b": "tap-355473-jonathan-miller-slugga",
-      "bName": "Johnathan Miller"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-98220-matthew-semelsberger",
-      "aName": "Matthew Semelsberger",
-      "b": "tap-54916-michael-manno",
-      "bName": "Michael Manno"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-481626-pat-carroll",
-      "aName": "Pat Carroll",
-      "b": "tap-234705-nelson-best",
-      "bName": "Nelson Best"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-77891-elijah-harris",
-      "aName": "Elijah Harris",
-      "b": "tap-128470-steve-morris",
-      "bName": "Stevo Morris"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-jay-haas",
-      "aName": "Jay Haas",
-      "b": "tap-168153-eduardo-peralta",
-      "bName": "Eduardo Peralta"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-384032-colin-reeser",
-      "aName": "Colin Reeser",
-      "b": "tap-463043-fabricio-berrun",
-      "bName": "Fabricio Berrun"
-     }
-    ],
-    "note": "Records shown are professional MMA records (Tapology); bare-knuckle records are not included. Partially announced card (7 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "bkfc-fight-night-hershey",
-   "times": [
-    {
-     "label": "Main card",
-     "startUTC": "2026-12-05T01:00:00Z"
-    }
-   ]
-  },
-  {
-   "name": "UFC Fight Night Riyadh: Adesanya vs. Kopylov",
-   "promotion": "UFC",
-   "date": "2026-12-05",
-   "startUTC": "2026-12-05T18:00:00Z",
-   "venue": "ANB Arena, Riyadh, Saudi Arabia",
-   "broadcasters": {
-    "US": "Paramount+",
-    "UK": "TNT Sports / HBO Max",
-    "IE": "TNT Sports",
-    "CA": "Sportsnet+ / City TV / TVA Sports",
-    "AU": "Paramount+",
-    "IN": "Sony TEN 2",
-    "DE": "DAZN",
-    "BR": "Paramount+"
-   },
-   "sources": [
-    "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-    "https://www.tapology.com/fightcenter/events/148816-ufc-fight-night",
-    "https://www.ufc.com/events",
-    "https://www.ufc.com/news/how-watch-and-stream-ufc",
-    "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026",
-    "https://en.wikipedia.org/wiki/List_of_UFC_events"
-   ],
-   "notes": "Times from the UFC.com event page (now listed): headline = main card 1:00 PM ET, prelims 10:00 AM ET. UFC.com lists the same 11 bouts as our card (Adesanya vs. Kopylov, Machado Garry vs. Amosov, ...). Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event. Wikipedia lists this as UFC Fight Night 295. Dec 3 update: Shara Magomedov was not cleared by UFC medical; Roman Kopylov replaces him vs. Adesanya (UFC.com Updates to UFC Saudi Arabia). Serghei Spivac vs. Mario Pinto was cancelled (Spivac injury).",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-30",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/148816-ufc-fight-night",
-     "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-79163-israel-adesanya",
-      "aName": "Israel Adesanya",
-      "b": "tap-138424-roman-kopylov",
-      "bName": "Roman Kopylov",
-      "odds": {
-       "a": -167,
-       "b": 135,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-171377-ian-garry",
-      "aName": "Ian Machado Garry",
-      "b": "tap-81129-yaroslav-amosov",
-      "bName": "Yaroslav Amosov",
-      "odds": {
-       "a": -154,
-       "b": 123,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-198568-levan-chokheli",
-      "aName": "Levan Chokheli",
-      "b": "tap-143542-islam-dultakov",
-      "bName": "Islam Dulatov",
-      "odds": {
-       "a": 130,
-       "b": -162,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-194524-mairon-santos",
-      "aName": "Mairon Santos",
-      "b": "tap-275039-akbar-abdullaev",
-      "bName": "Akbar Abdullaev",
-      "odds": {
-       "a": 250,
-       "b": -320,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Light Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-34843-ion-cutelaba",
-      "aName": "Ion Cutelaba",
-      "b": "tap-219695-magomed-tuchalov",
-      "bName": "Magomed Tuchalov",
-      "odds": {
-       "a": 150,
-       "b": -190,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Flyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-46690-jafel-cavalcante-filho",
-      "aName": "Jafel Filho",
-      "b": "tap-55253-bruno-gustavo-aparecido-da-silva-bulldog",
-      "bName": "Bruno Silva",
-      "odds": {
-       "a": -139,
-       "b": 112,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Light Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-253924-uran-satybaldiev",
-      "aName": "Uran Satybaldiev",
-      "b": "tap-192710-ivan-gnizditskiy",
-      "bName": "Ivan Gnizditskiy",
-      "odds": {
-       "a": -150,
-       "b": 125,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-64589-yoon-yong-park",
-      "aName": "Jun Yong Park",
-      "b": "tap-165750-marco-tulio-silva",
-      "bName": "Marco Tulio",
-      "odds": {
-       "a": 160,
-       "b": -190,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Bantamweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-382346-mehemmedeli-osmanali",
-      "aName": "Mahammadali Osmanli",
-      "b": "tap-288273-pavel-andrusca",
-      "bName": "Pavel Andrusca",
-      "odds": {
-       "a": 112,
-       "b": -137,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-239830-matthieu-letho",
-      "aName": "Matthieu Duclos",
-      "b": "tap-321755-modestino-rodrigues-the-slenderman",
-      "bName": "Modestino Rodrigues",
-      "odds": {
-       "a": -126,
-       "b": 105,
-       "books": 7
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Bantamweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-119949-abdul-hussein",
-      "aName": "Abdul Hussein",
-      "b": "tap-128530-hecher-sosa",
-      "bName": "Hecher Sosa",
-      "odds": {
-       "a": -200,
-       "b": 170,
-       "books": 7
-      }
-     }
-    ],
-    "note": "Partially announced card (11 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "ufc-fight-night-riyadh",
-   "times": [
-    {
-     "label": "Main card",
-     "startUTC": "2026-12-05T18:00:00Z"
-    },
-    {
-     "label": "Prelims",
-     "startUTC": "2026-12-05T15:00:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
-    "asOf": "2026-12-05 14:12 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
-   "name": "Cage Warriors 216: Newcastle",
-   "promotion": "Cage Warriors",
-   "date": "2026-12-05",
-   "startUTC": null,
-   "venue": "Vertu Arena, Newcastle, England",
-   "broadcasters": {
-    "US": "UFC Fight Pass",
-    "UK": "UFC Fight Pass",
-    "CA": "UFC Fight Pass",
-    "AU": "UFC Fight Pass",
-    "IE": "UFC Fight Pass",
-    "IN": "UFC Fight Pass",
-    "DE": "UFC Fight Pass",
-    "BR": "UFC Fight Pass"
-   },
-   "sources": [
-    "https://www.tapology.com/fightcenter/events/147408-cage-warriors",
-    "https://cagewarriors.com/cage-warriors-events/",
-    "https://cagewarriors.com/cw-newcastle-dec-5th/",
-    "https://cagewarriors.com/cw-211-rome-official-fight-card-broadcast-times/"
-   ],
-   "notes": "Start time = the official event page countdown (re-read 2026-11-02; it now ends 1 h later than when first read, after UK clocks went back). On CW 212 the countdown ended 30 min before the published prelims start, so treat it as approximate; main card time is announced in fight week. Cage Warriors events stream on UFC Fight Pass (official site).",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-11",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/147408-cage-warriors",
-     "https://cagewarriors.com/cw-newcastle-dec-5th/"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-69897-josh-abraham",
-      "aName": "Josh Abraham",
-      "b": "tap-35730-miguel-haro",
-      "bName": "Miguel Haro",
-      "odds": {
-       "a": -175,
-       "b": 126,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-418424-stevie-lee",
-      "aName": "Stevie Lee",
-      "b": "tap-312676-cristiano-oliveira",
-      "bName": "Cristiano Oliveira",
-      "odds": {
-       "a": -659,
-       "b": 400,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-64203-george-hardwick",
-      "aName": "George Hardwick",
-      "b": "tap-71975-gavin-hughes",
-      "bName": "Gavin Hughes",
-      "odds": {
-       "a": -637,
-       "b": 400,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-171433-michael-blair",
-      "aName": "Michael Blair",
-      "b": "tap-71414-thomas-paul",
-      "bName": "Thomas Paull"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-317731-geoff-pavey",
-      "aName": "Geoff Pavey",
-      "b": "tap-348322-lewis-urquhart",
-      "bName": "Lewis Urquhart",
-      "odds": {
-       "a": 180,
-       "b": -254,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-72472-milad-ahady",
-      "aName": "Milad Ahady",
-      "b": "tap-84854-alexander-osullivan",
-      "bName": "Alexander O'Sullivan",
-      "odds": {
-       "a": -101,
-       "b": -135,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-72469-justin-burlinson",
-      "aName": "Justin Burlinson",
-      "b": "tap-319632-farshad-nazarnia",
-      "bName": "Farshad Nazarnia",
-      "odds": {
-       "a": -161,
-       "b": 117,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (148 lb)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-304696-leon-armes",
-      "aName": "Leon Armes",
-      "b": "tap-86653-manny-akpan",
-      "bName": "Manny Akpan",
-      "odds": {
-       "a": -184,
-       "b": 134,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "discipline": "MMA",
-      "a": "tap-113777-bailey-gilbert",
-      "aName": "Bailey Gilbert",
-      "b": "tap-116879-julien-lopez",
-      "bName": "Julien Lopez",
-      "rounds": 3
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-25330-chris-bungyard",
-      "aName": "Chris Bungard",
-      "b": "tap-145465-leon-aliu",
-      "bName": "Leon Aliu",
-      "odds": {
-       "a": -347,
-       "b": 240,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-344963-zanyar-kamaran",
-      "aName": "Zanyar Kamaran",
-      "b": "tap-135152-kai-holmes",
-      "bName": "Kai Holmes",
-      "odds": {
-       "a": -202,
-       "b": 147,
-       "books": 2
-      }
-     }
-    ],
-    "note": "Partially announced card (11 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "cage-warriors-216-newcastle",
-   "times": [
-    {
-     "label": "Countdown on official event page (likely prelims; main card time not yet published)",
-     "startUTC": "2026-12-05T18:30:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/cage-warriors-216-4488",
-    "asOf": "2026-12-05 14:12 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
-   "name": "OKTAGON 99: Aras vs. Flores",
-   "promotion": "OKTAGON",
-   "date": "2026-12-05",
-   "startUTC": "2026-12-05T17:00:00Z",
-   "venue": "Westfalenhalle, Dortmund, Germany",
-   "broadcasters": {
-    "US": "OKTAGON.TV (PPV)",
-    "UK": "OKTAGON.TV (PPV)",
-    "CA": "OKTAGON.TV (PPV)",
-    "AU": "OKTAGON.TV (PPV)",
-    "IE": "OKTAGON.TV (PPV)",
-    "IN": "OKTAGON.TV (PPV)",
-    "DE": "RTL+",
-    "BR": "OKTAGON.TV (PPV)"
-   },
-   "sources": [
-    "https://www.tapology.com/fightcenter/events/145012-oktagon-98",
-    "https://blogs.rdxsports.com/oktagon-mma-strikes-multi-year-deal-with-rtl-in-germany/",
-    "https://plus.rtl.de/rtlplus-root/oktagon-mma-main-root-service-f_19",
-    "https://oktagonmma.com/en/events/oktagon-99-dortmund/",
-    "https://oktagonmma.com/en/my-first-ppv/"
-   ],
-   "notes": "Start 17:00 local per the official event page. Official: PPV live stream on OKTAGON.TV worldwide (not geo-blocked), except Germany/Austria/Switzerland (RTL+, exclusive DACH deal) and Poland (TVP Sport).",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-16",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/145012-oktagon-98"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Heavyweight",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-203409-kasim-aras",
-      "aName": "Kasim Aras",
-      "b": "tap-80553-tyler-flores",
-      "bName": "Ty Flores",
-      "odds": {
-       "a": 120,
-       "b": -163,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-331748-patrick-vespaziani",
-      "aName": "Patrick Vespaziani",
-      "b": "tap-40739-nikolaj-wagner",
-      "bName": "Nicolaj Wagner",
-      "odds": {
-       "a": -549,
-       "b": 350,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-273407-emir-can-al",
-      "aName": "Emir-Can Al",
-      "b": "tap-400912-adam-havran",
-      "bName": "Adam Havran",
-      "odds": {
-       "a": -225,
-       "b": 163,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-222410-altan-zenuni",
-      "aName": "Altin Zenuni",
-      "b": "tap-199593-tomas-ciganik",
-      "bName": "Tomáš Cigánik",
-      "odds": {
-       "a": -300,
-       "b": 210,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-139737-mo-eter",
-      "aName": "Moh Eter",
-      "b": "tap-209231-tomas-holecek",
-      "bName": "Tomáš Holeček",
-      "odds": {
-       "a": 175,
-       "b": -250,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-199188-adam-palasz",
-      "aName": "Adam Pałasz",
-      "b": "tap-176334-marc-doussis",
-      "bName": "Marc Doussis"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Bantamweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-341786-ali-gunduz",
-      "aName": "Ali Gündüz",
-      "b": "tap-390307-abdullah-sultani",
-      "bName": "Abdullah Sultani",
-      "odds": {
-       "a": -175,
-       "b": 130,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-341218-murat-tuysuz",
-      "aName": "Murat Tüysüz",
-      "b": "tap-197428-jan-stanovsky",
-      "bName": "Jan Stanovský",
-      "odds": {
-       "a": 163,
-       "b": -225,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-342410-iwan-tagner",
-      "aName": "Iwan Tagner",
-      "b": "tap-428088-bedirhan-kabak",
-      "bName": "Bedirhan Kabak",
-      "odds": {
-       "a": -549,
-       "b": 350,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Light Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-319289-harun-uzun",
-      "aName": "Harun Uzun",
-      "b": "tap-4762-alexander-stefanovic",
-      "bName": "Aleksandar Stefanovic",
-      "odds": {
-       "a": -163,
-       "b": 120,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (152 lb)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-49979-khalid-taha",
-      "aName": "Khalid Taha",
-      "b": "tap-116070-joo-pedro-saldanha",
-      "bName": "João Pedro Saldanha",
-      "odds": {
-       "a": -350,
-       "b": 250,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (190 lb)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-112719-matj-pez",
-      "aName": "Matěj Peňáz",
-      "b": "tap-139161-jonathan-figueroa-el-picante",
-      "bName": "Jonathan Figueroa",
-      "odds": {
-       "a": -2000,
-       "b": 700,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (151 lb)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-312903-ahmad-chikh-mousa-golden-boy",
-      "aName": "Ahmad Chikh Mousa",
-      "b": "tap-349914-zinedine-elmahdi",
-      "bName": "Zinedine El Mahdi",
-      "odds": {
-       "a": -1000,
-       "b": 500,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-381071-furkan-ugur",
-      "aName": "Furkan Ugur",
-      "b": "tap-213131-said-osmanov",
-      "bName": "Said Osmanov"
-     }
-    ],
-    "note": "Partially announced card (14 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "oktagon-99",
-   "times": [
-    {
-     "label": "Event start (official; no separate main-card time published)",
-     "startUTC": "2026-12-05T17:00:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/oktagon-4484",
-    "asOf": "2026-12-05 14:12 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
    "name": "PFL MENA 12: Al Khobar",
    "promotion": "PFL",
    "date": "2026-12-11",
@@ -1103,11 +289,11 @@
     "https://www.ufc.com/news/how-watch-and-stream-ufc",
     "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026"
    ],
-   "notes": "Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event. Times from the UFC.com event page: headline = main card, earlier sessions listed separately.",
+   "notes": "Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event. Times from the UFC.com event page: headline = main card, earlier sessions listed separately. Dec 7 update: Baisangur Susurkaev is out (injury); Damian Pinas now faces Chris Ewert at light heavyweight. Nikolay Veretennikov vs. Ronald Humphrey is off. Added per UFC.com: Chris Gutierrez vs. Cody Haddon (prelims), Malcolm Wellmaker vs. John Yannis (early prelims).",
    "featured": true,
    "card": {
     "status": "announced",
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "sources": [
      "https://www.ufc.com/event/ufc-335",
      "https://www.tapology.com/fightcenter/events/147321-ufc-335"
@@ -1125,7 +311,7 @@
       "bName": "Diego Lopes",
       "odds": {
        "a": -150,
-       "b": 122,
+       "b": 120,
        "books": 7
       }
      },
@@ -1139,7 +325,7 @@
       "b": "tap-117305-alex-pereira",
       "bName": "Alex Pereira",
       "odds": {
-       "a": -200,
+       "a": -195,
        "b": 160,
        "books": 7
       }
@@ -1154,20 +340,25 @@
       "b": "tap-117993-charles-johnson",
       "bName": "Charles Johnson",
       "odds": {
-       "a": -220,
-       "b": 170,
-       "books": 6
+       "a": -235,
+       "b": 186,
+       "books": 7
       }
      },
      {
       "segment": "Main card",
-      "weightClass": "Middleweight",
+      "weightClass": "Light Heavyweight",
       "rounds": 3,
       "discipline": "MMA",
-      "a": "tap-281344-baysangur-susurkaev",
-      "aName": "Baisangur Susurkaev",
-      "b": "tap-389237-damian-pinas",
-      "bName": "Damian Pinas"
+      "a": "tap-389237-damian-pinas",
+      "aName": "Damian Pinas",
+      "b": "tap-374868-christopher-ewert-el-tanke",
+      "bName": "Chris Ewert",
+      "odds": {
+       "a": -835,
+       "b": 525,
+       "books": 7
+      }
      },
      {
       "segment": "Main card",
@@ -1179,9 +370,9 @@
       "b": "tap-200313-ethyn-ewing",
       "bName": "Ethyn Ewing",
       "odds": {
-       "a": 216,
+       "a": 215,
        "b": -278,
-       "books": 6
+       "books": 7
       }
      },
      {
@@ -1194,9 +385,9 @@
       "b": "tap-237486-michell-montague",
       "bName": "Michelle Montague",
       "odds": {
-       "a": 123,
-       "b": -138,
-       "books": 3
+       "a": 124,
+       "b": -155,
+       "books": 7
       }
      },
      {
@@ -1209,9 +400,24 @@
       "b": "tap-322970-quentin-parsley",
       "bName": "Quentin Pasley",
       "odds": {
-       "a": 272,
-       "b": -335,
-       "books": 2
+       "a": 277,
+       "b": -347,
+       "books": 6
+      }
+     },
+     {
+      "segment": "Early prelims",
+      "weightClass": "Featherweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-180221-malcolm-wellmaker",
+      "aName": "Malcolm Wellmaker",
+      "b": "tap-151617-john-yannies",
+      "bName": "John Yannis",
+      "odds": {
+       "a": -182,
+       "b": 144,
+       "books": 4
       }
      },
      {
@@ -1222,7 +428,12 @@
       "a": "tap-135500-nilson-rojas",
       "aName": "Nilson Rojas",
       "b": "tap-145239-roque-junior",
-      "bName": "Roque Conceição"
+      "bName": "Roque Conceição",
+      "odds": {
+       "a": 180,
+       "b": -230,
+       "books": 7
+      }
      },
      {
       "segment": "Prelims",
@@ -1232,17 +443,27 @@
       "a": "tap-56978-chris-padilla",
       "aName": "Chris Padilla",
       "b": "tap-158947-chase-hooper",
-      "bName": "Chase Hooper"
+      "bName": "Chase Hooper",
+      "odds": {
+       "a": -232,
+       "b": 184,
+       "books": 6
+      }
      },
      {
       "segment": "Prelims",
-      "weightClass": "Welterweight",
+      "weightClass": "Bantamweight",
       "rounds": 3,
       "discipline": "MMA",
-      "a": "tap-74381-nikolai-veretenikov",
-      "aName": "Nikolay Veretennikov",
-      "b": "tap-323002-ronald-humphrey",
-      "bName": "Ronald Humphrey"
+      "a": "tap-34369-chris-gutierrez",
+      "aName": "Chris Gutierrez",
+      "b": "tap-187868-cody-haddon",
+      "bName": "Cody Haddon",
+      "odds": {
+       "a": 250,
+       "b": -335,
+       "books": 7
+      }
      },
      {
       "segment": "Prelims",
@@ -1254,19 +475,19 @@
       "b": "tap-221195-shanelle-dyer",
       "bName": "Shanelle Dyer",
       "odds": {
-       "a": 198,
-       "b": -323,
-       "books": 1
+       "a": 229,
+       "b": -298,
+       "books": 4
       }
      }
     ],
-    "note": "Partially announced card (11 bouts confirmed on Tapology); remaining bouts TBA."
+    "note": "12 bouts: the 11 listed on UFC.com plus Angela Hill vs. Shanelle Dyer (confirmed on Tapology, not shown on UFC.com). Tapology also lists King Green vs. Jared Gordon, not on UFC.com, so not added."
    },
    "id": "ufc-335-oliveira-vs-lopes",
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-335-4394",
-    "asOf": "2026-12-05 14:12 UTC",
+    "asOf": "2026-12-07 14:19 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    },
    "times": [
@@ -2272,8 +1493,8 @@
       "b": "tap-32242-sean-brady",
       "bName": "Sean Brady",
       "odds": {
-       "a": -150,
-       "b": 120,
+       "a": -155,
+       "b": 122,
        "books": 2
       }
      },
@@ -2314,7 +1535,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-11-30 15:28 UTC",
+    "asOf": "2026-12-07 14:19 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -2687,7 +1908,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-11-30 15:28 UTC",
+    "asOf": "2026-12-07 14:19 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   }

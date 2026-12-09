@@ -10,8 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:oktagon-100-jotko-vs-muradov@getcagetime.com
-DTSTAMP:20261101T000000Z
-LAST-MODIFIED:20261101T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261229T170000Z
 DTEND:20261229T200000Z
 SUMMARY:OKTAGON 100: Jotko vs. Muradov
@@ -21,12 +21,13 @@ DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
  (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
  GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— M
- ain card —\nKrzysztof Jotko vs. Makhmud Muradov (Middleweight)\nVladimí
- r Lengál vs. Josef Hála (165 lb)\nAttila Végh vs. Luke Barnatt\nKarlos 
- Vémola vs. Tomasz Narkun (Light Heavyweight)\nMarek Mazuch vs. Robin Foš
- um (Light Heavyweight)\n\nEvent page: https://getcagetime.com/events/oktag
- on-100-jotko-vs-muradov/\nTimes and broadcasters can change\; check the ev
- ent page. From CageTime (getcagetime.com).
+ ain card —\nKrzysztof Jotko vs. Makhmud Muradov (Middleweight)\nIvan Buc
+ hinger vs. Gökhan Aksu (Lightweight)\nVladimír Lengál vs. Josef Hála (
+ 165 lb)\nKarlos Vémola vs. Tomasz Narkun (Light Heavyweight)\nWill Fleury
+  vs. Daniel Škvor (Light Heavyweight)\nAttila Végh vs. Luke Barnatt\n\nE
+ vent page: https://getcagetime.com/events/oktagon-100-jotko-vs-muradov/\nT
+ imes and broadcasters can change\; check the event page. From CageTime (ge
+ tcagetime.com).
 URL:https://getcagetime.com/events/oktagon-100-jotko-vs-muradov/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED

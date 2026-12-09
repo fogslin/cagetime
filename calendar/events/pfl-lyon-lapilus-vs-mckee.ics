@@ -10,8 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pfl-lyon-lapilus-vs-mckee@getcagetime.com
-DTSTAMP:20261031T000000Z
-LAST-MODIFIED:20261031T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:PFL Lyon: Lapilus vs. McKee
@@ -23,10 +23,10 @@ DESCRIPTION:TIMES\nEarly card: Sat Dec 19 11:00 AM EST (16:00 UTC)\nMain ca
  PN\n\nFIGHT CARD\n— Main card —\nTaylor Lapilus vs. Mitch McKee (Banta
  mweight)\nBoris Atangana vs. Bryan Battle (Middleweight)\nAbdoul Abdouragu
  imov vs. Andreeas Binder (Welterweight)\nFabian Edwards vs. Ilian Bouafia 
- (Middleweight)\n— Prelims —\nBaris Adiguzel vs. Liam Gittins (Bantamwe
- ight)\nBrandon Brachet vs. Adam Meskini (Featherweight)\n\nEvent page: htt
- ps://getcagetime.com/events/pfl-lyon-lapilus-vs-mckee/\nTimes and broadcas
- ters can change\; check the event page. From CageTime (getcagetime.com).
+ (Middleweight)\n— Prelims —\nBrandon Brachet vs. Adam Meskini (Feather
+ weight)\n\nEvent page: https://getcagetime.com/events/pfl-lyon-lapilus-vs-
+ mckee/\nTimes and broadcasters can change\; check the event page. From Cag
+ eTime (getcagetime.com).
 URL:https://getcagetime.com/events/pfl-lyon-lapilus-vs-mckee/
 CATEGORIES:PFL,MMA
 STATUS:CONFIRMED

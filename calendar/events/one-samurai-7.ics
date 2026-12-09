@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONE Samurai 7
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:one-samurai-7@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270116T083000Z
+DTEND:20270116T113000Z
+SUMMARY:ONE Samurai 7 (Event start per ONE Championship schedule (17:30 JST
+ \; may be prelims))
+LOCATION:Ebara Wave Arena Ota\, Tokyo\, Japan
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
+ ay be prelims): Sat Jan 16 3:30 AM EST (08:30 UTC)\nMain card time not pub
+ lished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WA
+ TCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\
+ nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFight card TBA\n\n
+ Event page: https://getcagetime.com/events/one-samurai-7/\nTimes and broad
+ casters can change\; check the event page. From CageTime (getcagetime.com)
+ .
+URL:https://getcagetime.com/events/one-samurai-7/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

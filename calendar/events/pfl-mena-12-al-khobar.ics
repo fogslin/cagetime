@@ -10,21 +10,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pfl-mena-12-al-khobar@getcagetime.com
-DTSTAMP:20261116T000000Z
-LAST-MODIFIED:20261116T000000Z
-DTSTART:20261211T150000Z
-DTEND:20261211T180000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T170000Z
 SUMMARY:PFL MENA 12: Al Khobar
 LOCATION:Dhahran Expo\, Al Khobar\, Saudi Arabia
-DESCRIPTION:TIMES\nMain card (official\; early card listed at the same time
- ): Fri Dec 11 10:00 AM EST (15:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
- BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIreland: TBA\
- nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nA
- bdelkrim Zouad vs. Badreddine Diani (Welterweight)\nMohammad Fahmi vs. Yli
- es Djiroun (Lightweight)\nElias Boudegzdame vs. Mehdi Saadi (Featherweight
- )\n\nEvent page: https://getcagetime.com/events/pfl-mena-12-al-khobar/\nTi
- mes and broadcasters can change\; check the event page. From CageTime (get
- cagetime.com).
+DESCRIPTION:TIMES\nMain card (official 5:00 PM AST\; early card not separat
+ ely timed): Fri Dec 11 9:00 AM EST (14:00 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIrela
+ nd: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main car
+ d —\nAbdelkrim Zouad vs. Badreddine Diani (Welterweight)\nMohammad Fahmi
+  vs. Ylies Djiroun (Lightweight)\nElias Boudegzdame vs. Mehdi Saadi (Feath
+ erweight)\n\nEvent page: https://getcagetime.com/events/pfl-mena-12-al-kho
+ bar/\nTimes and broadcasters can change\; check the event page. From CageT
+ ime (getcagetime.com).
 URL:https://getcagetime.com/events/pfl-mena-12-al-khobar/
 CATEGORIES:PFL,MMA
 STATUS:CONFIRMED

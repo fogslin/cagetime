@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UFC Fight Night: Pyfer vs. Nickal
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ufc-fight-night-pyfer-vs-nickal@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270214T010000Z
+DTEND:20270214T040000Z
+SUMMARY:UFC Fight Night: Pyfer vs. Nickal
+LOCATION:Rocket Arena\, Cleveland\, Ohio\, United States
+DESCRIPTION:TIMES\nPrelims: Sat Feb 13 5:00 PM EST (22:00 UTC)\nMain card: 
+ Sat Feb 13 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param
+ ount+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV 
+ / TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 
+ 2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nJoe
+  Pyfer vs. Bo Nickal (Middleweight)\n\nEvent page: https://getcagetime.com
+ /events/ufc-fight-night-pyfer-vs-nickal/\nTimes and broadcasters can chang
+ e\; check the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-fight-night-pyfer-vs-nickal/
+CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

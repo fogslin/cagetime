@@ -175,15 +175,16 @@ DTSTART:20270124T020000Z
 DTEND:20270124T050000Z
 SUMMARY:BKFSEA Bruise Cruise: Stewart vs. Duran 2
 LOCATION:Norwegian Jewel\, Bahamas
-DESCRIPTION:TIMES\nMain card: Sat Jan 23 9:00 PM EST (02:00 UTC)\n\nWHERE T
- O WATCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: 
- TBA\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n
- — Main card —\nKai Stewart vs. Bryan Duran (145 lb)\nGeorge Thorpe vs.
-  Josh Kuhne\nJulio Perez Rodriguez vs. Gabriel Mota\nJoey Gambino vs. Matt
-  Denning\nStephen Townsel vs. Brady Meister\nNathan Rivera vs. Brandon Men
- eses\nGustavo Balart vs. Justyn Martinez\n\nEvent page: https://getcagetim
- e.com/events/bkfsea-bruise-cruise-stewart-vs-duran-2/\nTimes and broadcast
- ers can change\; check the event page. From CageTime (getcagetime.com).
+DESCRIPTION:TIMES\nCard start (official 9:00 PM ET\; may include free fight
+ s): Sat Jan 23 9:00 PM EST (02:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
+ BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: TBA\nIndia:
+  TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nKai Stew
+ art vs. Bryan Duran (145 lb)\nGeorge Thorpe vs. Josh Kuhne\nJulio Perez Ro
+ driguez vs. Gabriel Mota\nJoey Gambino vs. Matt Denning\nStephen Townsel v
+ s. Brady Meister\nNathan Rivera vs. Brandon Meneses\nGustavo Balart vs. Ju
+ styn Martinez\n\nEvent page: https://getcagetime.com/events/bkfsea-bruise-
+ cruise-stewart-vs-duran-2/\nTimes and broadcasters can change\; check the 
+ event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfsea-bruise-cruise-stewart-vs-duran-2/
 CATEGORIES:BKFC,MMA
 STATUS:CONFIRMED
@@ -204,6 +205,27 @@ DESCRIPTION:TIMES\nMain card (9:00 PM\, assumed venue-local Pacific\; verif
  etcagetime.com/events/bkfc-fight-night-palm-desert/\nTimes and broadcaster
  s can change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfc-fight-night-palm-desert/
+CATEGORIES:BKFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bkfc-99-sheffield-bonner-vs-franco@getcagetime.com
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART:20270213T200000Z
+DTEND:20270213T230000Z
+SUMMARY:BKFC 99 Sheffield: Bonner vs. Franco
+LOCATION:Utilita Arena\, Sheffield\, United Kingdom
+DESCRIPTION:TIMES\nFree fights: Sat Feb 13 2:00 PM EST (19:00 UTC)\nMain ca
+ rd: Sat Feb 13 3:00 PM EST (20:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
+ BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: TBA\nIndia:
+  TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nBen Bonn
+ er vs. Rico Franco (Lightweight)\nMatty Hodgson vs. Leigh Cohoon (Light He
+ avyweight)\n\nEvent page: https://getcagetime.com/events/bkfc-99-sheffield
+ -bonner-vs-franco/\nTimes and broadcasters can change\; check the event pa
+ ge. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/bkfc-99-sheffield-bonner-vs-franco/
 CATEGORIES:BKFC,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

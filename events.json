@@ -412,7 +412,7 @@
       "b": "tap-85643-diego-lopes",
       "bName": "Diego Lopes",
       "odds": {
-       "a": -154,
+       "a": -155,
        "b": 123,
        "books": 7
       }
@@ -427,7 +427,7 @@
       "b": "tap-117305-alex-pereira",
       "bName": "Alex Pereira",
       "odds": {
-       "a": -186,
+       "a": -180,
        "b": 150,
        "books": 7
       }
@@ -442,8 +442,8 @@
       "b": "tap-117993-charles-johnson",
       "bName": "Charles Johnson",
       "odds": {
-       "a": -235,
-       "b": 190,
+       "a": -240,
+       "b": 194,
        "books": 7
       }
      },
@@ -472,8 +472,8 @@
       "b": "tap-374868-christopher-ewert-el-tanke",
       "bName": "Chris Ewert",
       "odds": {
-       "a": -1000,
-       "b": 600,
+       "a": -1400,
+       "b": 750,
        "books": 7
       }
      },
@@ -503,7 +503,7 @@
       "bName": "Chase Hooper",
       "odds": {
        "a": -186,
-       "b": 152,
+       "b": 151,
        "books": 6
       }
      },
@@ -517,7 +517,7 @@
       "b": "tap-187868-cody-haddon",
       "bName": "Cody Haddon",
       "odds": {
-       "a": 260,
+       "a": 255,
        "b": -335,
        "books": 7
       }
@@ -532,7 +532,7 @@
       "b": "tap-322970-quentin-parsley",
       "bName": "Quentin Pasley",
       "odds": {
-       "a": 262,
+       "a": 265,
        "b": -345,
        "books": 6
       }
@@ -547,8 +547,8 @@
       "b": "tap-237486-michell-montague",
       "bName": "Michelle Montague",
       "odds": {
-       "a": 132,
-       "b": -163,
+       "a": 134,
+       "b": -160,
        "books": 7
       }
      },
@@ -562,7 +562,7 @@
       "b": "tap-151617-john-yannies",
       "bName": "John Yannis",
       "odds": {
-       "a": -157,
+       "a": -162,
        "b": 130,
        "books": 7
       }
@@ -577,8 +577,8 @@
       "b": "tap-221195-shanelle-dyer",
       "bName": "Shanelle Dyer",
       "odds": {
-       "a": 205,
-       "b": -264,
+       "a": 210,
+       "b": -270,
        "books": 7
       }
      },
@@ -592,8 +592,8 @@
       "b": "tap-145239-roque-junior",
       "bName": "Roque Conceição",
       "odds": {
-       "a": 175,
-       "b": -220,
+       "a": 176,
+       "b": -219,
        "books": 7
       }
      }
@@ -604,7 +604,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-335-4394",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    },
    "times": [
@@ -989,8 +989,8 @@
       "b": "tap-270603-josef-stummer",
       "bName": "Josef Štummer",
       "odds": {
-       "a": -450,
-       "b": 300,
+       "a": -350,
+       "b": 240,
        "books": 1
       }
      },
@@ -1098,7 +1098,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ksw-4494",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1326,7 +1326,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1837,7 +1837,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -2109,7 +2109,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -2227,7 +2227,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-09 14:17 UTC",
+    "asOf": "2026-12-11 14:12 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },

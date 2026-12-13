@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pfl-dubai-nemkov-vs-bilostenniy@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:PFL Dubai: Nemkov vs. Bilostenniy
@@ -43,21 +43,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-mena-12-al-khobar@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261211T140000Z
 DTEND:20261211T170000Z
 SUMMARY:PFL MENA 12: Al Khobar
 LOCATION:Dhahran Expo\, Al Khobar\, Saudi Arabia
-DESCRIPTION:TIMES\nMain card (official 5:00 PM AST\; early card not separat
- ely timed): Fri Dec 11 9:00 AM EST (14:00 UTC)\n\nWHERE TO WATCH\nUnited S
- tates: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIrela
- nd: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main car
- d —\nAbdelkrim Zouad vs. Badreddine Diani (Welterweight)\nMohammad Fahmi
-  vs. Ylies Djiroun (Lightweight)\nElias Boudegzdame vs. Mehdi Saadi (Feath
- erweight)\n\nEvent page: https://getcagetime.com/events/pfl-mena-12-al-kho
- bar/\nTimes and broadcasters can change\; check the event page. From CageT
- ime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/pfl-mena-12-al-khobar/
+ \nMain event: Badreddine Diani def. Abdelkrim Zouad by Decision (R5 5:00)\
+ n\nTIMES\nMain card (official 5:00 PM AST\; early card not separately time
+ d): Fri Dec 11 9:00 AM EST (14:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
+ BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIreland: TBA\
+ nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nA
+ bdelkrim Zouad vs. Badreddine Diani (Welterweight)\nMohammad Fahmi vs. Yli
+ es Djiroun (Lightweight)\nAhmed Albrahim vs. Musab Al Farqani (170 lb)\nEl
+ ias Boudegzdame vs. Mehdi Saadi (Featherweight)\nMalik Basahel vs. Ahmed T
+ aha (125 lb)\nTalal Alqallaf vs. Moaz Altadmori (150 lb)\nHamad Marhoon vs
+ . Ayoub Grimes (125 lb)\n— Amateur —\nZamzam Al Hammadi vs. Lilia Osma
+ ni (115 lb)\n\nEvent page: https://getcagetime.com/events/pfl-mena-12-al-k
+ hobar/\nTimes and broadcasters can change\; check the event page. From Cag
+ eTime (getcagetime.com).
 URL:https://getcagetime.com/events/pfl-mena-12-al-khobar/
 CATEGORIES:PFL,MMA
 STATUS:CONFIRMED
@@ -65,26 +70,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-africa-rwanda@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261212T160000Z
 DTEND:20261212T190000Z
 SUMMARY:PFL Africa: Rwanda
 LOCATION:The BK Arena\, Kigali\, Rwanda
-DESCRIPTION:TIMES\nMain card (official\; early card listed at the same time
- ): Sat Dec 12 11:00 AM EST (16:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
- BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIreland: TBA\
- nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nS
- hido Boris Esperança vs. David Samuel (Welterweight)\nPatrick Ocheme vs. 
- Hussain Al Kurdi (Lightweight)\nRaphael Uchegbu vs. Dwight Joseph (Bantamw
- eight)\nJuliet Ukah vs. Benita Van Rooij\nJustin Clarke vs. Kevin Odongo O
- chieno\nJordan Fongno vs. Emmanuel Lamptey\nRivaldo Pereira vs. Mouhamed T
- afsir Ba\nFelista Mugo vs. Sephora Kiala\nDona Salim Zigui vs. Berci Noel 
- Moufouha\nBoule Godogo vs. Ridouan Errami\nYahaya Yahuza vs. Eslam Abdelba
- set\nCornel Thompson vs. Dieye Mor\nBilal Lamkhanat vs. Isaac Omeda\n\nEve
- nt page: https://getcagetime.com/events/pfl-africa-rwanda/\nTimes and broa
- dcasters can change\; check the event page. From CageTime (getcagetime.com
- ).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/pfl-africa-rwanda/\nMa
+ in event: David Samuel def. Shido Boris Esperança by KO/TKO (R1 4:11)\n\n
+ TIMES\nMain card (official\; early card listed at the same time): Sat Dec 
+ 12 11:00 AM EST (16:00 UTC)\n\nWHERE TO WATCH\nUnited States: TBA\nUnited 
+ Kingdom: TBA\nCanada: TBA\nAustralia: Stan Sport\nIreland: TBA\nIndia: TBA
+ \nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nShido Boris 
+ Esperança vs. David Samuel (Welterweight)\nPatrick Ocheme vs. Hussain Al 
+ Kurdi (Lightweight)\nRaphael Uchegbu vs. Dwight Joseph (Bantamweight)\nJul
+ iet Ukah vs. Benita Van Rooij (115 lb)\nJustin Clarke vs. Kevin Odongo Och
+ ieno (265 lb)\nJordan Fongno vs. Emmanuel Lamptey (185 lb)\nRivaldo Pereir
+ a vs. Mouhamed Tafsir Ba (170 lb)\nFelista Mugo vs. Sephora Kiala (115 lb)
+ \nDona Salim Zigui vs. Berci Noel Moufouha (170 lb)\nBoule Godogo vs. Rido
+ uan Errami (135 lb)\nYahaya Yahuza vs. Eslam Abdelbaset (185 lb)\nCornel T
+ hompson vs. Dieye Mor (155 lb)\nBilal Lamkhanat vs. Isaac Omeda (135 lb)\n
+ \nEvent page: https://getcagetime.com/events/pfl-africa-rwanda/\nTimes and
+  broadcasters can change\; check the event page. From CageTime (getcagetim
+ e.com).
 URL:https://getcagetime.com/events/pfl-africa-rwanda/
 CATEGORIES:PFL,MMA
 STATUS:CONFIRMED
@@ -92,8 +100,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-lyon-lapilus-vs-mckee@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:PFL Lyon: Lapilus vs. McKee

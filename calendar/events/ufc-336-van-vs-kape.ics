@@ -10,15 +10,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ufc-336-van-vs-kape@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-DTSTART:20270131T020000Z
-DTEND:20270131T050000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Canada
-DESCRIPTION:TIMES\nEarly prelims: Sat Jan 30 5:00 PM EST (22:00 UTC)\nPreli
- ms: Sat Jan 30 7:00 PM EST (00:00 UTC)\nMain card: Sat Jan 30 9:00 PM EST 
- (02:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramount+\nUnited Kingdom: 
+DESCRIPTION:TIMES\nEarly prelims: Sat Jan 30 4:00 PM EST (21:00 UTC)\nPreli
+ ms: Sat Jan 30 6:00 PM EST (23:00 UTC)\nMain card: Sat Jan 30 8:00 PM EST 
+ (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramount+\nUnited Kingdom: 
  TNT Sports Box Office (main card) / HBO Max\nCanada: PPV (main card)\; Spo
  rtsnet+ / TVA Sports (prelims)\nAustralia: Main Event PPV on Foxtel/Kayo (
  main card)\; Paramount+ / Network 10 (prelims)\nIreland: TNT Sports Box Of

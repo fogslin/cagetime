@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "countries": {
   "US": "United States",
   "UK": "United Kingdom",
@@ -42,7 +42,7 @@
    "notes": "Time = ONE Friday Fights broadcast (8:30 PM ICT). ONE.com lists this as a doubleheader starting 6:30 PM ICT with The Inner Circle 43 (live.onefc.com only); ONE's Friday Fights 174/175 guides put the Friday Fights broadcast 2 h after the opener — verify in fight week. Tapology lists broadcast: YouTube — not confirmed per country. Broadcasters from ONE's current rights deals (beIN SPORTS North America, ESPN Australia, Sky Sports UK & Ireland, Star/JioStar India), as confirmed on ONE's Friday Fights 175 watch guide; Germany (watch.onefc.com) and Brazil (ONE YouTube/Facebook/watch.onefc.com) as on ONE's Friday Fights 176 watch guide; the card-specific guide comes out in fight week. Dec 13 update: Prajanchai vacated the strawweight Muay Thai world title; ONE now lists Aliff Sor Dechapan vs. Abdallah Ondash for it (not shown: no profile for Ondash).",
    "card": {
     "status": "announced",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.tapology.com/fightcenter/events/147743-one-friday-fights-183",
      "https://www.onefc.com/events/one-friday-fights-183/"
@@ -60,7 +60,7 @@
       "weightClass": "Featherweight"
      }
     ],
-    "note": "The official ONE page (checked 2026-12-13) lists the four announced The Inner Circle 43 bouts; the ONE Friday Fights 183 card itself is still \"to be announced\". Shown here: Nico Carrillo vs. Nabil Anane (featherweight Muay Thai world title). Not shown (a fighter has no CageTime profile yet): Aliff Sor Dechapan vs. Abdallah Ondash (strawweight Muay Thai world title; Prajanchai vacated), Sangarthit Looksaikongdin vs. Zhao Chongyang (bantamweight kickboxing), Olivia Bahsous vs. Rabiatul Yunus (102 lb Muay Thai). Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+    "note": "The official ONE page (checked 2026-12-14) now lists the full card: 5 The Inner Circle 43 bouts and 9 ONE Friday Fights 183 bouts. Shown here: Nico Carrillo vs. Nabil Anane (featherweight Muay Thai world title). Not shown (a fighter has no CageTime profile yet): Aliff Sor Dechapan vs. Abdallah Ondash (strawweight Muay Thai world title, Ondash steps in on six days' notice after Prajanchai vacated), Sangarthit Looksaikongdin vs. Zhao Chongyang (bantamweight kickboxing), Jeremy Mercera vs. Karim El Omrani (heavyweight kickboxing; newly added), Olivia Bahsous vs. Rabiatul Yunus (102 lb Muay Thai), and the Friday Fights bouts led by Jaradchai Maxjandee vs. Sandro Bosi (flyweight Muay Thai) and Akram Hamidi vs. Teeyai TDed99 (atomweight Muay Thai). Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
    },
    "id": "one-friday-fights-183",
    "times": [
@@ -476,7 +476,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ksw-4494",
-    "asOf": "2026-12-13 14:17 UTC",
+    "asOf": "2026-12-14 15:33 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -704,7 +704,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-13 14:17 UTC",
+    "asOf": "2026-12-14 15:33 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -872,6 +872,44 @@
    ]
   },
   {
+   "name": "LFA 249: Prior Lake",
+   "promotion": "LFA",
+   "date": "2027-01-15",
+   "startUTC": "2027-01-16T02:00:00Z",
+   "venue": "Mystic Lake Casino Hotel, Prior Lake, Minnesota, United States",
+   "broadcasters": {
+    "US": "VICE TV",
+    "UK": "TBA",
+    "CA": "FloCombat",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.lfa.com/events/lfa-249/",
+    "https://www.lfa.com/events/"
+   ],
+   "notes": "Added 2026-12-14 from LFA.com: Jan 15, 2027, Mystic Lake Casino Hotel, Prior Lake, Minnesota. Official: live in the US on VICE TV and across North America on FloCombat; Spanish-language broadcast on ESPN Deportes (US) and ESPN KnockOut / Disney+ (Latin America). LFA has not published a start time or card yet; the time shown (9 PM ET = Jan 16 02:00 UTC) is an assumption based on LFA 248 and earlier LFA events on VICE TV - verify when LFA announces it. Other countries TBA.",
+   "id": "lfa-249-prior-lake",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-14",
+    "sources": [
+     "https://www.lfa.com/events/lfa-249/"
+    ],
+    "bouts": [],
+    "note": "Card not announced yet on LFA.com (checked 2026-12-14)."
+   },
+   "times": [
+    {
+     "label": "Main card (ASSUMED 9 PM ET, the usual LFA / VICE TV start; LFA has not published the time - verify)",
+     "startUTC": "2027-01-16T02:00:00Z"
+    }
+   ]
+  },
+  {
    "name": "ONE Samurai 7",
    "promotion": "ONE",
    "date": "2027-01-16",
@@ -901,12 +939,12 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-07",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.onefc.com/events/one-samurai-7/"
     ],
     "bouts": [],
-    "note": "2 bouts announced on ONE's page (see event notes); not shown until both fighters have CageTime profiles."
+    "note": "3 bouts announced on ONE's page (checked 2026-12-14): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA; newly added); not shown until both fighters have CageTime profiles."
    }
   },
   {
@@ -1010,7 +1048,7 @@
    "notes": "Times from the UFC.com event page: headline = main card 8:00 PM ET, prelims 5:00 PM ET (Tapology lists 5:00 PM ET, the prelims). UFC.com has posted 3 bouts so far (Yair Rodriguez vs. Garcia, Daniel Rodriguez vs. Soldić, Njokuani vs. Bahamondes); the others are from Tapology. Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event.",
    "card": {
     "status": "announced",
-    "updated": "2026-11-16",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.tapology.com/fightcenter/events/149712-ufc-fight-night",
      "https://www.ufc.com/event/ufc-fight-night-january-16-2027"
@@ -1067,7 +1105,7 @@
       "bName": "Diego Ferreira"
      }
     ],
-    "note": "Partially announced card: UFC.com lists 13 bouts (checked 2026-12-07); 5 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Ryan Spann vs. Louie Sutherland; Kennedy Nzechukwu vs. Elisha Ellison; Gilbert Urbina vs. Robert Valentin; Alden Coria vs. Michael Aljarouj; Magomed Zaynukov vs. Piero Guaylupo; John Garza vs. Toshiomi Kazama; Steven Asplund vs. Gokhan Saricam; Sam Hughes vs. Karolina Kowalkiewicz."
+    "note": "Partially announced card: UFC.com lists 13 bouts (checked 2026-12-14); 5 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Ryan Spann vs. Louie Sutherland; Kennedy Nzechukwu vs. Elisha Ellison; Gilbert Urbina vs. Robert Valentin; Alden Coria vs. Michael Aljarouj; Magomed Zaynukov vs. Piero Guaylupo; John Garza vs. Toshiomi Kazama; Steven Asplund vs. Gokhan Saricam; Sam Hughes vs. Karolina Kowalkiewicz."
    },
    "id": "ufc-fight-night-rodriguez-vs-garcia",
    "times": [
@@ -1078,6 +1116,46 @@
     {
      "label": "Prelims",
      "startUTC": "2027-01-16T22:00:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 184 & The Inner Circle 44",
+   "promotion": "ONE",
+   "date": "2027-01-22",
+   "startUTC": "2027-01-22T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-184/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-14 from the official ONE event page: Jan 22, 2027, Lumpinee Stadium, Bangkok, start 18:30 Bangkok (11:30 UTC) per ONE schedule data (doubleheader opener; the ONE Friday Fights broadcast itself usually starts about 2 h later - verify in fight week). The ONE page text also says \"live on January 8\", which conflicts with its own Jan 22 date and schedule data; treated as a typo. Main event of The Inner Circle 44: Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world title, no profile for Yod-IQ yet); more bouts to be announced. Broadcasters as for ONE Friday Fights 183 (ONE rights deals); verify.",
+   "id": "one-friday-fights-184",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-14",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-184/"
+    ],
+    "bouts": [],
+    "note": "The official ONE page (checked 2026-12-14) lists one bout so far: Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world championship); not shown until both fighters have CageTime profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-01-22T11:30:00Z"
     }
    ]
   },
@@ -1157,7 +1235,7 @@
    "notes": "Times from the UFC.com event page: main card 8:00 PM ET, prelims 5:00 PM ET (corrected 2026-11-23; earlier entry had 5:00 PM / 3:00 PM ET). UFC.com has posted only the main event (Bonfim vs. Brady) so far; the other bouts are from Tapology. Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event.",
    "card": {
     "status": "announced",
-    "updated": "2026-11-16",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.tapology.com/fightcenter/events/150170-ufc-fight-night",
      "https://www.ufc.com/event/ufc-fight-night-january-23-2027"
@@ -1199,7 +1277,7 @@
       "bName": "Ezra Elliott"
      }
     ],
-    "note": "Partially announced card: UFC.com lists 11 bouts (checked 2026-12-07); 3 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Neil Magny vs. Daniil Donchenko; Azamat Bekoev vs. Eric McConico; Trent Miller vs. Nick Klein; Ramon Taveras vs. Roman Puga; Jamall Emmers vs. Ramiro Jimenez; Anna Melisano vs. Marina Spasić; Ty Miller vs. Christopher Alvidrez; Smilla Sundell vs. Melissa Mullins."
+    "note": "Partially announced card: UFC.com lists 11 bouts (checked 2026-12-14); 3 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Neil Magny vs. Daniil Donchenko; Azamat Bekoev vs. Eric McConico; Trent Miller vs. Nick Klein; Ramon Taveras vs. Roman Puga; Jamall Emmers vs. Ramiro Jimenez; Anna Melisano vs. Marina Spasić; Ty Miller vs. Christopher Alvidrez; Smilla Sundell vs. Melissa Mullins."
    },
    "id": "ufc-fight-night-bonfim-vs-brady-jan-2027",
    "times": [
@@ -1215,7 +1293,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-13 14:17 UTC",
+    "asOf": "2026-12-14 15:33 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1432,7 +1510,7 @@
    "id": "ufc-336-van-vs-kape",
    "card": {
     "status": "announced",
-    "updated": "2026-11-23",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.ufc.com/event/ufc-336"
     ],
@@ -1468,7 +1546,7 @@
       }
      }
     ],
-    "note": "Partially announced card: UFC.com lists 9 bouts (checked 2026-12-13); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Lance Gibson Jr. vs. Michael Johnson; Tanner Boser vs. José Montanha; Marc-Andre Barriault vs. Tresean Gore; Gable Steveson vs. Terrance Chatman; Serhiy Sidey vs. Louis Lee Scott; Cam Nelson vs. Sean Clancy Jr.; Julien Leblanc vs. Vlasto Čepo."
+    "note": "Partially announced card: UFC.com lists 8 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Lance Gibson Jr. vs. Michael Johnson; Tanner Boser vs. José Montanha; Gable Steveson vs. Terrance Chatman; Serhiy Sidey vs. Louis Lee Scott; Cam Nelson vs. Sean Clancy Jr.; Julien Leblanc vs. Vlasto Čepo. (Marc-Andre Barriault vs. Tresean Gore is no longer listed on UFC.com.)"
    },
    "times": [
     {
@@ -1487,9 +1565,52 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-13 14:17 UTC",
+    "asOf": "2026-12-14 15:33 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
+  },
+  {
+   "name": "ONE Fight Night 51",
+   "promotion": "ONE",
+   "date": "2027-01-30",
+   "startUTC": "2027-01-30T02:00:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "Prime Video",
+    "UK": "Sky Sports",
+    "CA": "Prime Video",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports",
+    "IN": "JioHotstar / Star Sports Select 2",
+    "DE": "ONE free stream (watch.onefc.com / YouTube / Facebook)",
+    "BR": "Combate / SporTV"
+   },
+   "sources": [
+    "https://www.onefc.com/events/onefightnight51/",
+    "https://www.onefc.com/press-releases/prime-video-announces-new-multi-year-agreement-with-one-championship-for-exclusive-live-coverage-of-martial-arts-events-in-the-us-and-canada/",
+    "https://www.onefc.com/news/how-to-watch-one-fight-night-48-erdogan-vs-elliott-live/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
+    "https://ge.globo.com/combate/noticia/2025/04/01/combate-segue-como-a-casa-do-one-championship-no-brasil.ghtml"
+   ],
+   "notes": "Added 2026-12-14 from the official ONE event page: Jan 30, 2027 (9:00 AM Bangkok = 2:00 AM UTC; ONE has not published a separate main-card time; U.S. primetime on Jan 29), Lumpinee Stadium, Bangkok. Broadcasters per ONE's current rights deals as for ONE Fight Night 50 (Prime Video US/CA, Sky Sports UK/IE, ESPN AU, JioStar IN, Combate BR; Germany ONE free stream); verify in fight week.",
+   "id": "one-fight-night-51",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-14",
+    "sources": [
+     "https://www.onefc.com/events/onefightnight51/"
+    ],
+    "bouts": [],
+    "note": "The official ONE page (checked 2026-12-14) lists one bout so far: Helena Crevar vs. Kendall Reusing (openweight submission grappling world championship); not shown until both fighters have CageTime profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (09:00 Bangkok; may be prelims)",
+     "startUTC": "2027-01-30T02:00:00Z"
+    }
+   ]
   },
   {
    "name": "BKFC Fight Night Palm Desert: Kurdanov vs. Peralta",
@@ -1564,7 +1685,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-11-30",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.ufc.com/event/ufc-fight-night-february-06-2027"
     ],
@@ -1600,12 +1721,12 @@
       }
      }
     ],
-    "note": "Partially announced card: UFC.com lists 5 bouts (checked 2026-12-07); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Jonathan Micallef vs. Sam Patterson; Marwan Rahiki vs. JooSang Yoo; Kaan Ofli vs. Joanderson Brito."
+    "note": "Partially announced card: UFC.com lists 5 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Jonathan Micallef vs. Sam Patterson; Marwan Rahiki vs. JooSang Yoo; Kaan Ofli vs. Joanderson Brito."
    },
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-13 14:17 UTC",
+    "asOf": "2026-12-14 15:33 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1709,7 +1830,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "sources": [
      "https://www.ufc.com/event/ufc-fight-night-february-13-2027"
     ],
@@ -1734,8 +1855,129 @@
       "bName": "Alex Perez"
      }
     ],
-    "note": "UFC.com lists 7 bouts (checked 2026-12-13); 2 shown here. Not yet on CageTime (at least one fighter has no profile): Cody Garbrandt vs. Carlos Vera; Jovan Leka vs. Thomas Petersen; Taner Trembley vs. Manolo Zecchini; Sean King III vs. Ollie Schmid; Cezary Oleksiejczuk vs. Ryan Loder. Five rounds: UFC non-title main events are scheduled for five rounds."
+    "note": "UFC.com lists 7 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime (at least one fighter has no profile): Cody Garbrandt vs. Carlos Vera; Jovan Leka vs. Thomas Petersen; Taner Trembley vs. Manolo Zecchini; Sean King III vs. Ollie Schmid; Cezary Oleksiejczuk vs. Ryan Loder. Five rounds: UFC non-title main events are scheduled for five rounds. Tapology also lists Miranda Maverick vs. Eduarda Moura (flyweight), which UFC.com has not posted."
    }
+  },
+  {
+   "name": "UFC 337: Strickland vs. Imavov",
+   "promotion": "UFC",
+   "date": "2027-02-20",
+   "startUTC": "2027-02-21T01:00:00Z",
+   "venue": "Kia Center, Orlando, Florida, United States",
+   "broadcasters": {
+    "US": "Paramount+",
+    "UK": "TNT Sports Box Office (main card) / HBO Max",
+    "IE": "TNT Sports Box Office (main card)",
+    "CA": "PPV (main card); Sportsnet+ / TVA Sports (prelims)",
+    "AU": "Main Event PPV on Foxtel/Kayo (main card); Paramount+ / Network 10 (prelims)",
+    "IN": "Sony TEN 2",
+    "DE": "DAZN / UFC PPV on UFC Fight Pass",
+    "BR": "Paramount+"
+   },
+   "sources": [
+    "https://www.ufc.com/event/ufc-337",
+    "https://www.ufc.com/events",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.tapology.com/fightcenter/promotions/1-ultimate-fighting-championship-ufc"
+   ],
+   "notes": "Added 2026-12-14 from the UFC.com event page: main card Sat Feb 20, 2027, 8:00 PM ET (prelims 6:00 PM ET; UFC.com has not posted an early-prelims time). UFC.com lists two bouts so far: Strickland vs. Imavov (middleweight title) and Masvidal vs. Perry; Tapology also lists Billy Quarantillo vs. Adam Livingston and Ryan Gandra vs. Brunno Ferreira (not on UFC.com yet, not shown). Broadcasters are the UFC PPV territory pattern used for UFC 336; verify per event.",
+   "id": "ufc-337-strickland-vs-imavov",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-14",
+    "sources": [
+     "https://www.ufc.com/event/ufc-337"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Middleweight",
+      "title": "UFC Middleweight Championship",
+      "rounds": 5,
+      "discipline": "MMA",
+      "a": "tap-6055-sean-strickland-tarzan",
+      "aName": "Sean Strickland",
+      "b": "tap-125404-nassourdine-imavov",
+      "bName": "Nassourdine Imavov",
+      "odds": {
+       "a": -134,
+       "b": 108,
+       "books": 2
+      }
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Welterweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": null,
+      "aName": "Jorge Masvidal",
+      "b": "tap-78335-mike-perry",
+      "bName": "Mike Perry",
+      "odds": {
+       "a": 138,
+       "b": -175,
+       "books": 2
+      }
+     }
+    ],
+    "note": "Partially announced card: UFC.com lists 2 bouts (checked 2026-12-14). Jorge Masvidal has no CageTime profile yet (Tapology blocks profile downloads from this server), so his name is not linked."
+   },
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2027-02-21T01:00:00Z"
+    },
+    {
+     "label": "Prelims",
+     "startUTC": "2027-02-20T23:00:00Z"
+    }
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/ufc-4504",
+    "asOf": "2026-12-14 15:33 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
+  },
+  {
+   "name": "OKTAGON 103: Vienna",
+   "promotion": "OKTAGON",
+   "date": "2027-02-20",
+   "startUTC": "2027-02-20T17:00:00Z",
+   "venue": "Wiener Stadthalle, Vienna, Austria",
+   "broadcasters": {
+    "US": "OKTAGON.TV (PPV)",
+    "UK": "OKTAGON.TV (PPV)",
+    "CA": "OKTAGON.TV (PPV)",
+    "AU": "OKTAGON.TV (PPV)",
+    "IE": "OKTAGON.TV (PPV)",
+    "IN": "OKTAGON.TV (PPV)",
+    "DE": "RTL+",
+    "BR": "OKTAGON.TV (PPV)"
+   },
+   "sources": [
+    "https://oktagonmma.com/en/events/",
+    "https://oktagonmma.com/en/events/oktagon-103-vienna/",
+    "https://oktagonmma.com/en/my-first-ppv/"
+   ],
+   "notes": "Added 2026-12-14 from the official OKTAGON event page: Feb 20, 2027, Wiener Stadthalle, Vienna (the first OKTAGON event in Austria); listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week. Card not published yet.",
+   "id": "oktagon-103-vienna",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-14",
+    "sources": [
+     "https://oktagonmma.com/en/events/oktagon-103-vienna/"
+    ],
+    "bouts": [],
+    "note": "Fight card not published on the official OKTAGON page yet (checked 2026-12-14)."
+   },
+   "times": [
+    {
+     "label": "Event start (official; no separate main-card time published)",
+     "startUTC": "2027-02-20T17:00:00Z"
+    }
+   ]
   }
  ]
 }

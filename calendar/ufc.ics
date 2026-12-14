@@ -272,8 +272,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
@@ -296,8 +296,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady-jan-2027@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
@@ -320,8 +320,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-van-vs-kape@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270131T010000Z
 DTEND:20270131T040000Z
 SUMMARY:UFC 336: Van vs. Kape
@@ -345,8 +345,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270207T010000Z
 DTEND:20270207T040000Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
@@ -367,8 +367,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270214T010000Z
 DTEND:20270214T040000Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
@@ -383,6 +383,30 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 13 5:00 PM EST (22:00 UTC)\nMain card:
  ight-night-pyfer-vs-nickal/\nTimes and broadcasters can change\; check the
   event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-pyfer-vs-nickal/
+CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-strickland-vs-imavov@getcagetime.com
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:UFC 337: Strickland vs. Imavov
+LOCATION:Kia Center\, Orlando\, Florida\, United States
+DESCRIPTION:TIMES\nPrelims: Sat Feb 20 6:00 PM EST (23:00 UTC)\nMain card: 
+ Sat Feb 20 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param
+ ount+\nUnited Kingdom: TNT Sports Box Office (main card) / HBO Max\nCanada
+ : PPV (main card)\; Sportsnet+ / TVA Sports (prelims)\nAustralia: Main Eve
+ nt PPV on Foxtel/Kayo (main card)\; Paramount+ / Network 10 (prelims)\nIre
+ land: TNT Sports Box Office (main card)\nIndia: Sony TEN 2\nGermany: DAZN 
+ / UFC PPV on UFC Fight Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main ca
+ rd —\nSean Strickland vs. Nassourdine Imavov (Middleweight)\nJorge Masvi
+ dal vs. Mike Perry (Welterweight)\n\nEvent page: https://getcagetime.com/e
+ vents/ufc-337-strickland-vs-imavov/\nTimes and broadcasters can change\; c
+ heck the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-337-strickland-vs-imavov/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

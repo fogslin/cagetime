@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONE Friday Fights 184 & The Inner Circle 44
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:one-friday-fights-184@getcagetime.com
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART:20270122T113000Z
+DTEND:20270122T143000Z
+SUMMARY:ONE Friday Fights 184 & The Inner Circle 44
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Jan 22 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-184/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-184/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

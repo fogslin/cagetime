@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OKTAGON 103: Vienna
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:oktagon-103-vienna@getcagetime.com
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART:20270220T170000Z
+DTEND:20270220T200000Z
+SUMMARY:OKTAGON 103: Vienna
+LOCATION:Wiener Stadthalle\, Vienna\, Austria
+DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
+ shed): Sat Feb 20 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited State
+ s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
+ (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
+ GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFight card TBA\n\
+ nEvent page: https://getcagetime.com/events/oktagon-103-vienna/\nTimes and
+  broadcasters can change\; check the event page. From CageTime (getcagetim
+ e.com).
+URL:https://getcagetime.com/events/oktagon-103-vienna/
+CATEGORIES:OKTAGON,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

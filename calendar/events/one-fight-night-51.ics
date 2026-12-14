@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONE Fight Night 51
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:one-fight-night-51@getcagetime.com
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART:20270130T020000Z
+DTEND:20270130T050000Z
+SUMMARY:ONE Fight Night 51
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (09:00 Bangkok
+ \; may be prelims): Fri Jan 29 9:00 PM EST (02:00 UTC)\n\nWHERE TO WATCH\n
+ United States: Prime Video\nUnited Kingdom: Sky Sports\nCanada: Prime Vide
+ o\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports\nIndia: 
+ JioHotstar / Star Sports Select 2\nGermany: ONE free stream (watch.onefc.c
+ om / YouTube / Facebook)\nBrazil: Combate / SporTV\n\nFight card TBA\n\nEv
+ ent page: https://getcagetime.com/events/one-fight-night-51/\nTimes and br
+ oadcasters can change\; check the event page. From CageTime (getcagetime.c
+ om).
+URL:https://getcagetime.com/events/one-fight-night-51/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

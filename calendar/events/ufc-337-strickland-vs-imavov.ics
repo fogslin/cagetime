@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UFC 337: Strickland vs. Imavov
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ufc-337-strickland-vs-imavov@getcagetime.com
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:UFC 337: Strickland vs. Imavov
+LOCATION:Kia Center\, Orlando\, Florida\, United States
+DESCRIPTION:TIMES\nPrelims: Sat Feb 20 6:00 PM EST (23:00 UTC)\nMain card: 
+ Sat Feb 20 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param
+ ount+\nUnited Kingdom: TNT Sports Box Office (main card) / HBO Max\nCanada
+ : PPV (main card)\; Sportsnet+ / TVA Sports (prelims)\nAustralia: Main Eve
+ nt PPV on Foxtel/Kayo (main card)\; Paramount+ / Network 10 (prelims)\nIre
+ land: TNT Sports Box Office (main card)\nIndia: Sony TEN 2\nGermany: DAZN 
+ / UFC PPV on UFC Fight Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main ca
+ rd —\nSean Strickland vs. Nassourdine Imavov (Middleweight)\nJorge Masvi
+ dal vs. Mike Perry (Welterweight)\n\nEvent page: https://getcagetime.com/e
+ vents/ufc-337-strickland-vs-imavov/\nTimes and broadcasters can change\; c
+ heck the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-337-strickland-vs-imavov/
+CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

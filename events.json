@@ -476,7 +476,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ksw-4494",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -704,7 +704,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1253,7 +1253,7 @@
       "odds": {
        "a": -157,
        "b": 120,
-       "books": 4
+       "books": 5
       }
      },
      {
@@ -1293,7 +1293,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1526,8 +1526,8 @@
       "b": "tap-70075-manel-kape-prodigio",
       "bName": "Manel Kape",
       "odds": {
-       "a": -125,
-       "b": -100,
+       "a": -132,
+       "b": 107,
        "books": 5
       }
      },
@@ -1565,7 +1565,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1726,7 +1726,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1936,7 +1936,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-14 15:33 UTC",
+    "asOf": "2026-12-15 14:10 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },

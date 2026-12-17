@@ -10,39 +10,9 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cage-warriors-211-bellandi-vs-pereira@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
-DTSTART:20261017T160000Z
-DTEND:20261017T190000Z
-SUMMARY:Cage Warriors 211: Bellandi vs. Pereira
-LOCATION:PalaPellicone\, Rome\, Italy
-DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-211-bell
- andi-vs-pereira/\nMain event: Dario Bellandi def. Aldo Pereira by KO/TKO (
- R2 0:13)\n\nTIMES\nMain card: Sat Oct 17 12:00 PM EDT (16:00 UTC)\n\nWHERE
-  TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fight Pass\n
- Canada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fight Pass
- \nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fight Pass\n
- \nFIGHT CARD\n— Main card —\nDario Bellandi vs. Aldo Pereira (Middlewe
- ight)\nGiuseppe Mastrogiacomo vs. Alexis Tsarmantidis (Featherweight)\nEnr
- ico Di Gangi vs. Tommy Brunning (Bantamweight)\nFederico Rotoni vs. Andrei
-  Gabura (Bantamweight)\nSimone Ali vs. Alessandro Ortolani (Featherweight)
- \n— Prelims —\nChristian Tosco vs. Salvatore Bellotta (Lightweight)\nA
- ngelo Coppola vs. Jonathan Rivera (Bantamweight)\nElez Guri vs. Gabriele L
- ionetti (Flyweight)\nNiko Ceraglia vs. Valentino Greco (Lightweight)\nJurg
- en Koci vs. Ruben Vinci (Bantamweight)\nDiego Giangirolami vs. Kevin Caper
- na (Flyweight)\n\nEvent page: https://getcagetime.com/events/cage-warriors
- -211-bellandi-vs-pereira/\nTimes and broadcasters can change\; check the e
- vent page. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/cage-warriors-211-bellandi-vs-pereira/
-CATEGORIES:Cage Warriors,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cage-warriors-212-spanish-showcase@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T230000Z
 SUMMARY:Cage Warriors 212: Spanish Showcase
@@ -71,8 +41,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-213-london@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:Cage Warriors 213: London (Countdown on official event page (likely
@@ -101,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-214-unplugged@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Cage Warriors 214: Unplugged (Countdown on official event page (lik
@@ -134,8 +104,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-215-davies-vs-vucenic@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261128T173000Z
 DTEND:20261128T203000Z
 SUMMARY:Cage Warriors 215: Davies vs. Vucenic (Countdown on official event 
@@ -169,8 +139,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-216-newcastle@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
 DTSTART:20261205T183000Z
 DTEND:20261205T213000Z
 SUMMARY:Cage Warriors 216: Newcastle (Countdown on official event page (lik

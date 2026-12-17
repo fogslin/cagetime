@@ -10,39 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:one-samurai-4-haggerty-vs-akimoto@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
-DTSTART:20261017T063000Z
-DTEND:20261017T093000Z
-SUMMARY:ONE Samurai 4: Haggerty vs. Akimoto
-LOCATION:Ariake Arena\, Tokyo\, Japan
-DESCRIPTION:RESULTS: https://getcagetime.com/results/one-samurai-4-haggerty
- -vs-akimoto/\nMain event: Jonathan Haggerty def. Hiroki Akimoto by KO/TKO 
- (R3 0:45)\n\nTIMES\nMain card: Sat Oct 17 2:30 AM EDT (06:30 UTC)\n\nWHERE
-  TO WATCH\nUnited States: live.onefc.com (first 3 bouts free on ONE YouTub
- e/Facebook)\nUnited Kingdom: live.onefc.com (first 3 bouts free on ONE You
- Tube/Facebook)\nCanada: live.onefc.com (first 3 bouts free on ONE YouTube/
- Facebook)\nAustralia: live.onefc.com (first 3 bouts free on ONE YouTube/Fa
- cebook)\nIreland: live.onefc.com (first 3 bouts free on ONE YouTube/Facebo
- ok)\nIndia: live.onefc.com (first 3 bouts free on ONE YouTube/Facebook)\nG
- ermany: live.onefc.com (first 3 bouts free on ONE YouTube/Facebook)\nBrazi
- l: live.onefc.com (first 3 bouts free on ONE YouTube/Facebook)\n\nFIGHT CA
- RD\n— Main card —\nJonathan Haggerty vs. Hiroki Akimoto (145 lb)\nNada
- ka Yoshinari vs. Rifdean Masdor (115 lb)\nMasaaki Noiri vs. Mohammed Siasa
- rani (155 lb)\nNabil Anane vs. Yuki Yoza (145 lb)\nItsuki Hirata vs. Jihin
-  Radzuan (115 lb)\nSinsamut vs. Shintaro Matsukura (170 lb)\nKota Abe vs. 
- Shozo Isojima (170 lb)\nShoma Okumura vs. Toki Tamaru (125 lb)\nRyoto Nish
- iyama vs. Yu Takeuchi (135 lb)\nMasaki Takeura vs. Yoshinari Fukushima\n\n
- Event page: https://getcagetime.com/events/one-samurai-4-haggerty-vs-akimo
- to/\nTimes and broadcasters can change\; check the event page. From CageTi
- me (getcagetime.com).
-URL:https://getcagetime.com/events/one-samurai-4-haggerty-vs-akimoto/
-CATEGORIES:ONE,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:one-friday-fights-176@getcagetime.com
 DTSTAMP:20261213T000000Z
 LAST-MODIFIED:20261213T000000Z
@@ -429,10 +396,10 @@ DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
  ay be prelims): Sat Jan 16 3:30 AM EST (08:30 UTC)\nMain card time not pub
  lished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WA
  TCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\
- nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFight card TBA\n\n
- Event page: https://getcagetime.com/events/one-samurai-7/\nTimes and broad
- casters can change\; check the event page. From CageTime (getcagetime.com)
- .
+ nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Ma
+ in card —\nJurai Ishii vs. Petnamkhong Sor Maneekhot (Strawweight)\n\nEv
+ ent page: https://getcagetime.com/events/one-samurai-7/\nTimes and broadca
+ sters can change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/one-samurai-7/
 CATEGORIES:ONE,MMA
 STATUS:CONFIRMED

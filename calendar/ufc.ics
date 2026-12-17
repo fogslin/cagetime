@@ -10,37 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ufc-fight-night-buckley-vs-malott@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
-DTSTART:20261018T000000Z
-DTEND:20261018T030000Z
-SUMMARY:UFC Fight Night: Buckley vs. Malott
-LOCATION:Rogers Place\, Edmonton\, Canada
-DESCRIPTION:RESULTS: https://getcagetime.com/results/ufc-fight-night-buckle
- y-vs-malott/\nMain event: Mike Malott def. Joaquin Buckley by KO/TKO (R2 2
- :32)\n\nTIMES\nMain card: Sat Oct 17 8:00 PM EDT (00:00 UTC)\n\nWHERE TO W
- ATCH\nUnited States: Paramount+\nUnited Kingdom: TNT Sports / HBO Max\nCan
- ada: Sportsnet+ / City TV / TVA Sports\nAustralia: Paramount+\nIreland: TN
- T Sports\nIndia: Sony TEN 2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CA
- RD\n— Main card —\nJoaquin Buckley vs. Mike Malott (Welterweight)\nEri
- n Blanchfield vs. Jasmine Jasudavicius (Women's Flyweight)\nKyle Nelson vs
- . Cristian Perez (Lightweight)\nMarc-André Barriault vs. Kyle Daukaus (Mi
- ddleweight)\nLouis Jourdain vs. Timmy Cuamba (Bantamweight)\nMandel Nallo 
- vs. Nate Landwehr (Lightweight)\n— Prelims —\nTanner Boser vs. Jhonata
-  Diniz (Heavyweight)\nJulien Leblanc vs. Nick Galanti (Middleweight)\nJava
- d Mahjoub vs. Joel Faglier (Heavyweight)\nKatlyn Cerminara vs. Mackenzie S
- tiller (Women's Flyweight)\nChad Anheliger vs. Steven Koslow (Bantamweight
- )\nChelsea Chandler vs. Melissa Croden (Women's Bantamweight)\nSu Young Yo
- u vs. Cody Chovancek (Bantamweight)\n\nEvent page: https://getcagetime.com
- /events/ufc-fight-night-buckley-vs-malott/\nTimes and broadcasters can cha
- nge\; check the event page. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/ufc-fight-night-buckley-vs-malott/
-CATEGORIES:UFC,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-333-volkanovski-vs-evloev@getcagetime.com
 DTSTAMP:20261213T000000Z
 LAST-MODIFIED:20261213T000000Z
@@ -378,10 +347,11 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 13 5:00 PM EST (22:00 UTC)\nMain card:
  ount+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV 
  / TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 
  2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nJoe
-  Pyfer vs. Bo Nickal (Middleweight)\n— Fight card —\nMitch Raposo vs. 
- Alex Perez (Flyweight)\n\nEvent page: https://getcagetime.com/events/ufc-f
- ight-night-pyfer-vs-nickal/\nTimes and broadcasters can change\; check the
-  event page. From CageTime (getcagetime.com).
+  Pyfer vs. Bo Nickal (Middleweight)\nManon Fiorot vs. Cong Wang (Women's F
+ lyweight)\n— Fight card —\nMitch Raposo vs. Alex Perez (Flyweight)\n\n
+ Event page: https://getcagetime.com/events/ufc-fight-night-pyfer-vs-nickal
+ /\nTimes and broadcasters can change\; check the event page. From CageTime
+  (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-pyfer-vs-nickal/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
@@ -393,7 +363,7 @@ DTSTAMP:20261214T000000Z
 LAST-MODIFIED:20261214T000000Z
 DTSTART:20270221T010000Z
 DTEND:20270221T040000Z
-SUMMARY:UFC 337: Strickland vs. Imavov
+SUMMARY:UFC 337: Strickland vs. Imavov 2
 LOCATION:Kia Center\, Orlando\, Florida\, United States
 DESCRIPTION:TIMES\nPrelims: Sat Feb 20 6:00 PM EST (23:00 UTC)\nMain card: 
  Sat Feb 20 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param
@@ -403,9 +373,11 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 20 6:00 PM EST (23:00 UTC)\nMain card:
  land: TNT Sports Box Office (main card)\nIndia: Sony TEN 2\nGermany: DAZN 
  / UFC PPV on UFC Fight Pass\nBrazil: Paramount+\n\nFIGHT CARD\n— Main ca
  rd —\nSean Strickland vs. Nassourdine Imavov (Middleweight)\nJorge Masvi
- dal vs. Mike Perry (Welterweight)\n\nEvent page: https://getcagetime.com/e
- vents/ufc-337-strickland-vs-imavov/\nTimes and broadcasters can change\; c
- heck the event page. From CageTime (getcagetime.com).
+ dal vs. Mike Perry (Welterweight)\nCaio Borralho vs. Gregory Rodrigues (Mi
+ ddleweight)\nMaycee Barber vs. Carli Judice (Women's Flyweight)\n\nEvent p
+ age: https://getcagetime.com/events/ufc-337-strickland-vs-imavov/\nTimes a
+ nd broadcasters can change\; check the event page. From CageTime (getcaget
+ ime.com).
 URL:https://getcagetime.com/events/ufc-337-strickland-vs-imavov/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED

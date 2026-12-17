@@ -10,34 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:oktagon-95-skvor-vs-narkun@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
-DTSTART:20261017T160000Z
-DTEND:20261017T190000Z
-SUMMARY:OKTAGON 95: Škvor vs. Narkun
-LOCATION:Mattoni Arena\, Karlovy Vary\, Czechia
-DESCRIPTION:RESULTS: https://getcagetime.com/results/oktagon-95-skvor-vs-na
- rkun/\nMain event: Tomasz Narkun def. Daniel Škvor by Submission (R1 2:29
- )\n\nTIMES\nMain card: Sat Oct 17 12:00 PM EDT (16:00 UTC)\n\nWHERE TO WAT
- CH\nUnited States: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCan
- ada: OKTAGON.TV (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (P
- PV)\nIndia: OKTAGON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nF
- IGHT CARD\n— Main card —\nTomasz Narkun vs. Daniel Škvor (205 lb)\nMa
- túš Juráček vs. Jozef Wittner (185 lb)\nAaron Aby vs. David Dvořák (
- 125 lb)\nTimo Feucht vs. Zdenek Polivka (205 lb)\n— Prelims —\nVáclav
-  Štěpán vs. Aria Azarnoosh (152 lb)\nRobin Fošum vs. Tomáš Klabík (
- 205 lb)\nMarco Novák vs. Anatolij Baal (145 lb)\nViktor Červinský vs. D
- aniel Hromek (170 lb)\nHusein Kadimagomaev vs. Marco Elpidio (159 lb)\nRak
- him Iliskhanov vs. Patrik Pikeš (155 lb)\n\nEvent page: https://getcageti
- me.com/events/oktagon-95-skvor-vs-narkun/\nTimes and broadcasters can chan
- ge\; check the event page. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/oktagon-95-skvor-vs-narkun/
-CATEGORIES:OKTAGON,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:oktagon-96-gogoladze-vs-klinkhammer@getcagetime.com
 DTSTAMP:20261213T000000Z
 LAST-MODIFIED:20261213T000000Z
@@ -199,11 +171,12 @@ DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
  (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
  GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— M
- ain card —\nAlina Dalaslan vs. Niamh Kinehan (Women's Bantamweight)\nEmi
- lio Quissua vs. Marek Mazuch (Light Heavyweight)\nShawn Marcos da Silva vs
- . Fayaz Haqparast (Flyweight)\n\nEvent page: https://getcagetime.com/event
- s/oktagon-101-dalaslan-vs-kinehan/\nTimes and broadcasters can change\; ch
- eck the event page. From CageTime (getcagetime.com).
+ ain card —\nAlina Dalaslan vs. Niamh Kinehan (Women's Bantamweight)\nMat
+ heus Severino vs. Aaron Aby (Flyweight)\nEmilio Quissua vs. Marek Mazuch (
+ Light Heavyweight)\nArijan Topallaj vs. Arbi Mezhidov (Lightweight)\nShawn
+  Marcos da Silva vs. Fayaz Haqparast (Flyweight)\n\nEvent page: https://ge
+ tcagetime.com/events/oktagon-101-dalaslan-vs-kinehan/\nTimes and broadcast
+ ers can change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-101-dalaslan-vs-kinehan/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED
@@ -215,7 +188,7 @@ DTSTAMP:20261214T000000Z
 LAST-MODIFIED:20261214T000000Z
 DTSTART:20270130T170000Z
 DTEND:20270130T200000Z
-SUMMARY:OKTAGON 102: Kincl vs. Humburger
+SUMMARY:OKTAGON 102: Smolková vs. Menezes
 LOCATION:Home Credit Arena\, Liberec\, Czech Republic
 DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  shed): Sat Jan 30 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited State
@@ -245,10 +218,11 @@ DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  shed): Sat Feb 20 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited State
  s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
  (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
- GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFight card TBA\n\
- nEvent page: https://getcagetime.com/events/oktagon-103-vienna/\nTimes and
-  broadcasters can change\; check the event page. From CageTime (getcagetim
- e.com).
+ GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— M
+ ain card —\nMochamed Machaev vs. Jonas Mågård (Featherweight)\nDominic
+  Schober vs. Kevin Hangs (Catchweight (80 kg))\n\nEvent page: https://getc
+ agetime.com/events/oktagon-103-vienna/\nTimes and broadcasters can change\
+ ; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-103-vienna/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED

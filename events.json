@@ -248,7 +248,12 @@
       "a": "tap-297865-diogo-reis",
       "aName": "Diogo Reis",
       "b": "tap-252720-bebeto-oliveira",
-      "bName": "Bebeto Oliveira"
+      "bName": "Bebeto Oliveira",
+      "odds": {
+       "a": -290,
+       "b": 225,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -258,7 +263,12 @@
       "a": "tap-160500-maurice-abvi",
       "aName": "Maurice Abévi",
       "b": "tap-398065-dzhabir-dzhabrailov",
-      "bName": "Dzhabir Dzhabrailov"
+      "bName": "Dzhabir Dzhabrailov",
+      "odds": {
+       "a": 146,
+       "b": -184,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -268,7 +278,12 @@
       "a": "tap-406856-bampara-kouyate",
       "aName": "Bampara Kouyate",
       "b": "tap-245716-ricardo-bravo",
-      "bName": "Ricardo Bravo"
+      "bName": "Ricardo Bravo",
+      "odds": {
+       "a": 138,
+       "b": -170,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -278,7 +293,12 @@
       "a": "tap-390862-suablack-tor-pran49",
       "aName": "Suablack Tor.Pran49",
       "b": "tap-395176-jordan-estupinan",
-      "bName": "Jordan Estupiñan"
+      "bName": "Jordan Estupiñan",
+      "odds": {
+       "a": 138,
+       "b": -170,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -288,7 +308,12 @@
       "a": "tap-244733-yau-pui-yu",
       "aName": "Yau Pui Yu",
       "b": "tap-215285-kana",
-      "bName": "Kana Morimoto"
+      "bName": "Kana Morimoto",
+      "odds": {
+       "a": 104,
+       "b": -128,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -298,7 +323,12 @@
       "a": "tap-288951-ferrari-fairtex",
       "aName": "Ferrari Fairtex",
       "b": "tap-441647-denis-junior",
-      "bName": "Denis Souza Jr."
+      "bName": "Denis Souza Jr.",
+      "odds": {
+       "a": 164,
+       "b": -210,
+       "books": 1
+      }
      }
     ],
     "note": "Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
@@ -309,7 +339,13 @@
      "label": "Event start per ONE Championship schedule (09:00 Bangkok; may be prelims)",
      "startUTC": "2026-12-19T02:00:00Z"
     }
-   ]
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/one-fight-night-50-4510",
+    "asOf": "2026-12-17 14:15 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
   },
   {
    "name": "KSW 124: Pawlak vs. Kuberski",
@@ -476,7 +512,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ksw-4494",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -522,7 +558,12 @@
       "a": "tap-52612-taylor-lapilus",
       "aName": "Taylor Lapilus",
       "b": "tap-318748-mitchell-mckee",
-      "bName": "Mitch McKee"
+      "bName": "Mitch McKee",
+      "odds": {
+       "a": -319,
+       "b": 245,
+       "books": 2
+      }
      },
      {
       "segment": "Main card",
@@ -532,7 +573,12 @@
       "a": "tap-337528-alan-mbarga",
       "aName": "Boris Atangana",
       "b": "tap-153353-bryan-battle",
-      "bName": "Bryan Battle"
+      "bName": "Bryan Battle",
+      "odds": {
+       "a": -240,
+       "b": 190,
+       "books": 2
+      }
      },
      {
       "segment": "Main card",
@@ -542,7 +588,12 @@
       "a": "tap-145174-abdoul-abdouraguimov",
       "aName": "Abdoul Abdouraguimov",
       "b": "tap-103058-andreeas-binder",
-      "bName": "Andreeas Binder"
+      "bName": "Andreeas Binder",
+      "odds": {
+       "a": -415,
+       "b": 305,
+       "books": 2
+      }
      },
      {
       "segment": "Main card",
@@ -552,7 +603,12 @@
       "a": "tap-106608-fabian-edwards",
       "aName": "Fabian Edwards",
       "b": "tap-298832-ilian-bouafia",
-      "bName": "Ilian Bouafia"
+      "bName": "Ilian Bouafia",
+      "odds": {
+       "a": -242,
+       "b": 193,
+       "books": 2
+      }
      },
      {
       "segment": "Prelims",
@@ -562,7 +618,12 @@
       "a": "tap-311055-brachet-brandon",
       "aName": "Brandon Brachet",
       "b": "tap-208823-adam-meskini",
-      "bName": "Adam Meskini"
+      "bName": "Adam Meskini",
+      "odds": {
+       "a": -181,
+       "b": 145,
+       "books": 2
+      }
      }
     ],
     "note": "14 bouts on the official PFL full-card release (Nov 23); 5 shown here. Not yet on CageTime (no profile): Oualy Tandia vs. Alex Lohoré (main card); prelims Baris Adiguzel vs. Jack Cartwright, Bafode Gassama vs. Coby Bradford, Dean Garnett vs. Bryce Meredith, Mauricio Partida vs. Jan Cieplowski, Ciarán Clarke vs. Gocha Shainidze, Zakaria Hamou vs. Amin Bouazza, Lorenzo Parente vs. Stiven Shehu, Mathilde Aschenbrenner vs. Miracle Chipito. PFL says this is the last event under the PFL banner (events move to the MVP brand from Jan 1, 2027)."
@@ -577,7 +638,13 @@
      "label": "Early card",
      "startUTC": "2026-12-19T16:00:00Z"
     }
-   ]
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+    "asOf": "2026-12-17 14:15 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
   },
   {
    "name": "OKTAGON 100: Jotko vs. Muradov",
@@ -652,7 +719,12 @@
       "a": "tap-305714-vladimir-lengal-vlado",
       "aName": "Vladimír Lengál",
       "b": "tap-267974-josef-hala",
-      "bName": "Josef Hála"
+      "bName": "Josef Hála",
+      "odds": {
+       "a": 300,
+       "b": -450,
+       "books": 1
+      }
      },
      {
       "segment": "Main card",
@@ -689,7 +761,12 @@
       "a": "tap-attila-vegh-pumukli",
       "aName": "Attila Végh",
       "b": "tap-21203-luke-barnatt-the-bigslow",
-      "bName": "Luke Barnatt"
+      "bName": "Luke Barnatt",
+      "odds": {
+       "a": -188,
+       "b": 138,
+       "books": 1
+      }
      }
     ],
     "note": "9 bouts on the official OKTAGON page (checked 2026-12-07); 6 shown here. Not yet on CageTime (fighter without a profile): Marco Novák vs. Firas Daud, Marc Doussis vs. Paweł Biernat, Robin Chaloupka vs. Jan Holzer."
@@ -704,7 +781,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -939,12 +1016,23 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.onefc.com/events/one-samurai-7/"
     ],
-    "bouts": [],
-    "note": "3 bouts announced on ONE's page (checked 2026-12-14): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA; newly added); not shown until both fighters have CageTime profiles."
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Strawweight",
+      "rounds": 3,
+      "discipline": "Muay Thai",
+      "a": "tap-287715-jurai-wor-wanchai",
+      "aName": "Jurai Ishii",
+      "b": "tap-416677-petchnamkhong-mongkolpetch",
+      "bName": "Petnamkhong Sor Maneekhot"
+     }
+    ],
+    "note": "5 bouts announced on ONE's page (checked 2026-12-17): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA), Jurai Ishii vs. Petnamkhong Sor Maneekhot (strawweight Muay Thai; added on ONE's page by Dec 17, shown here) and Makoto Komori vs. Klarob NuiCafeboran (flyweight Muay Thai). The others are not shown because at least one fighter has no CageTime profile. Records shown are professional MMA records; Muay Thai and kickboxing records are not included."
    }
   },
   {
@@ -972,7 +1060,7 @@
    "notes": "Start 17:00 UTC (6:00 PM local) per the official OKTAGON event page (no separate main-card time published). Venue Hanns-Martin-Schleyer-Halle, Stuttgart. Broadcasters per OKTAGON's current rights setup (as confirmed for OKTAGON 100): PPV live stream on OKTAGON.TV worldwide, except Germany/Austria/Switzerland, where RTL+ holds the exclusive DACH rights; verify in fight week.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-07",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.tapology.com/fightcenter/events/145889-oktagon",
      "https://oktagonmma.com/en/events/oktagon-101-stuttgart/"
@@ -991,6 +1079,17 @@
      },
      {
       "segment": "Main card",
+      "weightClass": "Flyweight",
+      "title": "OKTAGON Flyweight Championship",
+      "rounds": 5,
+      "discipline": "MMA",
+      "a": "tap-107492-matheus-da-silva-calabresa",
+      "aName": "Matheus Severino",
+      "b": "tap-49189-aaron-aby",
+      "bName": "Aaron Aby"
+     },
+     {
+      "segment": "Main card",
       "weightClass": "Light Heavyweight",
       "rounds": 3,
       "discipline": "MMA",
@@ -998,6 +1097,16 @@
       "aName": "Emilio Quissua",
       "b": "tap-160041-marek-mazuch",
       "bName": "Marek Mazuch"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Lightweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-231856-arijan-topallaj",
+      "aName": "Arijan Topallaj",
+      "b": "tap-33031-arbi-mezdihov",
+      "bName": "Arbi Mezhidov"
      },
      {
       "segment": "Main card",
@@ -1010,7 +1119,7 @@
       "bName": "Fayaz Haqparast"
      }
     ],
-    "note": "5 bouts on the official OKTAGON page (checked 2026-12-07); 3 shown here. Not yet on CageTime (no profile): Umut Birdal vs. Jakub Tichota, Dilara Kocak vs. Songül Karatorak."
+    "note": "9 bouts on the official OKTAGON page (checked 2026-12-17); 5 shown here, in official order. Not yet on CageTime (no profile): Daniel Schwindt vs. Marek Bartl, Umut Birdal vs. Jakub Tichota, Dilara Kocak vs. Songül Karatorak, Furkan Yalcin vs. Paweł Radziewicz. Dec 17: added the flyweight title fight Matheus Severino vs. Aaron Aby (on the official page since at least Dec 13) and Arijan Topallaj vs. Arbi Mezhidov (new on the official page since Dec 14)."
    },
    "id": "oktagon-101-dalaslan-vs-kinehan",
    "times": [
@@ -1048,7 +1157,7 @@
    "notes": "Times from the UFC.com event page: headline = main card 8:00 PM ET, prelims 5:00 PM ET (Tapology lists 5:00 PM ET, the prelims). UFC.com has posted 3 bouts so far (Yair Rodriguez vs. Garcia, Daniel Rodriguez vs. Soldić, Njokuani vs. Bahamondes); the others are from Tapology. Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.tapology.com/fightcenter/events/149712-ufc-fight-night",
      "https://www.ufc.com/event/ufc-fight-night-january-16-2027"
@@ -1062,7 +1171,12 @@
       "a": "tap-70995-yair-rodriguez",
       "aName": "Yair Rodriguez",
       "b": "tap-41407-steve-garcia-jr",
-      "bName": "Steve Garcia"
+      "bName": "Steve Garcia",
+      "odds": {
+       "a": -108,
+       "b": -124,
+       "books": 2
+      }
      },
      {
       "segment": "Main card",
@@ -1105,7 +1219,7 @@
       "bName": "Diego Ferreira"
      }
     ],
-    "note": "Partially announced card: UFC.com lists 13 bouts (checked 2026-12-14); 5 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Ryan Spann vs. Louie Sutherland; Kennedy Nzechukwu vs. Elisha Ellison; Gilbert Urbina vs. Robert Valentin; Alden Coria vs. Michael Aljarouj; Magomed Zaynukov vs. Piero Guaylupo; John Garza vs. Toshiomi Kazama; Steven Asplund vs. Gokhan Saricam; Sam Hughes vs. Karolina Kowalkiewicz."
+    "note": "Partially announced card: UFC.com lists 11 bouts (checked 2026-12-17); 5 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Ryan Spann vs. Louie Sutherland; Kennedy Nzechukwu vs. Elisha Ellison; Alden Coria vs. Michael Aljarouj; Magomed Zaynukov vs. Piero Guaylupo; John Garza vs. Toshiomi Kazama; Steven Asplund vs. Gokhan Saricam. Dec 17: UFC.com no longer lists Gilbert Urbina vs. Robert Valentin or Sam Hughes vs. Karolina Kowalkiewicz (13 bouts on Dec 15)."
    },
    "id": "ufc-fight-night-rodriguez-vs-garcia",
    "times": [
@@ -1117,7 +1231,13 @@
      "label": "Prelims",
      "startUTC": "2027-01-16T22:00:00Z"
     }
-   ]
+   ],
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/ufc-4512",
+    "asOf": "2026-12-17 14:15 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
   },
   {
    "name": "ONE Friday Fights 184 & The Inner Circle 44",
@@ -1235,7 +1355,7 @@
    "notes": "Times from the UFC.com event page: main card 8:00 PM ET, prelims 5:00 PM ET (corrected 2026-11-23; earlier entry had 5:00 PM / 3:00 PM ET). UFC.com has posted only the main event (Bonfim vs. Brady) so far; the other bouts are from Tapology. Broadcasters follow UFC's 2026 territory pattern (UFC.com how-to-watch); verify per event.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.tapology.com/fightcenter/events/150170-ufc-fight-night",
      "https://www.ufc.com/event/ufc-fight-night-january-23-2027"
@@ -1277,7 +1397,7 @@
       "bName": "Ezra Elliott"
      }
     ],
-    "note": "Partially announced card: UFC.com lists 11 bouts (checked 2026-12-14); 3 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Neil Magny vs. Daniil Donchenko; Azamat Bekoev vs. Eric McConico; Trent Miller vs. Nick Klein; Ramon Taveras vs. Roman Puga; Jamall Emmers vs. Ramiro Jimenez; Anna Melisano vs. Marina Spasić; Ty Miller vs. Christopher Alvidrez; Smilla Sundell vs. Melissa Mullins."
+    "note": "Partially announced card: UFC.com lists 12 bouts (checked 2026-12-17); 3 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Neil Magny vs. Daniil Donchenko; Azamat Bekoev vs. Eric McConico; Damian Piwowarczyk vs. Felipe Franco (light heavyweight, added on UFC.com by Dec 17); Trent Miller vs. Nick Klein; Ramon Taveras vs. Roman Puga; Jamall Emmers vs. Ramiro Jimenez; Anna Melisano vs. Marina Spasić; Ty Miller vs. Christopher Alvidrez; Smilla Sundell vs. Melissa Mullins."
    },
    "id": "ufc-fight-night-bonfim-vs-brady-jan-2027",
    "times": [
@@ -1293,7 +1413,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1396,7 +1516,7 @@
    ]
   },
   {
-   "name": "OKTAGON 102: Kincl vs. Humburger",
+   "name": "OKTAGON 102: Smolková vs. Menezes",
    "promotion": "OKTAGON",
    "date": "2027-01-30",
    "startUTC": "2027-01-30T17:00:00Z",
@@ -1482,7 +1602,7 @@
       "bName": "Roman Paulus"
      }
     ],
-    "note": "6 bouts on the official OKTAGON page (checked 2026-12-07); 4 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published."
+    "note": "7 bouts on the official OKTAGON page (checked 2026-12-17); 5 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published. Dec 17: OKTAGON renamed the event \"OKTAGON 102: Smolková vs. Menezes\" (was \"Kincl vs. Humburger\"); the page address keeps the event id oktagon-102-kincl-vs-humburger."
    }
   },
   {
@@ -1510,7 +1630,7 @@
    "id": "ufc-336-van-vs-kape",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.ufc.com/event/ufc-336"
     ],
@@ -1540,13 +1660,13 @@
       "b": "tap-164286-michael-morales",
       "bName": "Michael Morales",
       "odds": {
-       "a": -175,
-       "b": 140,
+       "a": -182,
+       "b": 142,
        "books": 5
       }
      }
     ],
-    "note": "Partially announced card: UFC.com lists 8 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Lance Gibson Jr. vs. Michael Johnson; Tanner Boser vs. José Montanha; Gable Steveson vs. Terrance Chatman; Serhiy Sidey vs. Louis Lee Scott; Cam Nelson vs. Sean Clancy Jr.; Julien Leblanc vs. Vlasto Čepo. (Marc-Andre Barriault vs. Tresean Gore is no longer listed on UFC.com.)"
+    "note": "Partially announced card: UFC.com lists 9 bouts (checked 2026-12-17); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Gable Steveson vs. Terrance Chatman; Lance Gibson Jr. vs. Michael Johnson; Marc-Andre Barriault vs. Tresean Gore; Serhiy Sidey vs. Louis Lee Scott; Tanner Boser vs. José Montanha; Cam Nelson vs. Sean Clancy Jr.; Julien Leblanc vs. Vlasto Čepo."
    },
    "times": [
     {
@@ -1565,7 +1685,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1647,7 +1767,7 @@
      "https://www.bkfc.com/events/bkfc-fight-night-palm-desert"
     ],
     "bouts": [],
-    "note": "Card not yet loaded on CageTime; see BKFC.com for the announced bouts."
+    "note": "Card not yet loaded on CageTime; see BKFC.com for the announced bouts (10 listed on BKFC.com, checked 2026-12-17, incl. newly listed Caden Williams vs. Daniel Rivera)."
    }
   },
   {
@@ -1685,7 +1805,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.ufc.com/event/ufc-fight-night-february-06-2027"
     ],
@@ -1721,12 +1841,12 @@
       }
      }
     ],
-    "note": "Partially announced card: UFC.com lists 5 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Jonathan Micallef vs. Sam Patterson; Marwan Rahiki vs. JooSang Yoo; Kaan Ofli vs. Joanderson Brito."
+    "note": "Partially announced card: UFC.com lists 8 bouts (checked 2026-12-17); 2 shown here. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Modestas Bukauskas vs. Jimmy Crute, Nina Milošević vs. Josiane Nunes and Ben Johnston vs. Preston La Grange (added on UFC.com by Dec 17); Jonathan Micallef vs. Sam Patterson; Marwan Rahiki vs. JooSang Yoo; Kaan Ofli vs. Joanderson Brito."
    },
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1764,7 +1884,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-13",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco"
     ],
@@ -1790,7 +1910,7 @@
       "bName": "Leigh Cohoon"
      }
     ],
-    "note": "BKFC.com lists 6 bouts (checked 2026-12-13): Bonner vs. Franco, Sweeney vs. Lilley, Hodgson vs. Cohoon, Hawthorn vs. Morel, Martin vs. Kennerdale, Lowe vs. Bray; 2 shown here. The others are not on CageTime yet (fighters without profiles)."
+    "note": "BKFC.com lists 12 bouts (checked 2026-12-17; 6 on Dec 13): Bonner vs. Franco, Sweeney vs. Lilley, Hodgson vs. Cohoon, Hawthorn vs. Morel, Martin vs. Kennerdale, Lowe vs. Bray, plus newly listed Bevan vs. Blakesley, Nawaz vs. Singh, McDonald vs. Ashfield, Vaznys vs. Fornalski, Lister vs. Fail, Devenport vs. Hardy; 2 shown here. The others are not on CageTime yet (fighters without profiles)."
    }
   },
   {
@@ -1830,7 +1950,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.ufc.com/event/ufc-fight-night-february-13-2027"
     ],
@@ -1846,6 +1966,16 @@
       "bName": "Bo Nickal"
      },
      {
+      "segment": "Main card",
+      "weightClass": "Women's Flyweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-136168-manon-fiorot",
+      "aName": "Manon Fiorot",
+      "b": "tap-271545-cong-wang",
+      "bName": "Cong Wang"
+     },
+     {
       "weightClass": "Flyweight",
       "rounds": 3,
       "discipline": "MMA",
@@ -1855,11 +1985,11 @@
       "bName": "Alex Perez"
      }
     ],
-    "note": "UFC.com lists 7 bouts (checked 2026-12-14); 2 shown here. Not yet on CageTime (at least one fighter has no profile): Cody Garbrandt vs. Carlos Vera; Jovan Leka vs. Thomas Petersen; Taner Trembley vs. Manolo Zecchini; Sean King III vs. Ollie Schmid; Cezary Oleksiejczuk vs. Ryan Loder. Five rounds: UFC non-title main events are scheduled for five rounds. Tapology also lists Miranda Maverick vs. Eduarda Moura (flyweight), which UFC.com has not posted."
+    "note": "UFC.com lists 8 bouts (checked 2026-12-17); 3 shown here. Not yet on CageTime (at least one fighter has no profile): Cody Garbrandt vs. Carlos Vera; Jovan Leka vs. Thomas Petersen; Taner Trembley vs. Manolo Zecchini; Sean King III vs. Ollie Schmid; Cezary Oleksiejczuk vs. Ryan Loder. Dec 17: UFC.com added Manon Fiorot vs. Wang Cong (women's flyweight), now shown (Cong Wang has a CageTime profile as \"Cong Wang\"). Five rounds: UFC non-title main events are scheduled for five rounds."
    }
   },
   {
-   "name": "UFC 337: Strickland vs. Imavov",
+   "name": "UFC 337: Strickland vs. Imavov 2",
    "promotion": "UFC",
    "date": "2027-02-20",
    "startUTC": "2027-02-21T01:00:00Z",
@@ -1884,7 +2014,7 @@
    "id": "ufc-337-strickland-vs-imavov",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://www.ufc.com/event/ufc-337"
     ],
@@ -1900,8 +2030,8 @@
       "b": "tap-125404-nassourdine-imavov",
       "bName": "Nassourdine Imavov",
       "odds": {
-       "a": -134,
-       "b": 108,
+       "a": -137,
+       "b": 112,
        "books": 2
       }
      },
@@ -1915,13 +2045,33 @@
       "b": "tap-78335-mike-perry",
       "bName": "Mike Perry",
       "odds": {
-       "a": 138,
-       "b": -175,
+       "a": 150,
+       "b": -190,
        "books": 2
       }
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Middleweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-107316-caio-borralho-cara-de-kombi",
+      "aName": "Caio Borralho",
+      "b": "tap-78681-gregory-rodrigues-robocop",
+      "bName": "Gregory Rodrigues"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Women's Flyweight",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-143925-maycee-barber",
+      "aName": "Maycee Barber",
+      "b": "tap-286593-carli-judice",
+      "bName": "Carli Judice"
      }
     ],
-    "note": "Partially announced card: UFC.com lists 2 bouts (checked 2026-12-14). Jorge Masvidal has no CageTime profile yet (Tapology blocks profile downloads from this server), so his name is not linked."
+    "note": "Partially announced card: UFC.com lists 11 bouts (checked 2026-12-17); 4 shown here, in UFC.com order. Not yet on CageTime because at least one fighter has no CageTime profile yet (Tapology blocks profile downloads): Anthony Wint vs. Allen Frye Jr.; Charles Jourdain vs. Rob Font; Ryan Gandra vs. Brunno Ferreira; Jéssica Andrade vs. Tina Black; Luis Hernandez vs. Mickey Gall; Billy Quarantillo vs. Adam Livingston; Mike Davis vs. Richie Miranda. Jorge Masvidal has no CageTime profile yet, so his name is not linked. Dec 17: UFC.com now titles the event \"UFC 337: Strickland vs Imavov 2\"."
    },
    "times": [
     {
@@ -1936,7 +2086,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-15 14:10 UTC",
+    "asOf": "2026-12-17 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1961,16 +2111,38 @@
     "https://oktagonmma.com/en/events/oktagon-103-vienna/",
     "https://oktagonmma.com/en/my-first-ppv/"
    ],
-   "notes": "Added 2026-12-14 from the official OKTAGON event page: Feb 20, 2027, Wiener Stadthalle, Vienna (the first OKTAGON event in Austria); listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week. Card not published yet.",
+   "notes": "Added 2026-12-14 from the official OKTAGON event page: Feb 20, 2027, Wiener Stadthalle, Vienna (the first OKTAGON event in Austria); listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week. Card published on the official page (checked 2026-12-17).",
    "id": "oktagon-103-vienna",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "sources": [
      "https://oktagonmma.com/en/events/oktagon-103-vienna/"
     ],
-    "bouts": [],
-    "note": "Fight card not published on the official OKTAGON page yet (checked 2026-12-14)."
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Featherweight",
+      "title": "OKTAGON Featherweight Championship",
+      "rounds": 5,
+      "discipline": "MMA",
+      "a": "tap-179977-mochamed-machaev",
+      "aName": "Mochamed Machaev",
+      "b": "tap-63700-jonas-magard",
+      "bName": "Jonas Mågård"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Catchweight (80 kg)",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-66395-dominic-schober",
+      "aName": "Dominic Schober",
+      "b": "tap-136011-kevin-hangs",
+      "bName": "Kevin Hangs"
+     }
+    ],
+    "note": "7 entries on the official OKTAGON page (checked 2026-12-17); 2 shown here. Featherweight title fight: Mago Machaev (CageTime profile: Mochamed Machaev) vs. Jonas Mågård. Not yet on CageTime: Daniel Schordje vs. Eriglent Prizreni (no profile for Prizreni), and fighters announced without an opponent: Kerim Engizek, Burak Kizilirmak, Rakhim Iliskhanov, Abdulmalik Aliev."
    },
    "times": [
     {

@@ -10,8 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:oktagon-101-dalaslan-vs-kinehan@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART:20270116T170000Z
 DTEND:20270116T200000Z
 SUMMARY:OKTAGON 101: Dalaslan vs. Kinehan
@@ -21,11 +21,12 @@ DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
  (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
  GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— M
- ain card —\nAlina Dalaslan vs. Niamh Kinehan (Women's Bantamweight)\nEmi
- lio Quissua vs. Marek Mazuch (Light Heavyweight)\nShawn Marcos da Silva vs
- . Fayaz Haqparast (Flyweight)\n\nEvent page: https://getcagetime.com/event
- s/oktagon-101-dalaslan-vs-kinehan/\nTimes and broadcasters can change\; ch
- eck the event page. From CageTime (getcagetime.com).
+ ain card —\nAlina Dalaslan vs. Niamh Kinehan (Women's Bantamweight)\nMat
+ heus Severino vs. Aaron Aby (Flyweight)\nEmilio Quissua vs. Marek Mazuch (
+ Light Heavyweight)\nArijan Topallaj vs. Arbi Mezhidov (Lightweight)\nShawn
+  Marcos da Silva vs. Fayaz Haqparast (Flyweight)\n\nEvent page: https://ge
+ tcagetime.com/events/oktagon-101-dalaslan-vs-kinehan/\nTimes and broadcast
+ ers can change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-101-dalaslan-vs-kinehan/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "note": "Official promotion rankings and champion lists only. Re-fetched weekly by update_rankings.py.",
  "promotions": [
   {
@@ -8,7 +8,7 @@
    "promotion_full": "Ultimate Fighting Championship",
    "kind": "rankings",
    "label": "Official rankings",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-15",
    "source_url": "https://www.ufc.com/rankings",
    "boards": [
     {
@@ -16,14 +16,14 @@
      "label": "Meta UFC Rankings",
      "kind": "rankings",
      "sport": "MMA",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-12"
     },
     {
      "key": "media",
      "label": "Media panel rankings",
      "kind": "rankings",
      "sport": "MMA",
-     "as_of": "2026-12-08"
+     "as_of": "2026-12-15"
     }
    ],
    "divisions": 22,
@@ -37,7 +37,7 @@
    "promotion_full": "Professional Fighters League",
    "kind": "rankings",
    "label": "Official rankings",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://pflmma.com/rankings",
    "boards": [
     {
@@ -45,12 +45,12 @@
      "label": "PFL fighter rankings",
      "kind": "rankings",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 8,
    "ranked": 87,
-   "linked": 94,
+   "linked": 95,
    "names": 95
   },
   {
@@ -59,7 +59,7 @@
    "promotion_full": "ONE Championship",
    "kind": "rankings",
    "label": "Official rankings (Muay Thai) + MMA champions",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://www.onefc.com/athlete-rankings/",
    "boards": [
     {
@@ -67,7 +67,7 @@
      "label": "MMA world champions",
      "kind": "champions",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     },
     {
      "key": "muay-thai",
@@ -88,7 +88,7 @@
    "promotion_full": "KSW",
    "kind": "rankings",
    "label": "Official rankings",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://www.kswmma.com/rankingi",
    "boards": [
     {
@@ -96,7 +96,7 @@
      "label": "KSW rankings",
      "kind": "rankings",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 8,
@@ -132,7 +132,7 @@
    "promotion_full": "Bare Knuckle Fighting Championship",
    "kind": "rankings",
    "label": "Official rankings",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://www.bkfc.com/rankings",
    "boards": [
     {
@@ -140,12 +140,12 @@
      "label": "BKFC rankings",
      "kind": "rankings",
      "sport": "Bare knuckle boxing",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 12,
-   "ranked": 53,
-   "linked": 66,
+   "ranked": 54,
+   "linked": 61,
    "names": 66
   },
   {
@@ -154,7 +154,7 @@
    "promotion_full": "RIZIN Fighting Federation",
    "kind": "champions",
    "label": "Champions only",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://jp.rizinff.com/fighters",
    "boards": [
     {
@@ -162,7 +162,7 @@
      "label": "Champions",
      "kind": "champions",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 6,
@@ -176,7 +176,7 @@
    "promotion_full": "Cage Warriors",
    "kind": "champions",
    "label": "Champions only",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://cagewarriors.com/athletes/",
    "boards": [
     {
@@ -184,7 +184,7 @@
      "label": "Champions",
      "kind": "champions",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 7,
@@ -198,7 +198,7 @@
    "promotion_full": "Legacy Fighting Alliance",
    "kind": "champions",
    "label": "Champions only",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-21",
    "source_url": "https://www.lfa.com/champions/",
    "boards": [
     {
@@ -206,7 +206,7 @@
      "label": "Champions",
      "kind": "champions",
      "sport": "MMA",
-     "as_of": "2026-12-14"
+     "as_of": "2026-12-21"
     }
    ],
    "divisions": 11,

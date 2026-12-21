@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pfl-dubai-nemkov-vs-bilostenniy@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:PFL Dubai: Nemkov vs. Bilostenniy
@@ -43,8 +43,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-mena-12-al-khobar@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261211T140000Z
 DTEND:20261211T170000Z
 SUMMARY:PFL MENA 12: Al Khobar
@@ -70,8 +70,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-africa-rwanda@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261212T160000Z
 DTEND:20261212T190000Z
 SUMMARY:PFL Africa: Rwanda
@@ -100,23 +100,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pfl-lyon-lapilus-vs-mckee@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:PFL Lyon: Lapilus vs. McKee
 LOCATION:LDLC Arena\, Lyon\, France
-DESCRIPTION:TIMES\nEarly card: Sat Dec 19 11:00 AM EST (16:00 UTC)\nMain ca
- rd: Sat Dec 19 3:00 PM EST (20:00 UTC)\n\nWHERE TO WATCH\nUnited States: E
- SPN app\nUnited Kingdom: talkSPORT (YouTube)\nCanada: PFL YouTube channel\
- nAustralia: Stan Sport\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: ES
- PN\n\nFIGHT CARD\n— Main card —\nTaylor Lapilus vs. Mitch McKee (Banta
- mweight)\nBoris Atangana vs. Bryan Battle (Middleweight)\nAbdoul Abdouragu
- imov vs. Andreeas Binder (Welterweight)\nFabian Edwards vs. Ilian Bouafia 
- (Middleweight)\n— Prelims —\nBrandon Brachet vs. Adam Meskini (Feather
- weight)\n\nEvent page: https://getcagetime.com/events/pfl-lyon-lapilus-vs-
- mckee/\nTimes and broadcasters can change\; check the event page. From Cag
- eTime (getcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/pfl-lyon-lapilus-vs-mc
+ kee/\nMain event: Taylor Lapilus def. Mitch McKee by KO/TKO (R1 0:16)\n\nT
+ IMES\nEarly card: Sat Dec 19 11:00 AM EST (16:00 UTC)\nMain card: Sat Dec 
+ 19 3:00 PM EST (20:00 UTC)\n\nWHERE TO WATCH\nUnited States: ESPN app\nUni
+ ted Kingdom: talkSPORT (YouTube)\nCanada: PFL YouTube channel\nAustralia: 
+ Stan Sport\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: ESPN\n\nFIGHT 
+ CARD\n— Main card —\nTaylor Lapilus vs. Mitch McKee (Bantamweight)\nBo
+ ris Atangana vs. Bryan Battle (Middleweight)\nAbdoul Abdouraguimov vs. And
+ reeas Binder (Welterweight)\nAlex Lohoré vs. Oualy Tandia (Welterweight)\
+ nFabian Edwards vs. Ilian Bouafia (Middleweight)\n— Prelims —\nBaris A
+ diguzel vs. Jack Cartwright (Bantamweight)\nBafode Gassama vs. Coby Bradfo
+ rd (Light Heavyweight)\nBryce Meredith vs. Dean Garnett (Bantamweight)\nMa
+ uricio Partida vs. Luciano Pereira (Bantamweight)\nBrandon Brachet vs. Ada
+ m Meskini (Featherweight)\nGocha Shainidze vs. Ciarán Clarke (Bantamweigh
+ t)\nZakaria Hamou vs. Amin Bouazza (Featherweight)\nStiven Shehu vs. Loren
+ zo Parente (Lightweight)\nMathilde Aschenbrenner vs. Miracle Chipito (Wome
+ n's Strawweight)\n\nEvent page: https://getcagetime.com/events/pfl-lyon-la
+ pilus-vs-mckee/\nTimes and broadcasters can change\; check the event page.
+  From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/pfl-lyon-lapilus-vs-mckee/
 CATEGORIES:PFL,MMA
 STATUS:CONFIRMED

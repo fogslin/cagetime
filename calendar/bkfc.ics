@@ -149,8 +149,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfsea-bruise-cruise-stewart-vs-duran-2@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270124T020000Z
 DTEND:20270124T050000Z
 SUMMARY:BKFC 98 at Sea: Stewart vs. Duran 2
@@ -172,8 +172,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-fight-night-palm-desert@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270206T050000Z
 DTEND:20270206T080000Z
 SUMMARY:BKFC Fight Night Palm Desert: Kurdanov vs. Peralta
@@ -191,8 +191,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bkfc-99-sheffield-bonner-vs-franco@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270213T200000Z
 DTEND:20270213T230000Z
 SUMMARY:BKFC 99 Sheffield: Bonner vs. Franco
@@ -206,6 +206,26 @@ DESCRIPTION:TIMES\nFree fights: Sat Feb 13 2:00 PM EST (19:00 UTC)\nMain ca
  -bonner-vs-franco/\nTimes and broadcasters can change\; check the event pa
  ge. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfc-99-sheffield-bonner-vs-franco/
+CATEGORIES:BKFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bkfc-knucklemania-vii@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270228T000000Z
+DTEND:20270228T030000Z
+SUMMARY:BKFC KnuckleMania VII: Perdomo vs. Rothwell
+LOCATION:Kaseya Center\, Miami\, Florida\, United States
+DESCRIPTION:TIMES\nMain card (7:00 PM\, assumed venue-local Eastern\; verif
+ y): Sat Feb 27 7:00 PM EST (00:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
+ BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: TBA\nIndia:
+  TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nLeonardo
+  Perdomo vs. Ben Rothwell (Heavyweight)\n\nEvent page: https://getcagetime
+ .com/events/bkfc-knucklemania-vii/\nTimes and broadcasters can change\; ch
+ eck the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/bkfc-knucklemania-vii/
 CATEGORIES:BKFC,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

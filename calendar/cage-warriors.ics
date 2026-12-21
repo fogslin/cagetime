@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cage-warriors-212-spanish-showcase@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T230000Z
 SUMMARY:Cage Warriors 212: Spanish Showcase
@@ -41,8 +41,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-213-london@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261114T180000Z
 DTEND:20261114T210000Z
 SUMMARY:Cage Warriors 213: London (Countdown on official event page (likely
@@ -71,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-214-unplugged@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261127T230000Z
 SUMMARY:Cage Warriors 214: Unplugged (Countdown on official event page (lik
@@ -104,8 +104,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-215-davies-vs-vucenic@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261128T173000Z
 DTEND:20261128T203000Z
 SUMMARY:Cage Warriors 215: Davies vs. Vucenic (Countdown on official event 
@@ -139,8 +139,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cage-warriors-216-newcastle@getcagetime.com
-DTSTAMP:20261213T000000Z
-LAST-MODIFIED:20261213T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261205T183000Z
 DTEND:20261205T213000Z
 SUMMARY:Cage Warriors 216: Newcastle (Countdown on official event page (lik
@@ -167,6 +167,30 @@ DESCRIPTION:RESULTS: https://getcagetime.com/results/cage-warriors-216-newc
   broadcasters can change\; check the event page. From CageTime (getcagetim
  e.com).
 URL:https://getcagetime.com/events/cage-warriors-216-newcastle/
+CATEGORIES:Cage Warriors,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cage-warriors-217-rome@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270227T170000Z
+DTEND:20270227T200000Z
+SUMMARY:Cage Warriors 217: Rome (Countdown on official event page (likely p
+ relims\; main card time not yet published))
+LOCATION:Atlantico\, Rome\, Italy
+DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
+ card time not yet published): Sat Feb 27 12:00 PM EST (17:00 UTC)\nMain ca
+ rd time not published yet\; this entry starts at the earliest listed time.
+ \n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fig
+ ht Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC F
+ ight Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fig
+ ht Pass\n\nFIGHT CARD\n— Main card —\nGustavo Sousa vs. Dario Bellandi
+  (Middleweight)\n\nEvent page: https://getcagetime.com/events/cage-warrior
+ s-217-rome/\nTimes and broadcasters can change\; check the event page. Fro
+ m CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/cage-warriors-217-rome/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

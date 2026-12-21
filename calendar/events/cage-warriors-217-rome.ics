@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cage Warriors 217: Rome
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cage-warriors-217-rome@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270227T170000Z
+DTEND:20270227T200000Z
+SUMMARY:Cage Warriors 217: Rome (Countdown on official event page (likely p
+ relims\; main card time not yet published))
+LOCATION:Atlantico\, Rome\, Italy
+DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
+ card time not yet published): Sat Feb 27 12:00 PM EST (17:00 UTC)\nMain ca
+ rd time not published yet\; this entry starts at the earliest listed time.
+ \n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Fig
+ ht Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC F
+ ight Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fig
+ ht Pass\n\nFIGHT CARD\n— Main card —\nGustavo Sousa vs. Dario Bellandi
+  (Middleweight)\n\nEvent page: https://getcagetime.com/events/cage-warrior
+ s-217-rome/\nTimes and broadcasters can change\; check the event page. Fro
+ m CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/cage-warriors-217-rome/
+CATEGORIES:Cage Warriors,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

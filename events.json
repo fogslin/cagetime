@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "countries": {
   "US": "United States",
   "UK": "United Kingdom",
@@ -146,7 +146,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -352,55 +352,6 @@
    ]
   },
   {
-   "name": "ONE Samurai 7",
-   "promotion": "ONE",
-   "date": "2027-01-16",
-   "startUTC": null,
-   "venue": "Ebara Wave Arena Ota, Tokyo, Japan",
-   "broadcasters": {
-    "US": "TBA",
-    "UK": "TBA",
-    "CA": "TBA",
-    "AU": "TBA",
-    "IE": "TBA",
-    "IN": "TBA",
-    "DE": "TBA",
-    "BR": "TBA"
-   },
-   "sources": [
-    "https://www.onefc.com/events/one-samurai-7/",
-    "https://www.onefc.com/events/"
-   ],
-   "notes": "Added 2026-12-07 from the official ONE event page: Sat Jan 16, 2027, 5:30 PM JST (08:30 UTC), Ebara Wave Arena Ota; ONE does not publish a separate main-card time. Announced so far: ONE flyweight MMA world title Avazbek Kholmirzaev vs. Yuya Wakamatsu, and Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing); not on the CageTime card yet because Wakamatsu and Hyu have no CageTime profile. Broadcasters TBA: ONE has not published a per-country watch guide.",
-   "id": "one-samurai-7",
-   "times": [
-    {
-     "label": "Event start per ONE Championship schedule (17:30 JST; may be prelims)",
-     "startUTC": "2027-01-16T08:30:00Z"
-    }
-   ],
-   "card": {
-    "status": "announced",
-    "updated": "2026-12-21",
-    "sources": [
-     "https://www.onefc.com/events/one-samurai-7/"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Strawweight",
-      "rounds": 3,
-      "discipline": "Muay Thai",
-      "a": "tap-287715-jurai-wor-wanchai",
-      "aName": "Jurai Ishii",
-      "b": "tap-416677-petchnamkhong-mongkolpetch",
-      "bName": "Petnamkhong Sor Maneekhot"
-     }
-    ],
-    "note": "6 bouts announced on ONE's page (checked 2026-12-21): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA), Kazuteru Yamazaki vs. Shigeki Fujii (flyweight kickboxing; added by Dec 21), Jurai Ishii vs. Petnamkhong Sor Maneekhot (strawweight Muay Thai; shown here) and Makoto Komori vs. Klarob NuiCafeboran (flyweight Muay Thai). The others are not shown because at least one fighter has no CageTime profile. Records shown are professional MMA records; Muay Thai and kickboxing records are not included."
-   }
-  },
-  {
    "name": "OKTAGON 101: Dalaslan vs. Kinehan",
    "promotion": "OKTAGON",
    "date": "2027-01-16",
@@ -600,8 +551,57 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4512",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
+  },
+  {
+   "name": "ONE Samurai 7",
+   "promotion": "ONE",
+   "date": "2027-01-16",
+   "startUTC": null,
+   "venue": "Ebara Wave Arena Ota, Tokyo, Japan",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-samurai-7/",
+    "https://www.onefc.com/events/"
+   ],
+   "notes": "Added 2026-12-07 from the official ONE event page: Sat Jan 16, 2027, 5:30 PM JST (08:30 UTC), Ebara Wave Arena Ota; ONE does not publish a separate main-card time. Announced so far: ONE flyweight MMA world title Avazbek Kholmirzaev vs. Yuya Wakamatsu, and Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing); not on the CageTime card yet because Wakamatsu and Hyu have no CageTime profile. Broadcasters TBA: ONE has not published a per-country watch guide.",
+   "id": "one-samurai-7",
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (17:30 JST; may be prelims)",
+     "startUTC": "2027-01-16T08:30:00Z"
+    }
+   ],
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.onefc.com/events/one-samurai-7/"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Strawweight",
+      "rounds": 3,
+      "discipline": "Muay Thai",
+      "a": "tap-287715-jurai-wor-wanchai",
+      "aName": "Jurai Ishii",
+      "b": "tap-416677-petchnamkhong-mongkolpetch",
+      "bName": "Petnamkhong Sor Maneekhot"
+     }
+    ],
+    "note": "6 bouts announced on ONE's page (checked 2026-12-21): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA), Kazuteru Yamazaki vs. Shigeki Fujii (flyweight kickboxing; added by Dec 21), Jurai Ishii vs. Petnamkhong Sor Maneekhot (strawweight Muay Thai; shown here) and Makoto Komori vs. Klarob NuiCafeboran (flyweight Muay Thai). The others are not shown because at least one fighter has no CageTime profile. Records shown are professional MMA records; Muay Thai and kickboxing records are not included."
    }
   },
   {
@@ -665,54 +665,6 @@
      "startUTC": "2027-01-22T11:30:00Z"
     }
    ]
-  },
-  {
-   "name": "XTB KSW 125: Leśko vs. Różański",
-   "promotion": "KSW",
-   "date": "2027-01-23",
-   "startUTC": null,
-   "venue": "ATM Studio, Warszawa, Poland",
-   "broadcasters": {
-    "US": "KSW TV (PPV)",
-    "UK": "KSW TV (PPV)",
-    "CA": "KSW TV (PPV)",
-    "AU": "KSW TV (PPV)",
-    "IE": "KSW TV (PPV)",
-    "IN": "KSW TV (PPV)",
-    "DE": "KSW TV (PPV)",
-    "BR": "KSW TV (PPV)"
-   },
-   "sources": [
-    "https://www.kswmma.com/en/event/ksw-125",
-    "https://www.kswmma.com/en/events"
-   ],
-   "notes": "Added 2026-11-30 from the official KSW event page: KSW 125 Leśko vs. Różański, Jan 23, 2027, 19:00 Warsaw time (18:00 UTC), ATM Studio, Warsaw. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet.",
-   "id": "ksw-125-lesko-vs-rozanski",
-   "times": [
-    {
-     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
-     "startUTC": "2027-01-23T18:00:00Z"
-    }
-   ],
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-30",
-    "sources": [
-     "https://www.kswmma.com/en/events"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": null,
-      "discipline": "MMA",
-      "a": "tap-83714-bartosz-leko",
-      "aName": "Bartosz Leśko",
-      "b": "tap-31960-maciej-rozanski",
-      "bName": "Maciej Różański"
-     }
-    ],
-    "note": "Only the announced main event is listed; remaining bouts TBA. Weight class and round count not confirmed."
-   }
   },
   {
    "name": "UFC Fight Night: Bonfim vs. Brady",
@@ -800,7 +752,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -901,6 +853,54 @@
      "startUTC": "2027-01-24T02:00:00Z"
     }
    ]
+  },
+  {
+   "name": "XTB KSW 125: Leśko vs. Różański",
+   "promotion": "KSW",
+   "date": "2027-01-23",
+   "startUTC": null,
+   "venue": "ATM Studio, Warszawa, Poland",
+   "broadcasters": {
+    "US": "KSW TV (PPV)",
+    "UK": "KSW TV (PPV)",
+    "CA": "KSW TV (PPV)",
+    "AU": "KSW TV (PPV)",
+    "IE": "KSW TV (PPV)",
+    "IN": "KSW TV (PPV)",
+    "DE": "KSW TV (PPV)",
+    "BR": "KSW TV (PPV)"
+   },
+   "sources": [
+    "https://www.kswmma.com/en/event/ksw-125",
+    "https://www.kswmma.com/en/events"
+   ],
+   "notes": "Added 2026-11-30 from the official KSW event page: KSW 125 Leśko vs. Różański, Jan 23, 2027, 19:00 Warsaw time (18:00 UTC), ATM Studio, Warsaw. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet.",
+   "id": "ksw-125-lesko-vs-rozanski",
+   "times": [
+    {
+     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
+     "startUTC": "2027-01-23T18:00:00Z"
+    }
+   ],
+   "card": {
+    "status": "announced",
+    "updated": "2026-11-30",
+    "sources": [
+     "https://www.kswmma.com/en/events"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": null,
+      "discipline": "MMA",
+      "a": "tap-83714-bartosz-leko",
+      "aName": "Bartosz Leśko",
+      "b": "tap-31960-maciej-rozanski",
+      "bName": "Maciej Różański"
+     }
+    ],
+    "note": "Only the announced main event is listed; remaining bouts TBA. Weight class and round count not confirmed."
+   }
   },
   {
    "name": "ONE Fight Night 51",
@@ -1115,7 +1115,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1233,7 +1233,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1437,55 +1437,6 @@
    ]
   },
   {
-   "name": "KSW 126: Bartosiński vs. Łopaczyk",
-   "promotion": "KSW",
-   "date": "2027-02-20",
-   "startUTC": null,
-   "venue": "Hala Orbita, Wrocław, Poland",
-   "broadcasters": {
-    "US": "KSW TV (PPV)",
-    "UK": "KSW TV (PPV)",
-    "CA": "KSW TV (PPV)",
-    "AU": "KSW TV (PPV)",
-    "IE": "KSW TV (PPV)",
-    "IN": "KSW TV (PPV)",
-    "DE": "KSW TV (PPV)",
-    "BR": "KSW TV (PPV)"
-   },
-   "sources": [
-    "https://www.kswmma.com/en/event/ksw-126",
-    "https://www.kswmma.com/en/events"
-   ],
-   "notes": "Added 2026-12-21 from the official KSW event page (newly listed on KSW's events page since Dec 19): KSW 126, welterweight title fight Adrian Bartosiński vs. Tymoteusz Łopaczyk, Feb 20, 2027, 19:00 Warsaw time (18:00 UTC), Hala Orbita, Wrocław. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere), as listed on the event page; no event-specific notice yet.",
-   "id": "ksw-126-bartosinski-vs-lopaczyk",
-   "times": [
-    {
-     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
-     "startUTC": "2027-02-20T18:00:00Z"
-    }
-   ],
-   "card": {
-    "status": "announced",
-    "updated": "2026-12-21",
-    "sources": [
-     "https://www.kswmma.com/en/event/ksw-126"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "title": "KSW Welterweight Championship",
-      "discipline": "MMA",
-      "a": "tap-170800-adrian-bartosiski",
-      "aName": "Adrian Bartosiński",
-      "b": "tap-143116-tymoteusz-opaczyk",
-      "bName": "Tymoteusz Łopaczyk"
-     }
-    ],
-    "note": "Only the announced main event is listed; remaining bouts TBA."
-   }
-  },
-  {
    "name": "UFC 337: Strickland vs. Imavov 2",
    "promotion": "UFC",
    "date": "2027-02-20",
@@ -1583,8 +1534,201 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-21 14:17 UTC",
+    "asOf": "2026-12-21 15:37 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   }
+  },
+  {
+   "name": "KSW 126: Bartosiński vs. Łopaczyk",
+   "promotion": "KSW",
+   "date": "2027-02-20",
+   "startUTC": null,
+   "venue": "Hala Orbita, Wrocław, Poland",
+   "broadcasters": {
+    "US": "KSW TV (PPV)",
+    "UK": "KSW TV (PPV)",
+    "CA": "KSW TV (PPV)",
+    "AU": "KSW TV (PPV)",
+    "IE": "KSW TV (PPV)",
+    "IN": "KSW TV (PPV)",
+    "DE": "KSW TV (PPV)",
+    "BR": "KSW TV (PPV)"
+   },
+   "sources": [
+    "https://www.kswmma.com/en/event/ksw-126",
+    "https://www.kswmma.com/en/events"
+   ],
+   "notes": "Added 2026-12-21 from the official KSW event page (newly listed on KSW's events page since Dec 19): KSW 126, welterweight title fight Adrian Bartosiński vs. Tymoteusz Łopaczyk, Feb 20, 2027, 19:00 Warsaw time (18:00 UTC), Hala Orbita, Wrocław. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere), as listed on the event page; no event-specific notice yet.",
+   "id": "ksw-126-bartosinski-vs-lopaczyk",
+   "times": [
+    {
+     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
+     "startUTC": "2027-02-20T18:00:00Z"
+    }
+   ],
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.kswmma.com/en/event/ksw-126"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Welterweight",
+      "title": "KSW Welterweight Championship",
+      "discipline": "MMA",
+      "a": "tap-170800-adrian-bartosiski",
+      "aName": "Adrian Bartosiński",
+      "b": "tap-143116-tymoteusz-opaczyk",
+      "bName": "Tymoteusz Łopaczyk"
+     }
+    ],
+    "note": "Only the announced main event is listed; remaining bouts TBA."
+   }
+  },
+  {
+   "id": "bkfc-knucklemania-vii",
+   "name": "BKFC KnuckleMania VII: Perdomo vs. Rothwell",
+   "promotion": "BKFC",
+   "date": "2027-02-27",
+   "startUTC": "2027-02-28T00:00:00Z",
+   "times": [
+    {
+     "label": "Main card (7:00 PM, assumed venue-local Eastern; verify)",
+     "startUTC": "2027-02-28T00:00:00Z"
+    }
+   ],
+   "venue": "Kaseya Center, Miami, Florida, United States",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.bkfc.com/events/knucklemania-vii",
+    "https://www.bkfc.com/events"
+   ],
+   "notes": "Bare-knuckle. Added 2026-12-21 from BKFC.com: Sat Feb 27, 2027, Kaseya Center, Miami, FL; BKFC.com lists 7:00 PM without time zone (assumed Eastern based on Miami venue; verify in fight week). Broadcasters TBA.",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.bkfc.com/events/knucklemania-vii"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Heavyweight",
+      "rounds": 5,
+      "title": true,
+      "discipline": "Bare Knuckle",
+      "a": "tap-391842-leonardo-perdomo",
+      "aName": "Leonardo Perdomo",
+      "b": "tap-ben-rothwell-northstar",
+      "bName": "Ben Rothwell"
+     }
+    ],
+    "note": "Only the heavyweight championship main event (Leonardo Perdomo vs. Ben Rothwell) is announced on BKFC.com as of 2026-12-21; remaining bouts TBA."
+   }
+  },
+  {
+   "id": "ufc-fight-night-feb-27-2027",
+   "name": "UFC Fight Night (Feb 27)",
+   "promotion": "UFC",
+   "date": "2027-02-27",
+   "startUTC": "2027-02-28T01:00:00Z",
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2027-02-28T01:00:00Z"
+    },
+    {
+     "label": "Prelims",
+     "startUTC": "2027-02-27T22:00:00Z"
+    }
+   ],
+   "venue": "UFC Apex, Las Vegas, Nevada, United States",
+   "broadcasters": {
+    "US": "Paramount+",
+    "UK": "TNT Sports / HBO Max",
+    "IE": "TNT Sports",
+    "CA": "Sportsnet+ / City TV / TVA Sports",
+    "AU": "Paramount+",
+    "IN": "Sony TEN 2",
+    "DE": "DAZN",
+    "BR": "Paramount+"
+   },
+   "sources": [
+    "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+    "https://www.ufc.com/events",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026"
+   ],
+   "notes": "Added 2026-12-21 from the UFC.com event page: UFC Apex, Las Vegas; main card Sat Feb 27, 2027, 8:00 PM EST (Feb 28 01:00 UTC), prelims 5:00 PM EST (Feb 27 22:00 UTC). No bouts listed on UFC.com yet ('TBD vs TBD'). Broadcasters follow the current UFC Fight Night territory pattern; verify per event.",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+    ],
+    "bouts": [],
+    "note": "No bouts announced on UFC.com yet (listed as 'TBD vs TBD' as of 2026-12-21)."
+   }
+  },
+  {
+   "id": "cage-warriors-217-rome",
+   "name": "Cage Warriors 217: Rome",
+   "promotion": "Cage Warriors",
+   "date": "2027-02-27",
+   "startUTC": null,
+   "times": [
+    {
+     "label": "Countdown on official event page (likely prelims; main card time not yet published)",
+     "startUTC": "2027-02-27T17:00:00Z"
+    }
+   ],
+   "venue": "Atlantico, Rome, Italy",
+   "broadcasters": {
+    "US": "UFC Fight Pass",
+    "UK": "UFC Fight Pass",
+    "CA": "UFC Fight Pass",
+    "AU": "UFC Fight Pass",
+    "IE": "UFC Fight Pass",
+    "IN": "UFC Fight Pass",
+    "DE": "UFC Fight Pass",
+    "BR": "UFC Fight Pass"
+   },
+   "sources": [
+    "https://cagewarriors.com/cw-217-rome/",
+    "https://cagewarriors.com/cage-warriors-events/"
+   ],
+   "notes": "Added 2026-12-21 from cagewarriors.com: Sat Feb 27, 2027, Atlantico, Rome. Countdown on the official event page targets 17:00 UTC (6:00 PM CET / likely prelims; main-card time not yet published). Broadcast live worldwide on UFC Fight Pass per Cage Warriors' official events page.",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://cagewarriors.com/cw-217-rome/"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Middleweight",
+      "rounds": 5,
+      "title": true,
+      "discipline": "MMA",
+      "a": "tap-291992-gustavo-sousa-jones",
+      "aName": "Gustavo Sousa",
+      "b": "tap-140683-dario-bellandi",
+      "bName": "Dario Bellandi"
+     }
+    ],
+    "note": "Partially announced card (2 bouts on cagewarriors.com as of 2026-12-21); 1 shown here. Also announced: Luca Borando vs. Alexander Loof (featherweight; neither has a CageTime profile yet)."
    }
   }
  ]

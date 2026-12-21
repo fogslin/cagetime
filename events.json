@@ -12,305 +12,6 @@
  },
  "events": [
   {
-   "name": "KSW 124: Pawlak vs. Kuberski",
-   "promotion": "KSW",
-   "date": "2026-12-19",
-   "startUTC": null,
-   "venue": "PreZero Arena, Gliwice, Poland",
-   "broadcasters": {
-    "US": "KSW TV (PPV)",
-    "UK": "KSW TV (PPV)",
-    "CA": "KSW TV (PPV)",
-    "AU": "KSW TV (PPV)",
-    "IE": "KSW TV (PPV)",
-    "IN": "KSW TV (PPV)",
-    "DE": "KSW TV (PPV)",
-    "BR": "KSW TV (PPV)"
-   },
-   "sources": [
-    "https://www.kswmma.com/en/event/xtb-ksw-124",
-    "https://www.tapology.com/fightcenter/events/147782-ksw-124",
-    "https://www.kswmma.com/en/news/xtb-ksw-122-where-to-watch"
-   ],
-   "notes": "Start time 19:00 Warsaw (18:00 UTC) per the official KSW event page, which does not publish a separate main-card time. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet.",
-   "card": {
-    "status": "announced",
-    "updated": "2026-11-07",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/147782-ksw-124"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "title": "KSW Middleweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-58531-pawel-pawlak",
-      "aName": "Paweł Pawlak",
-      "b": "tap-151902-piotr-kuberki",
-      "bName": "Piotr Kuberski",
-      "odds": {
-       "a": 150,
-       "b": -203,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "title": "KSW Featherweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-172819-patryk-kaczmarczyk",
-      "aName": "Patryk Kaczmarczyk",
-      "b": "tap-270603-josef-stummer",
-      "bName": "Josef Štummer",
-      "odds": {
-       "a": -382,
-       "b": 261,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Heavyweight",
-      "title": "KSW Interim Heavyweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-295683-stefan-vojcak",
-      "aName": "Štefan Vojčák",
-      "b": "tap-200681-artur-szpilka",
-      "bName": "Artur Szpilka",
-      "odds": {
-       "a": -294,
-       "b": 210,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-40112-rafal-haratyk-65806-rafal-haratyk-65806",
-      "aName": "Rafał Haratyk",
-      "b": "tap-257185-andi-vrtacic",
-      "bName": "Andi Vrtačić",
-      "odds": {
-       "a": -165,
-       "b": 120,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Lightweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-91574-adam-soldaev",
-      "aName": "Adam Soldaev",
-      "b": "tap-341800-hugo-deux-nemesis",
-      "bName": "Hugo Deux",
-      "odds": {
-       "a": -225,
-       "b": 163,
-       "books": 1
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-223256-dawid-kuczmarski",
-      "aName": "Dawid Kuczmarski",
-      "b": "tap-62174-adam-niedwied",
-      "bName": "Adam Niedźwiedź",
-      "odds": {
-       "a": -200,
-       "b": 146,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-127592-aleksi-polischuk",
-      "aName": "Oleksiy Polischuck",
-      "b": "tap-423572-souheil-kaouchen",
-      "bName": "Souheil Kaouchen",
-      "odds": {
-       "a": 222,
-       "b": -334,
-       "books": 2
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Light Heavyweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-189088-kacper-sochacki",
-      "aName": "Kacper Sochacki",
-      "b": "tap-379127-aleksander-winiarski",
-      "bName": "Aleksander Winiarski",
-      "odds": {
-       "a": 102,
-       "b": -137,
-       "books": 2
-      }
-     }
-    ],
-    "note": "Partially announced card (8 bouts confirmed on Tapology); remaining bouts TBA."
-   },
-   "id": "ksw-124-pawlak-vs-kuberski",
-   "times": [
-    {
-     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
-     "startUTC": "2026-12-19T18:00:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/ksw-4494",
-    "asOf": "2026-12-19 14:11 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
-   "name": "PFL Lyon: Lapilus vs. McKee",
-   "promotion": "PFL",
-   "date": "2026-12-19",
-   "startUTC": "2026-12-19T20:00:00Z",
-   "venue": "LDLC Arena, Lyon, France",
-   "broadcasters": {
-    "US": "ESPN app",
-    "UK": "talkSPORT (YouTube)",
-    "CA": "PFL YouTube channel",
-    "AU": "Stan Sport",
-    "IE": "TBA",
-    "IN": "TBA",
-    "DE": "TBA",
-    "BR": "ESPN"
-   },
-   "sources": [
-    "https://www.tapology.com/fightcenter/events/147314-pfl-lyon",
-    "https://pflmma.com/news/history-on-the-line-in-lyon-as-taylor-lapilus-and-mitch-mckee-battle-for-inaugural-pfl-bantamweight-world-title",
-    "https://pflmma.com/watch",
-    "https://www.stan.news/nine-partners-with-pfl-to-continue-global-mma-expansion-with-pfl-pacific",
-    "https://pflmma.com/event/pfl-lyon-2026",
-    "https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena"
-   ],
-   "notes": "Official PFL.com: main card 3:00 PM ET, early card 11:00 AM ET. US on the ESPN app, RMC Sport in France (press release); UK talkSPORT, Canada PFL YouTube, Brazil ESPN, Australia Stan Sport per PFL where-to-watch page. Ireland/India/Germany TBA.",
-   "card": {
-    "status": "announced",
-    "updated": "2026-12-07",
-    "sources": [
-     "https://www.tapology.com/fightcenter/events/147314-pfl-lyon",
-     "https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Bantamweight",
-      "title": "PFL Vacant Bantamweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-52612-taylor-lapilus",
-      "aName": "Taylor Lapilus",
-      "b": "tap-318748-mitchell-mckee",
-      "bName": "Mitch McKee",
-      "odds": {
-       "a": -245,
-       "b": 182,
-       "books": 6
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-337528-alan-mbarga",
-      "aName": "Boris Atangana",
-      "b": "tap-153353-bryan-battle",
-      "bName": "Bryan Battle",
-      "odds": {
-       "a": -235,
-       "b": 170,
-       "books": 6
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-145174-abdoul-abdouraguimov",
-      "aName": "Abdoul Abdouraguimov",
-      "b": "tap-103058-andreeas-binder",
-      "bName": "Andreeas Binder",
-      "odds": {
-       "a": -307,
-       "b": 222,
-       "books": 6
-      }
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Middleweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-106608-fabian-edwards",
-      "aName": "Fabian Edwards",
-      "b": "tap-298832-ilian-bouafia",
-      "bName": "Ilian Bouafia",
-      "odds": {
-       "a": -230,
-       "b": 170,
-       "books": 6
-      }
-     },
-     {
-      "segment": "Prelims",
-      "weightClass": "Featherweight",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-311055-brachet-brandon",
-      "aName": "Brandon Brachet",
-      "b": "tap-208823-adam-meskini",
-      "bName": "Adam Meskini",
-      "odds": {
-       "a": -175,
-       "b": 131,
-       "books": 6
-      }
-     }
-    ],
-    "note": "14 bouts on the official PFL full-card release (Nov 23); 5 shown here. Not yet on CageTime (no profile): Oualy Tandia vs. Alex Lohoré (main card); prelims Baris Adiguzel vs. Jack Cartwright, Bafode Gassama vs. Coby Bradford, Dean Garnett vs. Bryce Meredith, Mauricio Partida vs. Jan Cieplowski, Ciarán Clarke vs. Gocha Shainidze, Zakaria Hamou vs. Amin Bouazza, Lorenzo Parente vs. Stiven Shehu, Mathilde Aschenbrenner vs. Miracle Chipito. PFL says this is the last event under the PFL banner (events move to the MVP brand from Jan 1, 2027)."
-   },
-   "id": "pfl-lyon-lapilus-vs-mckee",
-   "times": [
-    {
-     "label": "Main card",
-     "startUTC": "2026-12-19T20:00:00Z"
-    },
-    {
-     "label": "Early card",
-     "startUTC": "2026-12-19T16:00:00Z"
-    }
-   ],
-   "odds": {
-    "source": "BestFightOdds",
-    "url": "https://www.bestfightodds.com/events/pfl-lyon-4507",
-    "asOf": "2026-12-19 14:11 UTC",
-    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
-   }
-  },
-  {
    "name": "OKTAGON 100: Jotko vs. Muradov",
    "promotion": "OKTAGON",
    "date": "2026-12-29",
@@ -369,8 +70,8 @@
       "b": "tap-104264-gkhan-asku",
       "bName": "Gökhan Aksu",
       "odds": {
-       "a": -120,
-       "b": -110,
+       "a": -150,
+       "b": 110,
        "books": 1
       }
      },
@@ -445,7 +146,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -680,7 +381,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "sources": [
      "https://www.onefc.com/events/one-samurai-7/"
     ],
@@ -696,7 +397,7 @@
       "bName": "Petnamkhong Sor Maneekhot"
      }
     ],
-    "note": "5 bouts announced on ONE's page (checked 2026-12-17): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA), Jurai Ishii vs. Petnamkhong Sor Maneekhot (strawweight Muay Thai; added on ONE's page by Dec 17, shown here) and Makoto Komori vs. Klarob NuiCafeboran (flyweight Muay Thai). The others are not shown because at least one fighter has no CageTime profile. Records shown are professional MMA records; Muay Thai and kickboxing records are not included."
+    "note": "6 bouts announced on ONE's page (checked 2026-12-21): Avazbek Kholmirzaev vs. Yuya Wakamatsu (flyweight MMA world title), Hyu vs. Kongthoranee Sor Sommai (flyweight kickboxing), Ryohei Kurosawa vs. Koyuru Tanoue (strawweight MMA), Kazuteru Yamazaki vs. Shigeki Fujii (flyweight kickboxing; added by Dec 21), Jurai Ishii vs. Petnamkhong Sor Maneekhot (strawweight Muay Thai; shown here) and Makoto Komori vs. Klarob NuiCafeboran (flyweight Muay Thai). The others are not shown because at least one fighter has no CageTime profile. Records shown are professional MMA records; Muay Thai and kickboxing records are not included."
    }
   },
   {
@@ -724,7 +425,7 @@
    "notes": "Start 17:00 UTC (6:00 PM local) per the official OKTAGON event page (no separate main-card time published). Venue Hanns-Martin-Schleyer-Halle, Stuttgart. Broadcasters per OKTAGON's current rights setup (as confirmed for OKTAGON 100): PPV live stream on OKTAGON.TV worldwide, except Germany/Austria/Switzerland, where RTL+ holds the exclusive DACH rights; verify in fight week.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "sources": [
      "https://www.tapology.com/fightcenter/events/145889-oktagon",
      "https://oktagonmma.com/en/events/oktagon-101-stuttgart/"
@@ -783,7 +484,7 @@
       "bName": "Fayaz Haqparast"
      }
     ],
-    "note": "9 bouts on the official OKTAGON page (checked 2026-12-17); 5 shown here, in official order. Not yet on CageTime (no profile): Daniel Schwindt vs. Marek Bartl, Umut Birdal vs. Jakub Tichota, Dilara Kocak vs. Songül Karatorak, Furkan Yalcin vs. Paweł Radziewicz. Dec 17: added the flyweight title fight Matheus Severino vs. Aaron Aby (on the official page since at least Dec 13) and Arijan Topallaj vs. Arbi Mezhidov (new on the official page since Dec 14)."
+    "note": "10 bouts on the official OKTAGON page (checked 2026-12-21); 5 shown here, in official order. Not yet on CageTime (no profile): Daniel Schwindt vs. Marek Bartl, Umut Birdal vs. Jakub Tichota, Dilara Kocak vs. Songül Karatorak, Furkan Yalcin vs. Paweł Radziewicz. Dec 17: added the flyweight title fight Matheus Severino vs. Aaron Aby (on the official page since at least Dec 13) and Arijan Topallaj vs. Arbi Mezhidov (new on the official page since Dec 14). Dec 21: official page added Sarah Kobeissi vs. Michaela Hlaváčiková (catchweight 58.5 kg); not shown (no profile for Kobeissi)."
    },
    "id": "oktagon-101-dalaslan-vs-kinehan",
    "times": [
@@ -899,7 +600,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4512",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -923,18 +624,40 @@
     "https://www.onefc.com/events/one-friday-fights-184/",
     "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
     "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
-    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
+    "https://www.onefc.com/events/the-inner-circle-44/"
    ],
-   "notes": "Added 2026-12-14 from the official ONE event page: Jan 22, 2027, Lumpinee Stadium, Bangkok, start 18:30 Bangkok (11:30 UTC) per ONE schedule data (doubleheader opener; the ONE Friday Fights broadcast itself usually starts about 2 h later - verify in fight week). The ONE page text also says \"live on January 8\", which conflicts with its own Jan 22 date and schedule data; treated as a typo. Main event of The Inner Circle 44: Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world title, no profile for Yod-IQ yet); more bouts to be announced. Broadcasters as for ONE Friday Fights 183 (ONE rights deals); verify.",
+   "notes": "Added 2026-12-14 from the official ONE event page: Jan 22, 2027, Lumpinee Stadium, Bangkok, start 18:30 Bangkok (11:30 UTC) per ONE schedule data (doubleheader opener; the ONE Friday Fights broadcast itself usually starts about 2 h later - verify in fight week). The ONE page text also says \"live on January 8\", which conflicts with its own Jan 22 date and schedule data; treated as a typo. Main event of The Inner Circle 44: Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world title); more bouts to be announced. Broadcasters as for ONE Friday Fights 183 (ONE rights deals); verify. Dec 21: ONE split the doubleheader into separate pages; The Inner Circle 44 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 184 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data.",
    "id": "one-friday-fights-184",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-21",
     "sources": [
-     "https://www.onefc.com/events/one-friday-fights-184/"
+     "https://www.onefc.com/events/one-friday-fights-184/",
+     "https://www.onefc.com/events/the-inner-circle-44/"
     ],
-    "bouts": [],
-    "note": "The official ONE page (checked 2026-12-14) lists one bout so far: Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world championship); not shown until both fighters have CageTime profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+    "bouts": [
+     {
+      "segment": "The Inner Circle 44",
+      "weightClass": "Bantamweight Muay Thai",
+      "title": "ONE Bantamweight Muay Thai World Championship",
+      "discipline": "Muay Thai",
+      "a": "tap-286447-yodiq-yodiq-pk-saenchai",
+      "aName": "YodIQ Or.Pimonsri",
+      "b": "tap-373396-abdulla-dayakaev",
+      "bName": "Abdulla Dayakaev"
+     },
+     {
+      "segment": "ONE Friday Fights 184",
+      "weightClass": "Bantamweight Muay Thai",
+      "discipline": "Muay Thai",
+      "a": "tap-176023-suakim",
+      "aName": "Suakim Sor Jor Tongprajin",
+      "b": "tap-288254-nontachai-jitmuangnon",
+      "bName": "Nontachai Jitmuangnon"
+     }
+    ],
+    "note": "ONE now lists the two halves of this doubleheader on separate event pages (checked 2026-12-21): The Inner Circle 44 (start 18:30 Bangkok) lists Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world championship), and ONE Friday Fights 184 (start 20:30 Bangkok) lists Suakim Pongsuphan PK vs. Nontachai Jitmuangnon (bantamweight Muay Thai). Both bouts are shown here; the earlier note said Yod-IQ had no CageTime profile, but both fighters have profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
    },
    "times": [
     {
@@ -1077,12 +800,12 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
   {
-   "name": "BKFSEA Bruise Cruise: Stewart vs. Duran 2",
+   "name": "BKFC 98 at Sea: Stewart vs. Duran 2",
    "promotion": "BKFC",
    "date": "2027-01-23",
    "startUTC": "2027-01-24T02:00:00Z",
@@ -1101,7 +824,7 @@
     "https://www.tapology.com/fightcenter/events/149588-bkfsea-bruise-cruise-stewart-vs-duran",
     "https://www.bkfc.com/events/bkfsea-bruise-cruise"
    ],
-   "notes": "Bare-knuckle. 9:00 PM ET start per BKFC.com event page (matches Tapology); may be the free-fight start. Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+). BKFC.com currently lists 8 bouts; Stephen Townsel vs. Brady Meister and Gustavo Balart vs. Justyn Martinez (from Tapology) are not on BKFC.com's list.",
+   "notes": "Bare-knuckle. 9:00 PM ET start per BKFC.com event page (matches Tapology); may be the free-fight start. Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+). BKFC.com currently lists 8 bouts; Stephen Townsel vs. Brady Meister and Gustavo Balart vs. Justyn Martinez (from Tapology) are not on BKFC.com's list. Dec 21: BKFC.com renamed the event \"BKFC 98 AT SEA STEWART vs DURAN\" (was \"BKFSEA BRUISE CRUISE STEWART vs DURAN\"); card, date and 9:00 PM ET start unchanged.",
    "card": {
     "status": "announced",
     "updated": "2026-11-16",
@@ -1176,6 +899,49 @@
     {
      "label": "Card start (official 9:00 PM ET; may include free fights)",
      "startUTC": "2027-01-24T02:00:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Fight Night 51",
+   "promotion": "ONE",
+   "date": "2027-01-30",
+   "startUTC": "2027-01-30T02:00:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "Prime Video",
+    "UK": "Sky Sports",
+    "CA": "Prime Video",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports",
+    "IN": "JioHotstar / Star Sports Select 2",
+    "DE": "ONE free stream (watch.onefc.com / YouTube / Facebook)",
+    "BR": "Combate / SporTV"
+   },
+   "sources": [
+    "https://www.onefc.com/events/onefightnight51/",
+    "https://www.onefc.com/press-releases/prime-video-announces-new-multi-year-agreement-with-one-championship-for-exclusive-live-coverage-of-martial-arts-events-in-the-us-and-canada/",
+    "https://www.onefc.com/news/how-to-watch-one-fight-night-48-erdogan-vs-elliott-live/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
+    "https://ge.globo.com/combate/noticia/2025/04/01/combate-segue-como-a-casa-do-one-championship-no-brasil.ghtml"
+   ],
+   "notes": "Added 2026-12-14 from the official ONE event page: Jan 30, 2027 (9:00 AM Bangkok = 2:00 AM UTC; ONE has not published a separate main-card time; U.S. primetime on Jan 29), Lumpinee Stadium, Bangkok. Broadcasters per ONE's current rights deals as for ONE Fight Night 50 (Prime Video US/CA, Sky Sports UK/IE, ESPN AU, JioStar IN, Combate BR; Germany ONE free stream); verify in fight week.",
+   "id": "one-fight-night-51",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.onefc.com/events/onefightnight51/"
+    ],
+    "bouts": [],
+    "note": "The official ONE page (checked 2026-12-21) lists 3 bouts: Helena Crevar vs. Kendall Reusing (openweight submission grappling world championship), Zhang Peimian vs. Shoma Okumura (strawweight kickboxing) and Zhou Jiaqiang vs. Abolfazl Alipourandi (featherweight kickboxing); the last two were added by Dec 21. None shown yet because at least one fighter in each bout has no CageTime profile. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (09:00 Bangkok; may be prelims)",
+     "startUTC": "2027-01-30T02:00:00Z"
     }
    ]
   },
@@ -1349,52 +1115,9 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
-  },
-  {
-   "name": "ONE Fight Night 51",
-   "promotion": "ONE",
-   "date": "2027-01-30",
-   "startUTC": "2027-01-30T02:00:00Z",
-   "venue": "Lumpinee Stadium, Bangkok, Thailand",
-   "broadcasters": {
-    "US": "Prime Video",
-    "UK": "Sky Sports",
-    "CA": "Prime Video",
-    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
-    "IE": "Sky Sports",
-    "IN": "JioHotstar / Star Sports Select 2",
-    "DE": "ONE free stream (watch.onefc.com / YouTube / Facebook)",
-    "BR": "Combate / SporTV"
-   },
-   "sources": [
-    "https://www.onefc.com/events/onefightnight51/",
-    "https://www.onefc.com/press-releases/prime-video-announces-new-multi-year-agreement-with-one-championship-for-exclusive-live-coverage-of-martial-arts-events-in-the-us-and-canada/",
-    "https://www.onefc.com/news/how-to-watch-one-fight-night-48-erdogan-vs-elliott-live/",
-    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
-    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
-    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
-    "https://ge.globo.com/combate/noticia/2025/04/01/combate-segue-como-a-casa-do-one-championship-no-brasil.ghtml"
-   ],
-   "notes": "Added 2026-12-14 from the official ONE event page: Jan 30, 2027 (9:00 AM Bangkok = 2:00 AM UTC; ONE has not published a separate main-card time; U.S. primetime on Jan 29), Lumpinee Stadium, Bangkok. Broadcasters per ONE's current rights deals as for ONE Fight Night 50 (Prime Video US/CA, Sky Sports UK/IE, ESPN AU, JioStar IN, Combate BR; Germany ONE free stream); verify in fight week.",
-   "id": "one-fight-night-51",
-   "card": {
-    "status": "announced",
-    "updated": "2026-12-14",
-    "sources": [
-     "https://www.onefc.com/events/onefightnight51/"
-    ],
-    "bouts": [],
-    "note": "The official ONE page (checked 2026-12-14) lists one bout so far: Helena Crevar vs. Kendall Reusing (openweight submission grappling world championship); not shown until both fighters have CageTime profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
-   },
-   "times": [
-    {
-     "label": "Event start per ONE Championship schedule (09:00 Bangkok; may be prelims)",
-     "startUTC": "2027-01-30T02:00:00Z"
-    }
-   ]
   },
   {
    "name": "BKFC Fight Night Palm Desert: Kurdanov vs. Peralta",
@@ -1510,7 +1233,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1653,6 +1376,116 @@
    }
   },
   {
+   "name": "OKTAGON 103: Vienna",
+   "promotion": "OKTAGON",
+   "date": "2027-02-20",
+   "startUTC": "2027-02-20T17:00:00Z",
+   "venue": "Wiener Stadthalle, Vienna, Austria",
+   "broadcasters": {
+    "US": "OKTAGON.TV (PPV)",
+    "UK": "OKTAGON.TV (PPV)",
+    "CA": "OKTAGON.TV (PPV)",
+    "AU": "OKTAGON.TV (PPV)",
+    "IE": "OKTAGON.TV (PPV)",
+    "IN": "OKTAGON.TV (PPV)",
+    "DE": "RTL+",
+    "BR": "OKTAGON.TV (PPV)"
+   },
+   "sources": [
+    "https://oktagonmma.com/en/events/",
+    "https://oktagonmma.com/en/events/oktagon-103-vienna/",
+    "https://oktagonmma.com/en/my-first-ppv/"
+   ],
+   "notes": "Added 2026-12-14 from the official OKTAGON event page: Feb 20, 2027, Wiener Stadthalle, Vienna (the first OKTAGON event in Austria); listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week. Card published on the official page (checked 2026-12-17).",
+   "id": "oktagon-103-vienna",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-19",
+    "sources": [
+     "https://oktagonmma.com/en/events/oktagon-103-vienna/"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Featherweight",
+      "title": "OKTAGON Featherweight Championship",
+      "rounds": 5,
+      "discipline": "MMA",
+      "a": "tap-179977-mochamed-machaev",
+      "aName": "Mochamed Machaev",
+      "b": "tap-63700-jonas-magard",
+      "bName": "Jonas Mågård"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Catchweight (80 kg)",
+      "rounds": 3,
+      "discipline": "MMA",
+      "a": "tap-66395-dominic-schober",
+      "aName": "Dominic Schober",
+      "b": "tap-136011-kevin-hangs",
+      "bName": "Kevin Hangs"
+     }
+    ],
+    "note": "8 entries on the official OKTAGON page (checked 2026-12-19); 2 shown here. Featherweight title fight: Mago Machaev (CageTime profile: Mochamed Machaev) vs. Jonas Mågård. Not yet on CageTime: Daniel Schordje vs. Eriglent Prizreni (no profile for Prizreni), and fighters announced without an opponent: Kerim Engizek, Sascha Weinpolter (heavyweight, added by Dec 19), Burak Kizilirmak, Rakhim Iliskhanov, Abdulmalik Aliev."
+   },
+   "times": [
+    {
+     "label": "Event start (official; no separate main-card time published)",
+     "startUTC": "2027-02-20T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "name": "KSW 126: Bartosiński vs. Łopaczyk",
+   "promotion": "KSW",
+   "date": "2027-02-20",
+   "startUTC": null,
+   "venue": "Hala Orbita, Wrocław, Poland",
+   "broadcasters": {
+    "US": "KSW TV (PPV)",
+    "UK": "KSW TV (PPV)",
+    "CA": "KSW TV (PPV)",
+    "AU": "KSW TV (PPV)",
+    "IE": "KSW TV (PPV)",
+    "IN": "KSW TV (PPV)",
+    "DE": "KSW TV (PPV)",
+    "BR": "KSW TV (PPV)"
+   },
+   "sources": [
+    "https://www.kswmma.com/en/event/ksw-126",
+    "https://www.kswmma.com/en/events"
+   ],
+   "notes": "Added 2026-12-21 from the official KSW event page (newly listed on KSW's events page since Dec 19): KSW 126, welterweight title fight Adrian Bartosiński vs. Tymoteusz Łopaczyk, Feb 20, 2027, 19:00 Warsaw time (18:00 UTC), Hala Orbita, Wrocław. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere), as listed on the event page; no event-specific notice yet.",
+   "id": "ksw-126-bartosinski-vs-lopaczyk",
+   "times": [
+    {
+     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
+     "startUTC": "2027-02-20T18:00:00Z"
+    }
+   ],
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-21",
+    "sources": [
+     "https://www.kswmma.com/en/event/ksw-126"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Welterweight",
+      "title": "KSW Welterweight Championship",
+      "discipline": "MMA",
+      "a": "tap-170800-adrian-bartosiski",
+      "aName": "Adrian Bartosiński",
+      "b": "tap-143116-tymoteusz-opaczyk",
+      "bName": "Tymoteusz Łopaczyk"
+     }
+    ],
+    "note": "Only the announced main event is listed; remaining bouts TBA."
+   }
+  },
+  {
    "name": "UFC 337: Strickland vs. Imavov 2",
    "promotion": "UFC",
    "date": "2027-02-20",
@@ -1750,70 +1583,9 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-19 14:11 UTC",
+    "asOf": "2026-12-21 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
-  },
-  {
-   "name": "OKTAGON 103: Vienna",
-   "promotion": "OKTAGON",
-   "date": "2027-02-20",
-   "startUTC": "2027-02-20T17:00:00Z",
-   "venue": "Wiener Stadthalle, Vienna, Austria",
-   "broadcasters": {
-    "US": "OKTAGON.TV (PPV)",
-    "UK": "OKTAGON.TV (PPV)",
-    "CA": "OKTAGON.TV (PPV)",
-    "AU": "OKTAGON.TV (PPV)",
-    "IE": "OKTAGON.TV (PPV)",
-    "IN": "OKTAGON.TV (PPV)",
-    "DE": "RTL+",
-    "BR": "OKTAGON.TV (PPV)"
-   },
-   "sources": [
-    "https://oktagonmma.com/en/events/",
-    "https://oktagonmma.com/en/events/oktagon-103-vienna/",
-    "https://oktagonmma.com/en/my-first-ppv/"
-   ],
-   "notes": "Added 2026-12-14 from the official OKTAGON event page: Feb 20, 2027, Wiener Stadthalle, Vienna (the first OKTAGON event in Austria); listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week. Card published on the official page (checked 2026-12-17).",
-   "id": "oktagon-103-vienna",
-   "card": {
-    "status": "announced",
-    "updated": "2026-12-19",
-    "sources": [
-     "https://oktagonmma.com/en/events/oktagon-103-vienna/"
-    ],
-    "bouts": [
-     {
-      "segment": "Main card",
-      "weightClass": "Featherweight",
-      "title": "OKTAGON Featherweight Championship",
-      "rounds": 5,
-      "discipline": "MMA",
-      "a": "tap-179977-mochamed-machaev",
-      "aName": "Mochamed Machaev",
-      "b": "tap-63700-jonas-magard",
-      "bName": "Jonas Mågård"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (80 kg)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-66395-dominic-schober",
-      "aName": "Dominic Schober",
-      "b": "tap-136011-kevin-hangs",
-      "bName": "Kevin Hangs"
-     }
-    ],
-    "note": "8 entries on the official OKTAGON page (checked 2026-12-19); 2 shown here. Featherweight title fight: Mago Machaev (CageTime profile: Mochamed Machaev) vs. Jonas Mågård. Not yet on CageTime: Daniel Schordje vs. Eriglent Prizreni (no profile for Prizreni), and fighters announced without an opponent: Kerim Engizek, Sascha Weinpolter (heavyweight, added by Dec 19), Burak Kizilirmak, Rakhim Iliskhanov, Abdulmalik Aliev."
-   },
-   "times": [
-    {
-     "label": "Event start (official; no separate main-card time published)",
-     "startUTC": "2027-02-20T17:00:00Z"
-    }
-   ]
   }
  ]
 }

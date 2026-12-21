@@ -1,7 +1,355 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "note": "Results from Tapology event pages (fallback: the fighters' Tapology careers). result=null = no result published in those sources yet.",
  "events": [
+  {
+   "name": "PFL Lyon: Lapilus vs. McKee",
+   "promotion": "PFL",
+   "date": "2026-12-19",
+   "startUTC": "2026-12-19T20:00:00Z",
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2026-12-19T20:00:00Z"
+    },
+    {
+     "label": "Early card",
+     "startUTC": "2026-12-19T16:00:00Z"
+    }
+   ],
+   "venue": "LDLC Arena, Lyon, France",
+   "broadcasters": {
+    "US": "ESPN app",
+    "UK": "talkSPORT (YouTube)",
+    "CA": "PFL YouTube channel",
+    "AU": "Stan Sport",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "ESPN"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/147314-pfl-lyon",
+    "https://pflmma.com/news/history-on-the-line-in-lyon-as-taylor-lapilus-and-mitch-mckee-battle-for-inaugural-pfl-bantamweight-world-title",
+    "https://pflmma.com/watch",
+    "https://www.stan.news/nine-partners-with-pfl-to-continue-global-mma-expansion-with-pfl-pacific",
+    "https://pflmma.com/event/pfl-lyon-2026",
+    "https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena",
+    "https://pflmma.com/news/complete-pfl-lyon-results"
+   ],
+   "notes": "Official PFL.com: main card 3:00 PM ET, early card 11:00 AM ET. US on the ESPN app, RMC Sport in France (press release); UK talkSPORT, Canada PFL YouTube, Brazil ESPN, Australia Stan Sport per PFL where-to-watch page. Ireland/India/Germany TBA. Results 2026-12-21 from PFL's official results article (Complete PFL Lyon Results): 14/14 bouts (5 were on the CageTime calendar card). Taylor Lapilus knocked out Mitch McKee (KO, R1 0:16) to win the inaugural PFL bantamweight world title; Bryan Battle submitted Boris Atangana (rear-naked choke, R1 4:19). Main-event method given as KO by PFL's results list (Wikipedia: TKO, punches). Decision times were not published, so they are left blank.",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+    "asOf": "2026-12-19 14:11 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "pfl-lyon-lapilus-vs-mckee",
+   "tapology": "https://www.tapology.com/fightcenter/events/147314-pfl-lyon",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 5,
+     "title": "PFL Bantamweight Championship (inaugural)",
+     "discipline": "MMA",
+     "a": "tap-52612-taylor-lapilus",
+     "aName": "Taylor Lapilus",
+     "b": "tap-318748-mitchell-mckee",
+     "bName": "Mitch McKee",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 1,
+      "time": "0:16",
+      "of": 5,
+      "source": "pflmma.com official results",
+      "winnerId": "tap-52612-taylor-lapilus",
+      "winnerName": "Taylor Lapilus"
+     },
+     "odds": {
+      "a": -245,
+      "b": 182,
+      "books": 6
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-337528-alan-mbarga",
+     "aName": "Boris Atangana",
+     "b": "tap-153353-bryan-battle",
+     "bName": "Bryan Battle",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Submission",
+      "detail": "Rear-naked choke",
+      "round": 1,
+      "time": "4:19",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerId": "tap-153353-bryan-battle",
+      "winnerName": "Bryan Battle"
+     },
+     "odds": {
+      "a": -235,
+      "b": 170,
+      "books": 6
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-145174-abdoul-abdouraguimov",
+     "aName": "Abdoul Abdouraguimov",
+     "b": "tap-103058-andreeas-binder",
+     "bName": "Andreeas Binder",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Arm-triangle choke",
+      "round": 1,
+      "time": "4:31",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerId": "tap-145174-abdoul-abdouraguimov",
+      "winnerName": "Abdoul Abdouraguimov"
+     },
+     "odds": {
+      "a": -307,
+      "b": 222,
+      "books": 6
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Alex Lohoré",
+     "bName": "Oualy Tandia",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Alex Lohoré"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-106608-fabian-edwards",
+     "aName": "Fabian Edwards",
+     "b": "tap-298832-ilian-bouafia",
+     "bName": "Ilian Bouafia",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear-naked choke",
+      "round": 1,
+      "time": "4:25",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerId": "tap-106608-fabian-edwards",
+      "winnerName": "Fabian Edwards"
+     },
+     "odds": {
+      "a": -230,
+      "b": 170,
+      "books": 6
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Baris Adiguzel",
+     "bName": "Jack Cartwright",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 2,
+      "time": "2:06",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Baris Adiguzel"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Bafode Gassama",
+     "bName": "Coby Bradford",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "KO",
+      "round": 1,
+      "time": "0:08",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Bafode Gassama"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Bryce Meredith",
+     "bName": "Dean Garnett",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Bryce Meredith"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Mauricio Partida",
+     "bName": "Luciano Pereira",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 3,
+      "time": "2:58",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Mauricio Partida"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-311055-brachet-brandon",
+     "aName": "Brandon Brachet",
+     "b": "tap-208823-adam-meskini",
+     "bName": "Adam Meskini",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 1,
+      "time": "0:58",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerId": "tap-311055-brachet-brandon",
+      "winnerName": "Brandon Brachet"
+     },
+     "odds": {
+      "a": -175,
+      "b": 131,
+      "books": 6
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Gocha Shainidze",
+     "bName": "Ciarán Clarke",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 3,
+      "time": "2:16",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Gocha Shainidze"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Zakaria Hamou",
+     "bName": "Amin Bouazza",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear-naked choke",
+      "round": 1,
+      "time": "2:48",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Zakaria Hamou"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Lightweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Stiven Shehu",
+     "bName": "Lorenzo Parente",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "round": 2,
+      "time": "1:36",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Stiven Shehu"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Women's Strawweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Mathilde Aschenbrenner",
+     "bName": "Miracle Chipito",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Armbar",
+      "round": 1,
+      "time": "3:23",
+      "of": 3,
+      "source": "pflmma.com official results",
+      "winnerName": "Mathilde Aschenbrenner"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-21",
+   "resultCount": 14
+  },
   {
    "name": "ONE Fight Night 50",
    "promotion": "ONE",
@@ -248,6 +596,301 @@
      "aName": "Maurice Abévi",
      "b": "tap-398065-dzhabir-dzhabrailov",
      "bName": "Dzhabir Dzhabrailov"
+    }
+   ]
+  },
+  {
+   "name": "KSW 124: Pawlak vs. Kuberski",
+   "promotion": "KSW",
+   "date": "2026-12-19",
+   "times": [
+    {
+     "label": "Event start per official KSW page (19:00 Warsaw; main-card time not separately published)",
+     "startUTC": "2026-12-19T18:00:00Z"
+    }
+   ],
+   "venue": "PreZero Arena, Gliwice, Poland",
+   "broadcasters": {
+    "US": "KSW TV (PPV)",
+    "UK": "KSW TV (PPV)",
+    "CA": "KSW TV (PPV)",
+    "AU": "KSW TV (PPV)",
+    "IE": "KSW TV (PPV)",
+    "IN": "KSW TV (PPV)",
+    "DE": "KSW TV (PPV)",
+    "BR": "KSW TV (PPV)"
+   },
+   "sources": [
+    "https://www.kswmma.com/en/event/xtb-ksw-124",
+    "https://www.tapology.com/fightcenter/events/147782-ksw-124",
+    "https://www.kswmma.com/en/news/xtb-ksw-122-where-to-watch",
+    "https://www.kswmma.com/aktualnosci/xtb-ksw-124-wyniki-na-zywo"
+   ],
+   "notes": "Start time 19:00 Warsaw (18:00 UTC) per the official KSW event page, which does not publish a separate main-card time. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet. Results 2026-12-21 from KSW's official results article (XTB KSW 124 – wyniki na żywo): 10/10 bouts. Piotr Kuberski knocked out Paweł Pawlak (KO, punch, R3 2:33) to unify the KSW middleweight title; Patryk Kaczmarczyk submitted Josef Štummer (guillotine, R4 0:27) to keep the featherweight title; Artur Szpilka knocked out Štefan Vojčák (KO, R1 0:18) for the interim heavyweight title. Adam Soldaev vs. Hugo Deux was cancelled: KSW said Deux did not appear at the weigh-ins and failed to make weight.",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/ksw-4494",
+    "asOf": "2026-12-19 14:11 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "ksw-124-pawlak-vs-kuberski",
+   "tapology": "https://www.tapology.com/fightcenter/events/147782-ksw-124",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 5,
+     "title": "KSW Middleweight Championship (unification)",
+     "discipline": "MMA",
+     "a": "tap-58531-pawel-pawlak",
+     "aName": "Paweł Pawlak",
+     "b": "tap-151902-piotr-kuberki",
+     "bName": "Piotr Kuberski",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punch",
+      "round": 3,
+      "time": "2:33",
+      "of": 5,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-151902-piotr-kuberki",
+      "winnerName": "Piotr Kuberski"
+     },
+     "odds": {
+      "a": 150,
+      "b": -203,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 5,
+     "title": "KSW Featherweight Championship",
+     "discipline": "MMA",
+     "a": "tap-172819-patryk-kaczmarczyk",
+     "aName": "Patryk Kaczmarczyk",
+     "b": "tap-270603-josef-stummer",
+     "bName": "Josef Štummer",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Guillotine choke",
+      "round": 4,
+      "time": "0:27",
+      "of": 5,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-172819-patryk-kaczmarczyk",
+      "winnerName": "Patryk Kaczmarczyk"
+     },
+     "odds": {
+      "a": -382,
+      "b": 261,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Heavyweight",
+     "rounds": 5,
+     "title": "KSW Interim Heavyweight Championship",
+     "discipline": "MMA",
+     "a": "tap-295683-stefan-vojcak",
+     "aName": "Štefan Vojčák",
+     "b": "tap-200681-artur-szpilka",
+     "bName": "Artur Szpilka",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 1,
+      "time": "0:18",
+      "of": 5,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-200681-artur-szpilka",
+      "winnerName": "Artur Szpilka"
+     },
+     "odds": {
+      "a": -294,
+      "b": 210,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-40112-rafal-haratyk-65806-rafal-haratyk-65806",
+     "aName": "Rafał Haratyk",
+     "b": "tap-257185-andi-vrtacic",
+     "bName": "Andi Vrtačić",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 3,
+      "time": "1:45",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-40112-rafal-haratyk-65806-rafal-haratyk-65806",
+      "winnerName": "Rafał Haratyk"
+     },
+     "odds": {
+      "a": -165,
+      "b": 120,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-127592-aleksi-polischuk",
+     "aName": "Oleksiy Polischuck",
+     "b": "tap-423572-souheil-kaouchen",
+     "bName": "Souheil Kaouchen",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punch",
+      "round": 1,
+      "time": "4:02",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-127592-aleksi-polischuk",
+      "winnerName": "Oleksiy Polischuck"
+     },
+     "odds": {
+      "a": 222,
+      "b": -334,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-223256-dawid-kuczmarski",
+     "aName": "Dawid Kuczmarski",
+     "b": "tap-62174-adam-niedwied",
+     "bName": "Adam Niedźwiedź",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Submission",
+      "detail": "Triangle choke",
+      "round": 1,
+      "time": "3:52",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-62174-adam-niedwied",
+      "winnerName": "Adam Niedźwiedź"
+     },
+     "odds": {
+      "a": -200,
+      "b": 146,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-189088-kacper-sochacki",
+     "aName": "Kacper Sochacki",
+     "b": "tap-379127-aleksander-winiarski",
+     "bName": "Aleksander Winiarski",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 1,
+      "time": "2:19",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerId": "tap-379127-aleksander-winiarski",
+      "winnerName": "Aleksander Winiarski"
+     },
+     "odds": {
+      "a": 102,
+      "b": -137,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Danu Tărchilă",
+     "bName": "Michał Domin",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches",
+      "round": 1,
+      "time": "2:25",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerName": "Danu Tărchilă"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Karol Durszlewicz",
+     "bName": "Nazarii Yuriv",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Split",
+      "round": 3,
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerName": "Karol Durszlewicz"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Grzegorz Kowalski",
+     "bName": "Jakub Cichowicz",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear-naked choke",
+      "round": 2,
+      "time": "1:35",
+      "of": 3,
+      "source": "kswmma.com official results",
+      "winnerName": "Grzegorz Kowalski"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-21",
+   "resultCount": 10,
+   "cancelledBouts": [
+    {
+     "a": "tap-91574-adam-soldaev",
+     "aName": "Adam Soldaev",
+     "b": "tap-341800-hugo-deux-nemesis",
+     "bName": "Hugo Deux"
     }
    ]
   },

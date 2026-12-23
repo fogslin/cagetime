@@ -37,7 +37,7 @@
    "notes": "Start 17:00 local per the official event page. Official: PPV live stream on OKTAGON.TV worldwide (not geo-blocked), except Germany/Austria/Switzerland (RTL+, exclusive DACH deal) and Poland (TVP Sport).",
    "card": {
     "status": "announced",
-    "updated": "2026-12-07",
+    "updated": "2026-12-23",
     "sources": [
      "https://www.tapology.com/fightcenter/events/146639-oktagon-100",
      "https://oktagonmma.com/en/events/oktagon-100-prague/"
@@ -134,7 +134,7 @@
       }
      }
     ],
-    "note": "9 bouts on the official OKTAGON page (checked 2026-12-07); 6 shown here. Not yet on CageTime (fighter without a profile): Marco Novák vs. Firas Daud, Marc Doussis vs. Paweł Biernat, Robin Chaloupka vs. Jan Holzer."
+    "note": "9 bouts on the official OKTAGON page (checked 2026-12-07); 6 shown here. Not yet on CageTime (fighter without a profile): Marco Novák vs. Firas Daud, Marc Doussis vs. Paweł Biernat, Robin Chaloupka vs. Jan Holzer. Dec 23: on the official page, Michael Obodozie vs. Václav Žemla (welterweight) was replaced by Václav Žemla vs. Simon Seiler (free prelims), and Karlos Vémola vs. Tomasz Narkun is now listed as the co-main event; neither prelim bout is shown on CageTime."
    },
    "id": "oktagon-100-jotko-vs-muradov",
    "times": [
@@ -931,12 +931,12 @@
    "id": "one-fight-night-51",
    "card": {
     "status": "announced",
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "sources": [
      "https://www.onefc.com/events/onefightnight51/"
     ],
     "bouts": [],
-    "note": "The official ONE page (checked 2026-12-21) lists 3 bouts: Helena Crevar vs. Kendall Reusing (openweight submission grappling world championship), Zhang Peimian vs. Shoma Okumura (strawweight kickboxing) and Zhou Jiaqiang vs. Abolfazl Alipourandi (featherweight kickboxing); the last two were added by Dec 21. None shown yet because at least one fighter in each bout has no CageTime profile. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+    "note": "The official ONE page (checked 2026-12-23) lists 7 bouts (3 on Dec 21): Ben Tynan vs. Marlon Godoy (heavyweight MMA, main event), Helena Crevar vs. Kendall Reusing (openweight submission grappling world championship), Charlie Guest vs. Gasham Mammadov (lightweight Muay Thai), Chase Mann vs. Zhang Lipeng (welterweight MMA), Zhang Peimian vs. Shoma Okumura (strawweight kickboxing), Zhou Jiaqiang vs. Abolfazl Alipourandi (featherweight kickboxing) and Gilbert Nakatani vs. Karen Ghazaryan (strawweight MMA). None shown yet because at least one fighter in each bout has no CageTime profile. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
    },
    "times": [
     {
@@ -978,7 +978,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-09",
+    "updated": "2026-12-23",
     "sources": [
      "https://oktagonmma.com/en/events/",
      "https://oktagonmma.com/en/events/oktagon-102-liberec/"
@@ -1032,7 +1032,7 @@
       "bName": "Roman Paulus"
      }
     ],
-    "note": "7 bouts on the official OKTAGON page (checked 2026-12-17); 5 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published. Dec 17: OKTAGON renamed the event \"OKTAGON 102: Smolková vs. Menezes\" (was \"Kincl vs. Humburger\"); the page address keeps the event id oktagon-102-kincl-vs-humburger."
+    "note": "8 bouts on the official OKTAGON page (checked 2026-12-23); 5 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published. Dec 17: OKTAGON renamed the event \"OKTAGON 102: Smolková vs. Menezes\" (was \"Kincl vs. Humburger\"); the page address keeps the event id oktagon-102-kincl-vs-humburger. Dec 23: official page added Marc Diakiese vs. Dawid Śmiełowski (lightweight); not shown (no profile for either fighter)."
    }
   },
   {
@@ -1241,7 +1241,7 @@
    "name": "BKFC 99 Sheffield: Bonner vs. Franco",
    "promotion": "BKFC",
    "date": "2027-02-13",
-   "startUTC": "2027-02-13T20:00:00Z",
+   "startUTC": "2027-02-13T21:00:00Z",
    "venue": "Utilita Arena, Sheffield, United Kingdom",
    "broadcasters": {
     "US": "TBA",
@@ -1257,16 +1257,16 @@
     "https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco",
     "https://www.bkfc.com/events"
    ],
-   "notes": "Bare-knuckle. Added 2026-12-07 from BKFC.com: Sat Feb 13, 2027, main card 3:00 PM, free fights 2:00 PM (BKFC.com lists times in US Eastern, as for its other UK events = 8:00 PM / 7:00 PM UK). Wikipedia lists Feb 14; the official page says Feb 13. Broadcasters TBA until BKFC publishes a broadcast notice.",
+   "notes": "Bare-knuckle. Added 2026-12-07 from BKFC.com: Sat Feb 13, 2027, main card 4:00 PM, free fights 3:00 PM (BKFC.com lists times in US Eastern, as for its other UK events = 9:00 PM / 8:00 PM UK). Wikipedia lists Feb 14; the official page says Feb 13. Broadcasters TBA until BKFC publishes a broadcast notice. Dec 23: BKFC.com moved the times one hour later (main card 3:00 PM -> 4:00 PM, free fights 2:00 PM -> 3:00 PM, as listed).",
    "id": "bkfc-99-sheffield-bonner-vs-franco",
    "times": [
     {
      "label": "Main card",
-     "startUTC": "2027-02-13T20:00:00Z"
+     "startUTC": "2027-02-13T21:00:00Z"
     },
     {
      "label": "Free fights",
-     "startUTC": "2027-02-13T19:00:00Z"
+     "startUTC": "2027-02-13T20:00:00Z"
     }
    ],
    "card": {
@@ -1617,7 +1617,7 @@
    "notes": "Bare-knuckle. Added 2026-12-21 from BKFC.com: Sat Feb 27, 2027, Kaseya Center, Miami, FL; BKFC.com lists 7:00 PM without time zone (assumed Eastern based on Miami venue; verify in fight week). Broadcasters TBA.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "sources": [
      "https://www.bkfc.com/events/knucklemania-vii"
     ],
@@ -1632,9 +1632,19 @@
       "aName": "Leonardo Perdomo",
       "b": "tap-ben-rothwell-northstar",
       "bName": "Ben Rothwell"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Ironweight",
+      "title": "BKFC Ironweight Championship",
+      "discipline": "Bare Knuckle",
+      "a": "tap-76312-lorenzo-hunt",
+      "aName": "Lorenzo Hunt",
+      "b": "tap-114186-esteban-rodriguez-mohawk",
+      "bName": "Esteban Rodriguez"
      }
     ],
-    "note": "Only the heavyweight championship main event (Leonardo Perdomo vs. Ben Rothwell) is announced on BKFC.com as of 2026-12-21; remaining bouts TBA."
+    "note": "BKFC.com lists 4 bouts (checked 2026-12-23; only the main event on Dec 21): heavyweight championship Leonardo Perdomo vs. Ben Rothwell, ironweight championship Lorenzo Hunt vs. Esteban Rodriguez, Gorjan Slaveski vs. Bryce Henry (welterweight championship) and Derek Brunson vs. Anthony Smith (cruiserweight, featured fight); 2 shown here. Slaveski vs. Henry and Brunson vs. Smith are not shown yet (no CageTime profile for Slaveski or Anthony Smith). Records shown are professional MMA records; bare-knuckle records are not included."
    }
   },
   {

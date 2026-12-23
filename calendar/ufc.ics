@@ -10,40 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ufc-333-volkanovski-vs-evloev@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261024T180000Z
-DTEND:20261024T210000Z
-SUMMARY:UFC 333: Volkanovski vs. Evloev
-LOCATION:Etihad Arena\, Abu Dhabi\, UAE
-DESCRIPTION:RESULTS: https://getcagetime.com/results/ufc-333-volkanovski-vs
- -evloev/\nMain event: Alexander Volkanovski def. Movsar Evloev by KO/TKO (
- R2 4:54)\n\nTIMES\nMain card: Sat Oct 24 2:00 PM EDT (18:00 UTC)\n\nWHERE 
- TO WATCH\nUnited States: Paramount+\nUnited Kingdom: TNT Sports Box Office
-  (main card) / HBO Max\nCanada: PPV (main card)\; Sportsnet+ / TVA Sports 
- (prelims)\nAustralia: Main Event PPV on Foxtel/Kayo (main card)\; Paramoun
- t+ / Network 10 (prelims)\nIreland: TNT Sports Box Office (main card)\nInd
- ia: Sony TEN 2\nGermany: DAZN / UFC PPV on UFC Fight Pass\nBrazil: Paramou
- nt+\n\nFIGHT CARD\n— Main card —\nAlexander Volkanovski vs. Movsar Evl
- oev (Featherweight)\nPetr Yan vs. Merab Dvalishvili (Bantamweight)\nLone'e
- r Kavanagh vs. Ramazan Temirov (Flyweight)\nAlexander Volkov vs. Rizvan Ku
- niev (Heavyweight)\nAaron Pico vs. Losene Keita (Featherweight)\n— Preli
- ms —\nDominick Reyes vs. Azamat Murzakanov (Light Heavyweight)\nNikita K
- rylov vs. Abdul Rakhman Yakhyaev (Light Heavyweight)\nAbus Magomedov vs. C
- am Rowston (Middleweight)\nGrant Dawson vs. Nurullo Aliev (Lightweight)\nC
- olby Thicknesse vs. Asaf Chopurov (Bantamweight)\nJacob Malkoun vs. Abubak
- ar Vagaev (Middleweight)\nDaniel Santos vs. Bolaji Oki (Featherweight)\nNo
- ah Gugnon vs. Kody Steele (Lightweight)\nIasmin Lucindo vs. Nicolle Caliar
- i (Strawweight)\n\nEvent page: https://getcagetime.com/events/ufc-333-volk
- anovski-vs-evloev/\nTimes and broadcasters can change\; check the event pa
- ge. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/ufc-333-volkanovski-vs-evloev/
-CATEGORIES:UFC,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-fight-night-moicano-vs-nolan@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z

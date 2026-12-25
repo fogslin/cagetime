@@ -314,7 +314,7 @@
    ]
   },
   {
-   "name": "LFA 249: Prior Lake",
+   "name": "LFA 249: Gennrich vs. Smith",
    "promotion": "LFA",
    "date": "2027-01-15",
    "startUTC": "2027-01-16T02:00:00Z",
@@ -333,20 +333,20 @@
     "https://www.lfa.com/events/lfa-249/",
     "https://www.lfa.com/events/"
    ],
-   "notes": "Added 2026-12-14 from LFA.com: Jan 15, 2027, Mystic Lake Casino Hotel, Prior Lake, Minnesota. Official: live in the US on VICE TV and across North America on FloCombat; Spanish-language broadcast on ESPN Deportes (US) and ESPN KnockOut / Disney+ (Latin America). LFA has not published a start time or card yet; the time shown (9 PM ET = Jan 16 02:00 UTC) is an assumption based on LFA 248 and earlier LFA events on VICE TV - verify when LFA announces it. Other countries TBA.",
+   "notes": "Added 2026-12-14 from LFA.com: Jan 15, 2027, Mystic Lake Casino Hotel, Prior Lake, Minnesota. Official: live in the US on VICE TV and across North America on FloCombat; Spanish-language broadcast on ESPN Deportes (US) and ESPN KnockOut / Disney+ (Latin America). Dec 25: LFA.com now titles the event LFA 249: Gennrich vs. Smith and publishes the start as 9 p.m. ET / 6 p.m. PT (Jan 16 02:00 UTC), the same clock time previously assumed. Other countries TBA. Dec 25: LFA.com announced the main event, Kegan Gennrich vs. Blake Smith (lightweight), and the co-main, Xavier Franklin vs. Ali Wasuk (bantamweight). Neither bout is shown yet because none of these four fighters has a CageTime profile.",
    "id": "lfa-249-prior-lake",
    "card": {
     "status": "announced",
-    "updated": "2026-12-14",
+    "updated": "2026-12-25",
     "sources": [
      "https://www.lfa.com/events/lfa-249/"
     ],
     "bouts": [],
-    "note": "Card not announced yet on LFA.com (checked 2026-12-14)."
+    "note": "LFA.com (checked 2026-12-25) announced the card: main event Kegan Gennrich vs. Blake Smith (lightweight; Gennrich is a former LFA lightweight champion) and co-main Xavier Franklin vs. Ali Wasuk (bantamweight). Neither bout is shown yet because none of these four fighters has a CageTime profile."
    },
    "times": [
     {
-     "label": "Main card (ASSUMED 9 PM ET, the usual LFA / VICE TV start; LFA has not published the time - verify)",
+     "label": "Main card (9:00 PM ET, published by LFA)",
      "startUTC": "2027-01-16T02:00:00Z"
     }
    ]
@@ -631,7 +631,7 @@
    "id": "one-friday-fights-184",
    "card": {
     "status": "announced",
-    "updated": "2026-12-21",
+    "updated": "2026-12-25",
     "sources": [
      "https://www.onefc.com/events/one-friday-fights-184/",
      "https://www.onefc.com/events/the-inner-circle-44/"
@@ -657,7 +657,7 @@
       "bName": "Nontachai Jitmuangnon"
      }
     ],
-    "note": "ONE now lists the two halves of this doubleheader on separate event pages (checked 2026-12-21): The Inner Circle 44 (start 18:30 Bangkok) lists Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world championship), and ONE Friday Fights 184 (start 20:30 Bangkok) lists Suakim Pongsuphan PK vs. Nontachai Jitmuangnon (bantamweight Muay Thai). Both bouts are shown here; the earlier note said Yod-IQ had no CageTime profile, but both fighters have profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included."
+    "note": "ONE now lists the two halves of this doubleheader on separate event pages (checked 2026-12-21): The Inner Circle 44 (start 18:30 Bangkok) lists Yod-IQ Or Pimolsri vs. Abdulla Dayakaev (bantamweight Muay Thai world championship), and ONE Friday Fights 184 (start 20:30 Bangkok) lists Suakim Pongsuphan PK vs. Nontachai Jitmuangnon (bantamweight Muay Thai). Both bouts are shown here; the earlier note said Yod-IQ had no CageTime profile, but both fighters have profiles. Records shown are professional MMA records; Muay Thai, kickboxing and grappling records are not included. Dec 25: The Inner Circle 44 page added Johan Ghazali vs. Jaosuayai Mor Krungthepthonburi (flyweight Muay Thai); not shown (no CageTime profile for Jaosuayai)."
    },
    "times": [
     {
@@ -884,22 +884,23 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-11-30",
+    "updated": "2026-12-25",
     "sources": [
      "https://www.kswmma.com/en/events"
     ],
     "bouts": [
      {
       "segment": "Main card",
-      "weightClass": null,
+      "weightClass": "Light Heavyweight",
       "discipline": "MMA",
       "a": "tap-83714-bartosz-leko",
       "aName": "Bartosz Leśko",
       "b": "tap-31960-maciej-rozanski",
-      "bName": "Maciej Różański"
+      "bName": "Maciej Różański",
+      "title": "KSW Light Heavyweight Championship"
      }
     ],
-    "note": "Only the announced main event is listed; remaining bouts TBA. Weight class and round count not confirmed."
+    "note": "Only the announced main event is listed; remaining bouts TBA. Dec 25: the official KSW 125 page now labels the main event the KSW light heavyweight title (it previously said KSW lightweight title). Round count not confirmed."
    }
   },
   {
@@ -978,7 +979,7 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "sources": [
      "https://oktagonmma.com/en/events/",
      "https://oktagonmma.com/en/events/oktagon-102-liberec/"
@@ -1032,7 +1033,7 @@
       "bName": "Roman Paulus"
      }
     ],
-    "note": "8 bouts on the official OKTAGON page (checked 2026-12-23); 5 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published. Dec 17: OKTAGON renamed the event \"OKTAGON 102: Smolková vs. Menezes\" (was \"Kincl vs. Humburger\"); the page address keeps the event id oktagon-102-kincl-vs-humburger. Dec 23: official page added Marc Diakiese vs. Dawid Śmiełowski (lightweight); not shown (no profile for either fighter)."
+    "note": "10 bouts on the official OKTAGON page (checked 2026-12-25); 5 shown here, in official order. Not yet on CageTime (no profile): Matúš Juráček vs. Tyrone Pfeifer, Jakub Dohnal vs. Łukasz Rajewski. Round counts not published. Dec 17: OKTAGON renamed the event \"OKTAGON 102: Smolková vs. Menezes\" (was \"Kincl vs. Humburger\"); the page address keeps the event id oktagon-102-kincl-vs-humburger. Dec 23: official page added Marc Diakiese vs. Dawid Śmiełowski (lightweight); not shown (no profile for either fighter). Dec 25: official page added Viktor Červinský vs. Erhan Kartal (welterweight) and Tomáš Pelant vs. TBA (featherweight stand and bang); neither shown (no profiles for Červinský, Kartal or Pelant, and Pelant's opponent is TBA)."
    }
   },
   {
@@ -1139,7 +1140,7 @@
     "https://www.bkfc.com/events/bkfc-fight-night-palm-desert",
     "https://www.bkfc.com/events"
    ],
-   "notes": "Bare-knuckle. Added 2026-11-30 from BKFC.com: Fri Feb 5, 2027, 9:00 PM (BKFC.com gives no time zone; treated as Pacific / venue local time = Feb 6 05:00 UTC, verify). Broadcasters TBA until BKFC publishes a broadcast notice. No fight card on CageTime yet: the headliner Kurdanov has no profile and Tapology was blocked.",
+   "notes": "Bare-knuckle. Added 2026-11-30 from BKFC.com: Fri Feb 5, 2027, 9:00 PM (BKFC.com gives no time zone; treated as Pacific / venue local time = Feb 6 05:00 UTC, verify). Broadcasters TBA until BKFC publishes a broadcast notice. No fight card on CageTime yet: the headliner Kurdanov has no profile and Tapology was blocked. Dec 25: BKFC.com added Crystal Pittman vs. Marisol Ruelas, so the official page now lists 11 bouts (10 on Dec 17). The card is still not shown on CageTime.",
    "id": "bkfc-fight-night-palm-desert",
    "times": [
     {
@@ -1149,12 +1150,12 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-11-30",
+    "updated": "2026-12-25",
     "sources": [
      "https://www.bkfc.com/events/bkfc-fight-night-palm-desert"
     ],
     "bouts": [],
-    "note": "Card not yet loaded on CageTime; see BKFC.com for the announced bouts (10 listed on BKFC.com, checked 2026-12-17, incl. newly listed Caden Williams vs. Daniel Rivera)."
+    "note": "Card not yet loaded on CageTime; see BKFC.com for the announced bouts (11 listed on BKFC.com, checked 2026-12-25, incl. newly listed Crystal Pittman vs. Marisol Ruelas; 10 listed on Dec 17, incl. Caden Williams vs. Daniel Rivera)."
    }
   },
   {

@@ -37,7 +37,7 @@
    "notes": "Start 17:00 local per the official event page. Official: PPV live stream on OKTAGON.TV worldwide (not geo-blocked), except Germany/Austria/Switzerland (RTL+, exclusive DACH deal) and Poland (TVP Sport).",
    "card": {
     "status": "announced",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "sources": [
      "https://www.tapology.com/fightcenter/events/146639-oktagon-100",
      "https://oktagonmma.com/en/events/oktagon-100-prague/"
@@ -70,8 +70,8 @@
       "b": "tap-104264-gkhan-asku",
       "bName": "Gökhan Aksu",
       "odds": {
-       "a": -150,
-       "b": 110,
+       "a": -138,
+       "b": -100,
        "books": 1
       }
      },
@@ -101,8 +101,8 @@
       "b": "tap-18008-tomasz-narkun-giraffe",
       "bName": "Tomasz Narkun",
       "odds": {
-       "a": -150,
-       "b": 110,
+       "a": -163,
+       "b": 120,
        "books": 1
       }
      },
@@ -115,8 +115,8 @@
       "b": "tap-130016-daniel-kvor",
       "bName": "Daniel Škvor",
       "odds": {
-       "a": -333,
-       "b": 225,
+       "a": -300,
+       "b": 210,
        "books": 1
       }
      },
@@ -128,13 +128,13 @@
       "b": "tap-21203-luke-barnatt-the-bigslow",
       "bName": "Luke Barnatt",
       "odds": {
-       "a": -188,
-       "b": 138,
+       "a": -200,
+       "b": 150,
        "books": 1
       }
      }
     ],
-    "note": "9 bouts on the official OKTAGON page (checked 2026-12-07); 6 shown here. Not yet on CageTime (fighter without a profile): Marco Novák vs. Firas Daud, Marc Doussis vs. Paweł Biernat, Robin Chaloupka vs. Jan Holzer. Dec 23: on the official page, Michael Obodozie vs. Václav Žemla (welterweight) was replaced by Václav Žemla vs. Simon Seiler (free prelims), and Karlos Vémola vs. Tomasz Narkun is now listed as the co-main event; neither prelim bout is shown on CageTime."
+    "note": "9 bouts on the official OKTAGON page (checked 2026-12-07); 6 shown here. Not yet on CageTime (fighter without a profile): Marco Novák vs. Firas Daud, Marc Doussis vs. Paweł Biernat, Robin Chaloupka vs. Jan Holzer. Dec 23: on the official page, Michael Obodozie vs. Václav Žemla (welterweight) was replaced by Václav Žemla vs. Simon Seiler (free prelims), and Karlos Vémola vs. Tomasz Narkun is now listed as the co-main event; neither prelim bout is shown on CageTime. Dec 27: the official OKTAGON 100 page now lists Marco Novák vs. Firas Daud as a catchweight bout at 68.5 kg (previously featherweight); that bout is still not shown on CageTime (no profiles)."
    },
    "id": "oktagon-100-jotko-vs-muradov",
    "times": [
@@ -146,7 +146,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -174,7 +174,7 @@
    "notes": "Official RIZIN page: Thu Dec 31, 2026, Vantelin Dome Nagoya; doors 11:00 AM, start 1:00 PM JST (planned; RIZIN says times will be confirmed). Broadcast/PPV details: \"to be announced on the official site\" (TBA). Earlier CageTime listed the Tapology time (12:00 AM ET = 2:00 PM JST).",
    "card": {
     "status": "announced",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "sources": [
      "https://www.tapology.com/fightcenter/events/146050-rizin",
      "https://jp.rizinff.com/_ct/17874052"
@@ -190,16 +190,6 @@
       "aName": "Razhabali Shaydullaev",
       "b": "tap-339121-kyouma-akimoto",
       "bName": "Kyoma Akimoto"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Catchweight (157 lb)",
-      "rounds": 3,
-      "discipline": "MMA",
-      "a": "tap-93025-luiz-gustavo-killer",
-      "aName": "Luiz Gustavo",
-      "b": "tap-35200-miku-asakura",
-      "bName": "Mikuru Asakura"
      },
      {
       "segment": "Main card",
@@ -303,7 +293,7 @@
       "bName": "Sora Kaneko"
      }
     ],
-    "note": "16 bouts on the official RIZIN card page (checked 2026-12-07); 12 shown here. Not yet on CageTime (no profile): Kleber Koike vs. Asuma Yasui, José Torres vs. Enzo Masami Yamazato, and the three \"Noroshi\" special-rules bouts (Yamaniha vs. Yamamoto, Hamaguchi vs. Kobayashi, Inada vs. Kindaichi)."
+    "note": "16 bouts on the official RIZIN card page (checked 2026-12-07); 11 shown here. Not yet on CageTime (no profile): Kleber Koike vs. Asuma Yasui, José Torres vs. Enzo Masami Yamazato, and the three \"Noroshi\" special-rules bouts (Yamaniha vs. Yamamoto, Hamaguchi vs. Kobayashi, Inada vs. Kindaichi). Dec 27: the official RIZIN card page says bout 15, the RIZIN lightweight title fight Luiz Gustavo vs. Mikuru Asakura, was cancelled because Gustavo withdrew with prepatellar bursitis. No replacement opponent is listed. The bout was removed from CageTime."
    },
    "id": "rizin-new-year-s-eve-event",
    "times": [
@@ -489,9 +479,9 @@
       "b": "tap-41407-steve-garcia-jr",
       "bName": "Steve Garcia",
       "odds": {
-       "a": -108,
-       "b": -124,
-       "books": 3
+       "a": -101,
+       "b": -129,
+       "books": 4
       }
      },
      {
@@ -551,7 +541,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4512",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -752,7 +742,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1092,7 +1082,7 @@
       "bName": "Michael Morales",
       "odds": {
        "a": -182,
-       "b": 142,
+       "b": 145,
        "books": 5
       }
      }
@@ -1116,7 +1106,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1234,7 +1224,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1479,9 +1469,9 @@
       "b": "tap-125404-nassourdine-imavov",
       "bName": "Nassourdine Imavov",
       "odds": {
-       "a": -137,
-       "b": 112,
-       "books": 3
+       "a": -129,
+       "b": -100,
+       "books": 4
       }
      },
      {
@@ -1494,9 +1484,9 @@
       "b": "tap-78335-mike-perry",
       "bName": "Mike Perry",
       "odds": {
-       "a": 150,
+       "a": 149,
        "b": -190,
-       "books": 3
+       "books": 4
       }
      },
      {
@@ -1535,7 +1525,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-21 15:37 UTC",
+    "asOf": "2026-12-27 14:15 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },

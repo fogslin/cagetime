@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:abc-presents-rizin-55-shinryu-vs-laramie@getcagetime.com
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261108T050000Z
 DTEND:20261108T080000Z
 SUMMARY:abc presents RIZIN.55: Shinryu vs. Laramie
@@ -46,8 +46,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rizin-new-year-s-eve-event@getcagetime.com
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20261231T040000Z
 DTEND:20261231T070000Z
 SUMMARY:Super RIZIN.6: Shiwasu No Owari Nagoya Gekokujo Matsuri (Event star
@@ -60,17 +60,17 @@ DESCRIPTION:TIMES\nEvent start (official\, 1:00 PM JST planned\; main-card
  e.\n\nWHERE TO WATCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA
  \nAustralia: TBA\nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nF
  IGHT CARD\n— Main card —\nRazhabali Shaydullaev vs. Kyoma Akimoto (Fea
- therweight (66 kg))\nLuiz Gustavo vs. Mikuru Asakura (Catchweight (157 lb)
- )\nShinya Aoki vs. Taisei Sakuraba (Catchweight (157 lb))\nDanny Sabatello
-  vs. Yrysbek Tilenov (Bantamweight)\nChihiro Suzuki vs. Ren Sugiyama (Catc
- hweight (146 lb))\nSaori Oshima vs. Natasha Kuziutina (Catchweight (108 lb
- ))\nTsuyoshi Sudario vs. King Edokpolo (Heavyweight)\nHiroya Kondo vs. Joe
-  Hiramoto (Catchweight (126 lb))\nKyohei Takagi vs. Tatsuki Shinotsuka (Ca
- tchweight (126 lb))\nYutaro Muramoto vs. Erson Yamamoto (Catchweight (126 
- lb))\nDaichi Tomizawa vs. Ryo Kawabata (Catchweight (130 lb))\nChristian A
- kira Matsuo vs. Sora Kaneko (Catchweight (134 lb))\n\nEvent page: https://
- getcagetime.com/events/rizin-new-year-s-eve-event/\nTimes and broadcasters
-  can change\; check the event page. From CageTime (getcagetime.com).
+ therweight (66 kg))\nShinya Aoki vs. Taisei Sakuraba (Catchweight (157 lb)
+ )\nDanny Sabatello vs. Yrysbek Tilenov (Bantamweight)\nChihiro Suzuki vs. 
+ Ren Sugiyama (Catchweight (146 lb))\nSaori Oshima vs. Natasha Kuziutina (C
+ atchweight (108 lb))\nTsuyoshi Sudario vs. King Edokpolo (Heavyweight)\nHi
+ roya Kondo vs. Joe Hiramoto (Catchweight (126 lb))\nKyohei Takagi vs. Tats
+ uki Shinotsuka (Catchweight (126 lb))\nYutaro Muramoto vs. Erson Yamamoto 
+ (Catchweight (126 lb))\nDaichi Tomizawa vs. Ryo Kawabata (Catchweight (130
+  lb))\nChristian Akira Matsuo vs. Sora Kaneko (Catchweight (134 lb))\n\nEv
+ ent page: https://getcagetime.com/events/rizin-new-year-s-eve-event/\nTime
+ s and broadcasters can change\; check the event page. From CageTime (getca
+ getime.com).
 URL:https://getcagetime.com/events/rizin-new-year-s-eve-event/
 CATEGORIES:RIZIN,MMA
 STATUS:CONFIRMED

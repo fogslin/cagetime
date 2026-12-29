@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cage Warriors 218: Dublin
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cage-warriors-218-dublin@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+SUMMARY:Cage Warriors 218: Dublin (Countdown on official event page (likely
+  prelims\; main card time not yet published))
+LOCATION:Hall 2\, RDS Arena\, Dublin\, Ireland
+DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
+ card time not yet published): Sat Mar 6 12:00 PM EST (17:00 UTC)\nMain car
+ d time not published yet\; this entry starts at the earliest listed time.\
+ n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Figh
+ t Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fi
+ ght Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Figh
+ t Pass\n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/cag
+ e-warriors-218-dublin/\nTimes and broadcasters can change\; check the even
+ t page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/cage-warriors-218-dublin/
+CATEGORIES:Cage Warriors,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONE Friday Fights 186 & The Inner Circle 46
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:one-friday-fights-186@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270205T113000Z
+DTEND:20270205T143000Z
+SUMMARY:ONE Friday Fights 186 & The Inner Circle 46
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 5 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited St
+ ates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: beI
+ N SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports (
+ app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.o
+ nefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\n
+ \nFIGHT CARD\n— The Inner Circle 46 —\nAsadula Imangazaliev vs. Ubaid 
+ Hussain (Flyweight Muay Thai)\n\nEvent page: https://getcagetime.com/event
+ s/one-friday-fights-186/\nTimes and broadcasters can change\; check the ev
+ ent page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-186/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

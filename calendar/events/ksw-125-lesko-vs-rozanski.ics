@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//CageTime//getcagetime.com//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:XTB KSW 125: Leśko vs. Różański
+X-WR-CALNAME:XTB KSW 125: Luzar-Smajić vs. Messias
 X-WR-CALDESC:From CageTime (getcagetime.com)
 X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
@@ -14,8 +14,8 @@ DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
 DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
-SUMMARY:XTB KSW 125: Leśko vs. Różański (Event start per official KSW p
- age (19:00 Warsaw\; main-card time not separately published))
+SUMMARY:XTB KSW 125: Luzar-Smajić vs. Messias (Event start per official KS
+ W page (19:00 Warsaw\; main-card time not separately published))
 LOCATION:ATM Studio\, Warszawa\, Poland
 DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
  ard time not separately published): Sat Jan 23 1:00 PM EST (18:00 UTC)\nMa
@@ -23,10 +23,13 @@ DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
  time.\n\nWHERE TO WATCH\nUnited States: KSW TV (PPV)\nUnited Kingdom: KSW 
  TV (PPV)\nCanada: KSW TV (PPV)\nAustralia: KSW TV (PPV)\nIreland: KSW TV (
  PPV)\nIndia: KSW TV (PPV)\nGermany: KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\n
- FIGHT CARD\n— Main card —\nBartosz Leśko vs. Maciej Różański (Ligh
- t Heavyweight)\n\nEvent page: https://getcagetime.com/events/ksw-125-lesko
- -vs-rozanski/\nTimes and broadcasters can change\; check the event page. F
- rom CageTime (getcagetime.com).
+ FIGHT CARD\n— Main card —\nSara Luzar Smajić vs. Myllena Messias (Wom
+ en's Bantamweight)\nBartosz Kurek vs. Radosław Paczuski (Middleweight)\nW
+ ojciech Kazieczko vs. Nacim Belhouachi (Featherweight)\nIbragim Chuzhigaev
+  vs. Mariusz Książkiewicz (Light Heavyweight)\nMarcello Morelli vs. Edga
+ rs Skrīvers (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
+ ksw-125-lesko-vs-rozanski/\nTimes and broadcasters can change\; check the 
+ event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/
 CATEGORIES:KSW,MMA
 STATUS:CONFIRMED

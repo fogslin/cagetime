@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CageTime//getcagetime.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ONE Samurai 8
+X-WR-CALDESC:From CageTime (getcagetime.com)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:one-samurai-8@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270211T083000Z
+DTEND:20270211T113000Z
+SUMMARY:ONE Samurai 8 (Event start per ONE Championship schedule (17:30 JST
+ \; may be prelims))
+LOCATION:Yokohama Buntai\, Yokohama\, Japan
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
+ ay be prelims): Thu Feb 11 3:30 AM EST (08:30 UTC)\nMain card time not pub
+ lished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WA
+ TCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\
+ nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFight card TBA\n\n
+ Event page: https://getcagetime.com/events/one-samurai-8/\nTimes and broad
+ casters can change\; check the event page. From CageTime (getcagetime.com)
+ .
+URL:https://getcagetime.com/events/one-samurai-8/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

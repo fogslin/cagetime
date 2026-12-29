@@ -10,39 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:one-friday-fights-176@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261030T133000Z
-DTEND:20261030T163000Z
-SUMMARY:ONE Friday Fights 176
-LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
-DESCRIPTION:RESULTS: https://getcagetime.com/results/one-friday-fights-176/
- \n\nTIMES\nThe Inner Circle pre-show (live.onefc.com): Fri Oct 30 7:30 AM 
- EDT (11:30 UTC)\nONE Friday Fights: Fri Oct 30 9:30 AM EDT (13:30 UTC)\n\n
- WHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sky Sports (ap
- p / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kay
- o)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Select 2 / Jio
- Hotstar\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nRambo
- ng Sor Terapat vs. Jacob Thompson (135 lb)\nKhunsuk Sor Dechapan vs. Yodud
- on Or UdUdon (Atomweight)\nSittichai Sor.Dechapan vs. Arthur Evan (Flyweig
- ht)\nCaviar Pudprachachuen vs. Klapichit K Tongtalingchan (Strawweight)\nD
- enchailek Sor Dechapan vs. Adham Roziev (Strawweight)\nEthan Brockett vs. 
- Pedro Duarte (Featherweight)\nNihad Taghizade vs. Yumeto Mizuno (Strawweig
- ht)\nPrashanth Guda vs. Ouga Akita (Flyweight)\nSuperbest Winnermuaythai v
- s. Raize (Strawweight)\n— Prelims —\nNumSurin Chor Ketweena vs. Akram 
- Hamidi (Atomweight)\nXavier Gonzalez vs. Exza WanKongOhm (Flyweight)\nTomy
- amkung Pakornpornsurin vs. Yassir Rassafi (Bantamweight)\nPetkhaokradong L
- ukjaomaesaithong vs. Abdelali Zahidi (155 lb)\nEvan Gambuto vs. Ranma (Ban
- tamweight)\n\nEvent page: https://getcagetime.com/events/one-friday-fights
- -176/\nTimes and broadcasters can change\; check the event page. From Cage
- Time (getcagetime.com).
-URL:https://getcagetime.com/events/one-friday-fights-176/
-CATEGORIES:ONE,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:one-friday-fights-177@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
@@ -403,8 +370,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-samurai-7@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270116T083000Z
 DTEND:20270116T113000Z
 SUMMARY:ONE Samurai 7 (Event start per ONE Championship schedule (17:30 JST
@@ -425,8 +392,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:one-friday-fights-184@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270122T113000Z
 DTEND:20270122T143000Z
 SUMMARY:ONE Friday Fights 184 & The Inner Circle 44
@@ -449,9 +416,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:one-friday-fights-185@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270129T113000Z
+DTEND:20270129T143000Z
+SUMMARY:ONE Friday Fights 185 & The Inner Circle 45
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Jan 29 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFIGHT CARD\n— The Inner Circle 45 —\nElbek Alyshov vs. Carlo Bumina
+ -ang (Bantamweight MMA)\n\nEvent page: https://getcagetime.com/events/one-
+ friday-fights-185/\nTimes and broadcasters can change\; check the event pa
+ ge. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-185/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:one-fight-night-51@getcagetime.com
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270130T020000Z
 DTEND:20270130T050000Z
 SUMMARY:ONE Fight Night 51
@@ -466,6 +456,161 @@ DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (09:00 Bangkok
  oadcasters can change\; check the event page. From CageTime (getcagetime.c
  om).
 URL:https://getcagetime.com/events/one-fight-night-51/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-186@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270205T113000Z
+DTEND:20270205T143000Z
+SUMMARY:ONE Friday Fights 186 & The Inner Circle 46
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 5 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited St
+ ates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: beI
+ N SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports (
+ app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.o
+ nefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\n
+ \nFIGHT CARD\n— The Inner Circle 46 —\nAsadula Imangazaliev vs. Ubaid 
+ Hussain (Flyweight Muay Thai)\n\nEvent page: https://getcagetime.com/event
+ s/one-friday-fights-186/\nTimes and broadcasters can change\; check the ev
+ ent page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-186/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-samurai-8@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270211T083000Z
+DTEND:20270211T113000Z
+SUMMARY:ONE Samurai 8 (Event start per ONE Championship schedule (17:30 JST
+ \; may be prelims))
+LOCATION:Yokohama Buntai\, Yokohama\, Japan
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
+ ay be prelims): Thu Feb 11 3:30 AM EST (08:30 UTC)\nMain card time not pub
+ lished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WA
+ TCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\
+ nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFight card TBA\n\n
+ Event page: https://getcagetime.com/events/one-samurai-8/\nTimes and broad
+ casters can change\; check the event page. From CageTime (getcagetime.com)
+ .
+URL:https://getcagetime.com/events/one-samurai-8/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-187@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270212T113000Z
+DTEND:20270212T143000Z
+SUMMARY:ONE Friday Fights 187 & The Inner Circle 47
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 12 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-187/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-187/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-188@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270219T113000Z
+DTEND:20270219T143000Z
+SUMMARY:ONE Friday Fights 188 & The Inner Circle 48
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 19 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-188/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-188/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-fight-night-52@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270220T020000Z
+DTEND:20270220T050000Z
+SUMMARY:ONE Fight Night 52
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (09:00 Bangkok
+ \; may be prelims): Fri Feb 19 9:00 PM EST (02:00 UTC)\n\nWHERE TO WATCH\n
+ United States: Prime Video\nUnited Kingdom: Sky Sports\nCanada: Prime Vide
+ o\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports\nIndia: 
+ JioHotstar / Star Sports Select 2\nGermany: ONE free stream (watch.onefc.c
+ om / YouTube / Facebook)\nBrazil: Combate / SporTV\n\nFight card TBA\n\nEv
+ ent page: https://getcagetime.com/events/one-fight-night-52/\nTimes and br
+ oadcasters can change\; check the event page. From CageTime (getcagetime.c
+ om).
+URL:https://getcagetime.com/events/one-fight-night-52/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-189@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270226T113000Z
+DTEND:20270226T143000Z
+SUMMARY:ONE Friday Fights 189 & The Inner Circle 49
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 26 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-189/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-189/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-190@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270305T113000Z
+DTEND:20270305T143000Z
+SUMMARY:ONE Friday Fights 190 & The Inner Circle 50
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Mar 5 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited St
+ ates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: beI
+ N SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports (
+ app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.o
+ nefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\n
+ \nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday-
+ fights-190/\nTimes and broadcasters can change\; check the event page. Fro
+ m CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-190/
 CATEGORIES:ONE,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

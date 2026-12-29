@@ -187,10 +187,35 @@ DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main
  ht Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC F
  ight Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fig
  ht Pass\n\nFIGHT CARD\n— Main card —\nGustavo Sousa vs. Dario Bellandi
-  (Middleweight)\n\nEvent page: https://getcagetime.com/events/cage-warrior
- s-217-rome/\nTimes and broadcasters can change\; check the event page. Fro
- m CageTime (getcagetime.com).
+  (Middleweight)\nNiko Ceraglia vs. Salvatore Bellotta (Lightweight)\nDiego
+  Giangirolami vs. Gabriele Lionetti (Flyweight)\nLorenzo De Nigris vs. Sim
+ one Ali (Featherweight)\n\nEvent page: https://getcagetime.com/events/cage
+ -warriors-217-rome/\nTimes and broadcasters can change\; check the event p
+ age. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/cage-warriors-217-rome/
+CATEGORIES:Cage Warriors,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cage-warriors-218-dublin@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+SUMMARY:Cage Warriors 218: Dublin (Countdown on official event page (likely
+  prelims\; main card time not yet published))
+LOCATION:Hall 2\, RDS Arena\, Dublin\, Ireland
+DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
+ card time not yet published): Sat Mar 6 12:00 PM EST (17:00 UTC)\nMain car
+ d time not published yet\; this entry starts at the earliest listed time.\
+ n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Figh
+ t Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fi
+ ght Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Figh
+ t Pass\n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/cag
+ e-warriors-218-dublin/\nTimes and broadcasters can change\; check the even
+ t page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/cage-warriors-218-dublin/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -11,67 +11,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:one-friday-fights-176@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261030T133000Z
-DTEND:20261030T163000Z
-SUMMARY:ONE Friday Fights 176
-LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
-DESCRIPTION:RESULTS: https://getcagetime.com/results/one-friday-fights-176/
- \n\nTIMES\nThe Inner Circle pre-show (live.onefc.com): Fri Oct 30 7:30 AM 
- EDT (11:30 UTC)\nONE Friday Fights: Fri Oct 30 9:30 AM EDT (13:30 UTC)\n\n
- WHERE TO WATCH\nUnited States: beIN SPORTS\nUnited Kingdom: Sky Sports (ap
- p / YouTube)\nCanada: beIN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kay
- o)\nIreland: Sky Sports (app / YouTube)\nIndia: Star Sports Select 2 / Jio
- Hotstar\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nRambo
- ng Sor Terapat vs. Jacob Thompson (135 lb)\nKhunsuk Sor Dechapan vs. Yodud
- on Or UdUdon (Atomweight)\nSittichai Sor.Dechapan vs. Arthur Evan (Flyweig
- ht)\nCaviar Pudprachachuen vs. Klapichit K Tongtalingchan (Strawweight)\nD
- enchailek Sor Dechapan vs. Adham Roziev (Strawweight)\nEthan Brockett vs. 
- Pedro Duarte (Featherweight)\nNihad Taghizade vs. Yumeto Mizuno (Strawweig
- ht)\nPrashanth Guda vs. Ouga Akita (Flyweight)\nSuperbest Winnermuaythai v
- s. Raize (Strawweight)\n— Prelims —\nNumSurin Chor Ketweena vs. Akram 
- Hamidi (Atomweight)\nXavier Gonzalez vs. Exza WanKongOhm (Flyweight)\nTomy
- amkung Pakornpornsurin vs. Yassir Rassafi (Bantamweight)\nPetkhaokradong L
- ukjaomaesaithong vs. Abdelali Zahidi (155 lb)\nEvan Gambuto vs. Ranma (Ban
- tamweight)\n\nEvent page: https://getcagetime.com/events/one-friday-fights
- -176/\nTimes and broadcasters can change\; check the event page. From Cage
- Time (getcagetime.com).
-URL:https://getcagetime.com/events/one-friday-fights-176/
-CATEGORIES:ONE,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lfa-245-khamzaev-vs-prescendo@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261031T010000Z
-DTEND:20261031T040000Z
-SUMMARY:LFA 245: Khamzaev vs. Prescendo
-LOCATION:Seneca Niagara Resort & Casino\, Niagara Falls\, USA
-DESCRIPTION:RESULTS: https://getcagetime.com/results/lfa-245-khamzaev-vs-pr
- escendo/\nMain event: Ansar Khamzaev def. Juliano Prescendo by Submission 
- (R1 3:20)\n\nTIMES\nMain card (VICE TV / FloCombat): Fri Oct 30 9:00 PM ED
- T (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: VICE TV\nUnited Kingdom: T
- BA\nCanada: FloCombat\nAustralia: TBA\nIreland: TBA\nIndia: TBA\nGermany: 
- TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nAnsar Khamzaev vs. Juli
- ano Prescendo (Lightweight)\nTom Picciano vs. Santos Verdinez (Featherweig
- ht)\nJoey Hart vs. Alberth Bahamondes (Welterweight)\nSharaf Davlatmurodov
-  vs. Wildemar Santos (Light Heavyweight)\nMatt Adams vs. Shealor Ladd (Lig
- ht Heavyweight)\nDavid Wright vs. Lance Wright (Middleweight)\n— Prelims
-  —\nNaomie Young vs. Aline David (Women's Strawweight)\nImed Dziri vs. J
- ermaine Edwards (Lightweight)\nIsaiah Parks vs. Delsin Gray (Light Heavywe
- ight)\n\nEvent page: https://getcagetime.com/events/lfa-245-khamzaev-vs-pr
- escendo/\nTimes and broadcasters can change\; check the event page. From C
- ageTime (getcagetime.com).
-URL:https://getcagetime.com/events/lfa-245-khamzaev-vs-prescendo/
-CATEGORIES:LFA,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:oktagon-96-gogoladze-vs-klinkhammer@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
@@ -1510,8 +1449,8 @@ DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
 DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
-SUMMARY:XTB KSW 125: Leśko vs. Różański (Event start per official KSW p
- age (19:00 Warsaw\; main-card time not separately published))
+SUMMARY:XTB KSW 125: Luzar-Smajić vs. Messias (Event start per official KS
+ W page (19:00 Warsaw\; main-card time not separately published))
 LOCATION:ATM Studio\, Warszawa\, Poland
 DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
  ard time not separately published): Sat Jan 23 1:00 PM EST (18:00 UTC)\nMa
@@ -1519,10 +1458,13 @@ DESCRIPTION:TIMES\nEvent start per official KSW page (19:00 Warsaw\; main-c
  time.\n\nWHERE TO WATCH\nUnited States: KSW TV (PPV)\nUnited Kingdom: KSW 
  TV (PPV)\nCanada: KSW TV (PPV)\nAustralia: KSW TV (PPV)\nIreland: KSW TV (
  PPV)\nIndia: KSW TV (PPV)\nGermany: KSW TV (PPV)\nBrazil: KSW TV (PPV)\n\n
- FIGHT CARD\n— Main card —\nBartosz Leśko vs. Maciej Różański (Ligh
- t Heavyweight)\n\nEvent page: https://getcagetime.com/events/ksw-125-lesko
- -vs-rozanski/\nTimes and broadcasters can change\; check the event page. F
- rom CageTime (getcagetime.com).
+ FIGHT CARD\n— Main card —\nSara Luzar Smajić vs. Myllena Messias (Wom
+ en's Bantamweight)\nBartosz Kurek vs. Radosław Paczuski (Middleweight)\nW
+ ojciech Kazieczko vs. Nacim Belhouachi (Featherweight)\nIbragim Chuzhigaev
+  vs. Mariusz Książkiewicz (Light Heavyweight)\nMarcello Morelli vs. Edga
+ rs Skrīvers (Bantamweight)\n\nEvent page: https://getcagetime.com/events/
+ ksw-125-lesko-vs-rozanski/\nTimes and broadcasters can change\; check the 
+ event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ksw-125-lesko-vs-rozanski/
 CATEGORIES:KSW,MMA
 STATUS:CONFIRMED
@@ -1564,14 +1506,39 @@ DESCRIPTION:TIMES\nCard start (official 9:00 PM ET\; may include free fight
  s): Sat Jan 23 9:00 PM EST (02:00 UTC)\n\nWHERE TO WATCH\nUnited States: T
  BA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\nIreland: TBA\nIndia:
   TBA\nGermany: TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nKai Stew
- art vs. Bryan Duran (145 lb)\nGeorge Thorpe vs. Josh Kuhne\nJulio Perez Ro
- driguez vs. Gabriel Mota\nJoey Gambino vs. Matt Denning\nStephen Townsel v
- s. Brady Meister\nNathan Rivera vs. Brandon Meneses\nGustavo Balart vs. Ju
- styn Martinez\n\nEvent page: https://getcagetime.com/events/bkfsea-bruise-
- cruise-stewart-vs-duran-2/\nTimes and broadcasters can change\; check the 
- event page. From CageTime (getcagetime.com).
+ art vs. Bryan Duran (Featherweight)\nGeorge Thorpe vs. Josh Kuhne (Welterw
+ eight)\nNathan Rivera vs. Brandon Meneses (Featherweight)\nJulio Perez Rod
+ riguez vs. Gabriel Mota (Ironweight)\nRamiro Figueroa vs. Mick Whitehead (
+ Featherweight)\nFamez vs. Josh Marer (Lightweight)\nJoey Gambino vs. Matt 
+ Denning (Featherweight)\nCole Ferrell vs. Robert Armas (Featherweight)\n\n
+ Event page: https://getcagetime.com/events/bkfsea-bruise-cruise-stewart-vs
+ -duran-2/\nTimes and broadcasters can change\; check the event page. From 
+ CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfsea-bruise-cruise-stewart-vs-duran-2/
 CATEGORIES:BKFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-185@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270129T113000Z
+DTEND:20270129T143000Z
+SUMMARY:ONE Friday Fights 185 & The Inner Circle 45
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Jan 29 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFIGHT CARD\n— The Inner Circle 45 —\nElbek Alyshov vs. Carlo Bumina
+ -ang (Bantamweight MMA)\n\nEvent page: https://getcagetime.com/events/one-
+ friday-fights-185/\nTimes and broadcasters can change\; check the event pa
+ ge. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-185/
+CATEGORIES:ONE,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1647,6 +1614,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:one-friday-fights-186@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270205T113000Z
+DTEND:20270205T143000Z
+SUMMARY:ONE Friday Fights 186 & The Inner Circle 46
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 5 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited St
+ ates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: beI
+ N SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports (
+ app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.o
+ nefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\n
+ \nFIGHT CARD\n— The Inner Circle 46 —\nAsadula Imangazaliev vs. Ubaid 
+ Hussain (Flyweight Muay Thai)\n\nEvent page: https://getcagetime.com/event
+ s/one-friday-fights-186/\nTimes and broadcasters can change\; check the ev
+ ent page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-186/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bkfc-fight-night-palm-desert@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
@@ -1684,6 +1674,50 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 6 5:00 PM EST (22:00 UTC)\nMain card: S
  ange\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-salkilld-vs-saint-denis/
 CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-samurai-8@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270211T083000Z
+DTEND:20270211T113000Z
+SUMMARY:ONE Samurai 8 (Event start per ONE Championship schedule (17:30 JST
+ \; may be prelims))
+LOCATION:Yokohama Buntai\, Yokohama\, Japan
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (17:30 JST\; m
+ ay be prelims): Thu Feb 11 3:30 AM EST (08:30 UTC)\nMain card time not pub
+ lished yet\; this entry starts at the earliest listed time.\n\nWHERE TO WA
+ TCH\nUnited States: TBA\nUnited Kingdom: TBA\nCanada: TBA\nAustralia: TBA\
+ nIreland: TBA\nIndia: TBA\nGermany: TBA\nBrazil: TBA\n\nFight card TBA\n\n
+ Event page: https://getcagetime.com/events/one-samurai-8/\nTimes and broad
+ casters can change\; check the event page. From CageTime (getcagetime.com)
+ .
+URL:https://getcagetime.com/events/one-samurai-8/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-187@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270212T113000Z
+DTEND:20270212T143000Z
+SUMMARY:ONE Friday Fights 187 & The Inner Circle 47
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 12 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-187/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-187/
+CATEGORIES:ONE,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1728,6 +1762,50 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 13 5:00 PM EST (22:00 UTC)\nMain card:
   (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-pyfer-vs-nickal/
 CATEGORIES:UFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-188@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270219T113000Z
+DTEND:20270219T143000Z
+SUMMARY:ONE Friday Fights 188 & The Inner Circle 48
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 19 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-188/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-188/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-fight-night-52@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270220T020000Z
+DTEND:20270220T050000Z
+SUMMARY:ONE Fight Night 52
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE Championship schedule (09:00 Bangkok
+ \; may be prelims): Fri Feb 19 9:00 PM EST (02:00 UTC)\n\nWHERE TO WATCH\n
+ United States: Prime Video\nUnited Kingdom: Sky Sports\nCanada: Prime Vide
+ o\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports\nIndia: 
+ JioHotstar / Star Sports Select 2\nGermany: ONE free stream (watch.onefc.c
+ om / YouTube / Facebook)\nBrazil: Combate / SporTV\n\nFight card TBA\n\nEv
+ ent page: https://getcagetime.com/events/one-fight-night-52/\nTimes and br
+ oadcasters can change\; check the event page. From CageTime (getcagetime.c
+ om).
+URL:https://getcagetime.com/events/one-fight-night-52/
+CATEGORIES:ONE,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1804,6 +1882,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:one-friday-fights-189@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270226T113000Z
+DTEND:20270226T143000Z
+SUMMARY:ONE Friday Fights 189 & The Inner Circle 49
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Feb 26 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited S
+ tates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: be
+ IN SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports 
+ (app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.
+ onefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\
+ n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday
+ -fights-189/\nTimes and broadcasters can change\; check the event page. Fr
+ om CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-189/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cage-warriors-217-rome@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
@@ -1819,9 +1919,11 @@ DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main
  ht Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC F
  ight Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Fig
  ht Pass\n\nFIGHT CARD\n— Main card —\nGustavo Sousa vs. Dario Bellandi
-  (Middleweight)\n\nEvent page: https://getcagetime.com/events/cage-warrior
- s-217-rome/\nTimes and broadcasters can change\; check the event page. Fro
- m CageTime (getcagetime.com).
+  (Middleweight)\nNiko Ceraglia vs. Salvatore Bellotta (Lightweight)\nDiego
+  Giangirolami vs. Gabriele Lionetti (Flyweight)\nLorenzo De Nigris vs. Sim
+ one Ali (Featherweight)\n\nEvent page: https://getcagetime.com/events/cage
+ -warriors-217-rome/\nTimes and broadcasters can change\; check the event p
+ age. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/cage-warriors-217-rome/
 CATEGORIES:Cage Warriors,MMA
 STATUS:CONFIRMED
@@ -1839,9 +1941,10 @@ DESCRIPTION:TIMES\nPrelims: Sat Feb 27 5:00 PM EST (22:00 UTC)\nMain card:
  Sat Feb 27 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param
  ount+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV 
  / TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 
- 2\nGermany: DAZN\nBrazil: Paramount+\n\nFight card TBA\n\nEvent page: http
- s://getcagetime.com/events/ufc-fight-night-feb-27-2027/\nTimes and broadca
- sters can change\; check the event page. From CageTime (getcagetime.com).
+ 2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nRaf
+ ael Fiziev vs. Esteban Ribovics (Lightweight)\n\nEvent page: https://getca
+ getime.com/events/ufc-fight-night-feb-27-2027/\nTimes and broadcasters can
+  change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/ufc-fight-night-feb-27-2027/
 CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
@@ -1865,6 +1968,93 @@ DESCRIPTION:TIMES\nMain card (7:00 PM\, assumed venue-local Eastern\; verif
  CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/bkfc-knucklemania-vii/
 CATEGORIES:BKFC,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-friday-fights-190@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270305T113000Z
+DTEND:20270305T143000Z
+SUMMARY:ONE Friday Fights 190 & The Inner Circle 50
+LOCATION:Lumpinee Stadium\, Bangkok\, Thailand
+DESCRIPTION:TIMES\nEvent start per ONE schedule (18:30 Bangkok\; doublehead
+ er opener): Fri Mar 5 6:30 AM EST (11:30 UTC)\n\nWHERE TO WATCH\nUnited St
+ ates: beIN SPORTS\nUnited Kingdom: Sky Sports (app / YouTube)\nCanada: beI
+ N SPORTS\nAustralia: ESPN (Disney+ / Foxtel / Kayo)\nIreland: Sky Sports (
+ app / YouTube)\nIndia: Star Sports Select 2 / JioHotstar\nGermany: watch.o
+ nefc.com (free)\nBrazil: ONE YouTube / Facebook / watch.onefc.com (free)\n
+ \nFight card TBA\n\nEvent page: https://getcagetime.com/events/one-friday-
+ fights-190/\nTimes and broadcasters can change\; check the event page. Fro
+ m CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/one-friday-fights-190/
+CATEGORIES:ONE,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oktagon-104-ostrava@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+SUMMARY:OKTAGON 104: Ostrava
+LOCATION:Mustang Arena\, Ostrava\, Czech Republic
+DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
+ shed): Sat Mar 6 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited States
+ : OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (
+ PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAG
+ ON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Ma
+ in card —\nWill Fleury vs. Lazar Todev (Heavyweight)\nRonald Paradeiser 
+ vs. David Kozma (Welterweight)\n\nEvent page: https://getcagetime.com/even
+ ts/oktagon-104-ostrava/\nTimes and broadcasters can change\; check the eve
+ nt page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/oktagon-104-ostrava/
+CATEGORIES:OKTAGON,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cage-warriors-218-dublin@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+SUMMARY:Cage Warriors 218: Dublin (Countdown on official event page (likely
+  prelims\; main card time not yet published))
+LOCATION:Hall 2\, RDS Arena\, Dublin\, Ireland
+DESCRIPTION:TIMES\nCountdown on official event page (likely prelims\; main 
+ card time not yet published): Sat Mar 6 12:00 PM EST (17:00 UTC)\nMain car
+ d time not published yet\; this entry starts at the earliest listed time.\
+ n\nWHERE TO WATCH\nUnited States: UFC Fight Pass\nUnited Kingdom: UFC Figh
+ t Pass\nCanada: UFC Fight Pass\nAustralia: UFC Fight Pass\nIreland: UFC Fi
+ ght Pass\nIndia: UFC Fight Pass\nGermany: UFC Fight Pass\nBrazil: UFC Figh
+ t Pass\n\nFight card TBA\n\nEvent page: https://getcagetime.com/events/cag
+ e-warriors-218-dublin/\nTimes and broadcasters can change\; check the even
+ t page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/cage-warriors-218-dublin/
+CATEGORIES:Cage Warriors,MMA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-mar-6-2027@getcagetime.com
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T040000Z
+SUMMARY:UFC Fight Night (Mar 6)
+LOCATION:UFC Apex\, Las Vegas\, Nevada\, United States
+DESCRIPTION:TIMES\nPrelims: Sat Mar 6 5:00 PM EST (22:00 UTC)\nMain card: S
+ at Mar 6 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramou
+ nt+\nUnited Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / 
+ TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\
+ nGermany: DAZN\nBrazil: Paramount+\n\nFight card TBA\n\nEvent page: https:
+ //getcagetime.com/events/ufc-fight-night-mar-6-2027/\nTimes and broadcaste
+ rs can change\; check the event page. From CageTime (getcagetime.com).
+URL:https://getcagetime.com/events/ufc-fight-night-mar-6-2027/
+CATEGORIES:UFC,MMA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -10,34 +10,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lfa-245-khamzaev-vs-prescendo@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261031T010000Z
-DTEND:20261031T040000Z
-SUMMARY:LFA 245: Khamzaev vs. Prescendo
-LOCATION:Seneca Niagara Resort & Casino\, Niagara Falls\, USA
-DESCRIPTION:RESULTS: https://getcagetime.com/results/lfa-245-khamzaev-vs-pr
- escendo/\nMain event: Ansar Khamzaev def. Juliano Prescendo by Submission 
- (R1 3:20)\n\nTIMES\nMain card (VICE TV / FloCombat): Fri Oct 30 9:00 PM ED
- T (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: VICE TV\nUnited Kingdom: T
- BA\nCanada: FloCombat\nAustralia: TBA\nIreland: TBA\nIndia: TBA\nGermany: 
- TBA\nBrazil: TBA\n\nFIGHT CARD\n— Main card —\nAnsar Khamzaev vs. Juli
- ano Prescendo (Lightweight)\nTom Picciano vs. Santos Verdinez (Featherweig
- ht)\nJoey Hart vs. Alberth Bahamondes (Welterweight)\nSharaf Davlatmurodov
-  vs. Wildemar Santos (Light Heavyweight)\nMatt Adams vs. Shealor Ladd (Lig
- ht Heavyweight)\nDavid Wright vs. Lance Wright (Middleweight)\n— Prelims
-  —\nNaomie Young vs. Aline David (Women's Strawweight)\nImed Dziri vs. J
- ermaine Edwards (Lightweight)\nIsaiah Parks vs. Delsin Gray (Light Heavywe
- ight)\n\nEvent page: https://getcagetime.com/events/lfa-245-khamzaev-vs-pr
- escendo/\nTimes and broadcasters can change\; check the event page. From C
- ageTime (getcagetime.com).
-URL:https://getcagetime.com/events/lfa-245-khamzaev-vs-prescendo/
-CATEGORIES:LFA,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lfa-246-tba@getcagetime.com
 DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z

@@ -54,9 +54,9 @@
       "b": "tap-34702-makhmud-muradov",
       "bName": "Makhmud Muradov",
       "odds": {
-       "a": 130,
-       "b": -175,
-       "books": 1
+       "a": 120,
+       "b": -163,
+       "books": 2
       }
      },
      {
@@ -70,9 +70,9 @@
       "b": "tap-104264-gkhan-asku",
       "bName": "Gökhan Aksu",
       "odds": {
-       "a": -138,
-       "b": -100,
-       "books": 1
+       "a": -148,
+       "b": 107,
+       "books": 2
       }
      },
      {
@@ -101,9 +101,9 @@
       "b": "tap-18008-tomasz-narkun-giraffe",
       "bName": "Tomasz Narkun",
       "odds": {
-       "a": -163,
-       "b": 120,
-       "books": 1
+       "a": -172,
+       "b": 126,
+       "books": 2
       }
      },
      {
@@ -115,9 +115,9 @@
       "b": "tap-130016-daniel-kvor",
       "bName": "Daniel Škvor",
       "odds": {
-       "a": -300,
-       "b": 210,
-       "books": 1
+       "a": -365,
+       "b": 249,
+       "books": 2
       }
      },
      {
@@ -146,7 +146,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -541,7 +541,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4512",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -742,7 +742,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -769,14 +769,15 @@
    "notes": "Bare-knuckle. 9:00 PM ET start per BKFC.com event page (matches Tapology); may be the free-fight start. Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+). BKFC.com currently lists 8 bouts; Stephen Townsel vs. Brady Meister and Gustavo Balart vs. Justyn Martinez (from Tapology) are not on BKFC.com's list. Dec 21: BKFC.com renamed the event \"BKFC 98 AT SEA STEWART vs DURAN\" (was \"BKFSEA BRUISE CRUISE STEWART vs DURAN\"); card, date and 9:00 PM ET start unchanged.",
    "card": {
     "status": "announced",
-    "updated": "2026-11-16",
+    "updated": "2026-12-28",
     "sources": [
+     "https://www.bkfc.com/events/bkfsea-bruise-cruise",
      "https://www.tapology.com/fightcenter/events/149588-bkfsea-bruise-cruise-stewart-vs-duran"
     ],
     "bouts": [
      {
       "segment": "Main card",
-      "weightClass": "145 lb",
+      "weightClass": "Featherweight",
       "title": "BKFC Championship",
       "rounds": 5,
       "discipline": "Bare-knuckle",
@@ -791,31 +792,8 @@
       "a": "tap-369366-george-thorpe",
       "aName": "George Thorpe",
       "b": "tap-240803-josh-kuhne",
-      "bName": "Josh Kuhne"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-428624-julio-perez",
-      "aName": "Julio Perez Rodriguez",
-      "b": "tap-104519-gabriel-mota",
-      "bName": "Gabriel Mota"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-joey-gambino",
-      "aName": "Joey Gambino",
-      "b": "tap-43003-matt-denning",
-      "bName": "Matt Denning"
-     },
-     {
-      "segment": "Main card",
-      "discipline": "Bare-knuckle",
-      "a": "tap-150557-steve-townsel-tomahawk",
-      "aName": "Stephen Townsel",
-      "b": "tap-290945-brady-meister",
-      "bName": "Brady Meister"
+      "bName": "Josh Kuhne",
+      "weightClass": "Welterweight"
      },
      {
       "segment": "Main card",
@@ -823,18 +801,56 @@
       "a": "tap-252132-nathan-rivera",
       "aName": "Nathan Rivera",
       "b": "tap-97273-brandon-meneses-los-arcanjel",
-      "bName": "Brandon Meneses"
+      "bName": "Brandon Meneses",
+      "weightClass": "Featherweight"
      },
      {
       "segment": "Main card",
       "discipline": "Bare-knuckle",
-      "a": "tap-107762-gustavo-eddy-balart-martin",
-      "aName": "Gustavo Balart",
-      "b": "tap-191589-justyn-martinez",
-      "bName": "Justyn Martinez"
+      "a": "tap-428624-julio-perez",
+      "aName": "Julio Perez Rodriguez",
+      "b": "tap-104519-gabriel-mota",
+      "bName": "Gabriel Mota",
+      "weightClass": "Ironweight"
+     },
+     {
+      "segment": "Main card",
+      "discipline": "Bare-knuckle",
+      "a": "tap-326930-ramiro-figueroa",
+      "aName": "Ramiro Figueroa",
+      "b": null,
+      "bName": "Mick Whitehead",
+      "weightClass": "Featherweight"
+     },
+     {
+      "segment": "Main card",
+      "discipline": "Bare-knuckle",
+      "a": null,
+      "aName": "Famez",
+      "b": null,
+      "bName": "Josh Marer",
+      "weightClass": "Lightweight"
+     },
+     {
+      "segment": "Main card",
+      "discipline": "Bare-knuckle",
+      "a": "tap-joey-gambino",
+      "aName": "Joey Gambino",
+      "b": "tap-43003-matt-denning",
+      "bName": "Matt Denning",
+      "weightClass": "Featherweight"
+     },
+     {
+      "segment": "Main card",
+      "discipline": "Bare-knuckle",
+      "a": null,
+      "aName": "Cole Ferrell",
+      "b": null,
+      "bName": "Robert Armas",
+      "weightClass": "Featherweight"
      }
     ],
-    "note": "Records shown are professional MMA records (Tapology); bare-knuckle records are not included. Partially announced card (7 bouts confirmed on Tapology); remaining bouts TBA."
+    "note": "Records shown are professional MMA records (Tapology); bare-knuckle records are not included. Dec 28: card aligned to BKFC.com, which lists 8 bouts in this order: Stewart vs. Duran 2 (featherweight championship), Thorpe vs. Kuhne (welterweight, co-main), Rivera vs. Meneses (featherweight), Perez vs. Mota (ironweight), Figueroa vs. Whitehead (featherweight), Famez vs. Marer (lightweight), Gambino vs. Denning (featherweight), Ferrell vs. Armas (featherweight). Stephen Townsel vs. Brady Meister and Gustavo Balart vs. Justyn Martinez (from Tapology) are not on BKFC.com's list and were removed. Mick Whitehead, Famez, Josh Marer, Cole Ferrell and Robert Armas have no CageTime profile yet, so their names are not linked."
    },
    "id": "bkfsea-bruise-cruise-stewart-vs-duran-2",
    "times": [
@@ -845,7 +861,7 @@
    ]
   },
   {
-   "name": "XTB KSW 125: Leśko vs. Różański",
+   "name": "XTB KSW 125: Luzar-Smajić vs. Messias",
    "promotion": "KSW",
    "date": "2027-01-23",
    "startUTC": null,
@@ -862,9 +878,10 @@
    },
    "sources": [
     "https://www.kswmma.com/en/event/ksw-125",
-    "https://www.kswmma.com/en/events"
+    "https://www.kswmma.com/en/events",
+    "https://www.lowking.pl/oficjalnie-bartosz-lesko-kontuzjowany-ogloszono-nowa-walke-wieczoru-ksw-125/"
    ],
-   "notes": "Added 2026-11-30 from the official KSW event page: KSW 125 Leśko vs. Różański, Jan 23, 2027, 19:00 Warsaw time (18:00 UTC), ATM Studio, Warsaw. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet.",
+   "notes": "Added 2026-11-30 from the official KSW event page: KSW 125 Leśko vs. Różański, Jan 23, 2027, 19:00 Warsaw time (18:00 UTC), ATM Studio, Warsaw. Broadcasters follow KSW's official pattern (CANAL+ in Poland, KSWTV.COM elsewhere); no event-specific notice yet. Dec 28: KSW announced that light heavyweight champion Bartosz Leśko was injured, so his title fight with Maciej Różański was cancelled; the official KSW 125 page now headlines the women's bantamweight title fight Sara Luzar-Smajić vs. Myllena Messias as the new main event. The event id/URL is unchanged.",
    "id": "ksw-125-lesko-vs-rozanski",
    "times": [
     {
@@ -874,23 +891,60 @@
    ],
    "card": {
     "status": "announced",
-    "updated": "2026-12-25",
+    "updated": "2026-12-28",
     "sources": [
-     "https://www.kswmma.com/en/events"
+     "https://www.kswmma.com/en/event/ksw-125",
+     "https://www.lowking.pl/oficjalnie-bartosz-lesko-kontuzjowany-ogloszono-nowa-walke-wieczoru-ksw-125/"
     ],
     "bouts": [
      {
       "segment": "Main card",
+      "weightClass": "Women's Bantamweight",
+      "discipline": "MMA",
+      "a": "tap-197886-sara-luzar-smajic",
+      "aName": "Sara Luzar Smajić",
+      "b": null,
+      "bName": "Myllena Messias",
+      "title": "KSW Women's Bantamweight Championship"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Middleweight",
+      "discipline": "MMA",
+      "a": "tap-219095-bartosz-kurek",
+      "aName": "Bartosz Kurek",
+      "b": "tap-152358-radosaw-paczulski",
+      "bName": "Radosław Paczuski"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Featherweight",
+      "discipline": "MMA",
+      "a": "tap-126160-wojciech-kazieczko",
+      "aName": "Wojciech Kazieczko",
+      "b": "tap-158538-nacim-belhaou",
+      "bName": "Nacim Belhouachi"
+     },
+     {
+      "segment": "Main card",
       "weightClass": "Light Heavyweight",
       "discipline": "MMA",
-      "a": "tap-83714-bartosz-leko",
-      "aName": "Bartosz Leśko",
-      "b": "tap-31960-maciej-rozanski",
-      "bName": "Maciej Różański",
-      "title": "KSW Light Heavyweight Championship"
+      "a": "tap-71808-ibragim-chuzhigaev",
+      "aName": "Ibragim Chuzhigaev",
+      "b": "tap-29300-mariusz-ksiazkiewicz",
+      "bName": "Mariusz Książkiewicz"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Bantamweight",
+      "discipline": "MMA",
+      "a": "tap-312492-marcelo-morrelli",
+      "aName": "Marcello Morelli",
+      "b": "tap-62152-edgars-skrivers",
+      "bName": "Edgars Skrīvers"
      }
     ],
-    "note": "Only the announced main event is listed; remaining bouts TBA. Dec 25: the official KSW 125 page now labels the main event the KSW light heavyweight title (it previously said KSW lightweight title). Round count not confirmed."
+    "note": "Dec 28: KSW announced that Bartosz Leśko was injured and his light heavyweight title fight with Maciej Różański was cancelled; the new main event is the KSW women's bantamweight title fight Sara Luzar-Smajić vs. Myllena Messias (Myllena Messias has no CageTime profile yet, so her name is not linked). Card as reported from KSW's announcement (7 bouts): co-main Bartosz Kurek vs. Radosław Paczuski (middleweight), Wojciech Kazieczko vs. Nacim Belhouachi (featherweight), Ibragim Chuzhigaev vs. Mariusz Książkiewicz (light heavyweight), Marcello Morelli vs. Edgars Skrīvers (bantamweight); 5 shown. Not shown (fighters without CageTime profiles): Jan Mašek vs. Slimen Hassaini (featherweight) and Ewelina Woźniak vs. Chiara Penco (strawweight). Round counts not confirmed."
    }
   },
   {
@@ -1067,8 +1121,8 @@
       "b": "tap-70075-manel-kape-prodigio",
       "bName": "Manel Kape",
       "odds": {
-       "a": -132,
-       "b": 107,
+       "a": -140,
+       "b": 110,
        "books": 5
       }
      },
@@ -1106,7 +1160,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1224,7 +1278,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1525,7 +1579,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-27 14:15 UTC",
+    "asOf": "2026-12-29 01:11 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1671,15 +1725,28 @@
     "https://www.ufc.com/news/how-watch-and-stream-ufc",
     "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026"
    ],
-   "notes": "Added 2026-12-21 from the UFC.com event page: UFC Apex, Las Vegas; main card Sat Feb 27, 2027, 8:00 PM EST (Feb 28 01:00 UTC), prelims 5:00 PM EST (Feb 27 22:00 UTC). No bouts listed on UFC.com yet ('TBD vs TBD'). Broadcasters follow the current UFC Fight Night territory pattern; verify per event.",
+   "notes": "Added 2026-12-21 from the UFC.com event page: UFC Apex, Las Vegas; main card Sat Feb 27, 2027, 8:00 PM EST (Feb 28 01:00 UTC), prelims 5:00 PM EST (Feb 27 22:00 UTC). No bouts listed on UFC.com yet ('TBD vs TBD'). Broadcasters follow the current UFC Fight Night territory pattern; verify per event. Dec 28: main event announced as Rafael Fiziev vs. Esteban Ribovics (lightweight).",
    "card": {
     "status": "announced",
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "sources": [
-     "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+     "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+     "https://www.mmafighting.com/ufc/528481/rafael-fiziev-vs-esteban-ribovics-set-for-ufc-vegas-126-main-event",
+     "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/28/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300-las-vegas-main-event/93400473007/"
     ],
-    "bouts": [],
-    "note": "No bouts announced on UFC.com yet (listed as 'TBD vs TBD' as of 2026-12-21)."
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Lightweight",
+      "rounds": 5,
+      "discipline": "MMA",
+      "a": "tap-108035-rafael-fiziev",
+      "aName": "Rafael Fiziev",
+      "b": "tap-124969-esteban-ribovics",
+      "bName": "Esteban Ribovics"
+     }
+    ],
+    "note": "Dec 28: the UFC announced Rafael Fiziev vs. Esteban Ribovics (five-round lightweight main event) for Feb 27 at the Meta APEX (reported by MMA Fighting and MMA Junkie; the UFC.com event page still showed 'TBD vs TBD' when checked on Dec 28)."
    }
   },
   {
@@ -1712,7 +1779,7 @@
    "notes": "Added 2026-12-21 from cagewarriors.com: Sat Feb 27, 2027, Atlantico, Rome. Countdown on the official event page targets 17:00 UTC (6:00 PM CET / likely prelims; main-card time not yet published). Broadcast live worldwide on UFC Fight Pass per Cage Warriors' official events page.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "sources": [
      "https://cagewarriors.com/cw-217-rome/"
     ],
@@ -1727,10 +1794,533 @@
       "aName": "Gustavo Sousa",
       "b": "tap-140683-dario-bellandi",
       "bName": "Dario Bellandi"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Lightweight",
+      "discipline": "MMA",
+      "a": "tap-206990-niko-ceraglia",
+      "aName": "Niko Ceraglia",
+      "b": "tap-227077-salvatore-bellotta",
+      "bName": "Salvatore Bellotta"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Flyweight",
+      "discipline": "MMA",
+      "a": "tap-381647-diego-giangirolami",
+      "aName": "Diego Giangirolami",
+      "b": "tap-342392-gabriele-lionetti",
+      "bName": "Gabriele Lionetti"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Featherweight",
+      "discipline": "MMA",
+      "a": null,
+      "aName": "Lorenzo De Nigris",
+      "b": "tap-385499-simone-ali",
+      "bName": "Simone Ali"
      }
     ],
-    "note": "Partially announced card (2 bouts on cagewarriors.com as of 2026-12-21); 1 shown here. Also announced: Luca Borando vs. Alexander Loof (featherweight; neither has a CageTime profile yet)."
+    "note": "Partially announced card (5 bouts on cagewarriors.com as of 2026-12-28; fight order TBC); 4 shown here. Also announced: Luca Borando vs. Alexander Loof (featherweight; neither has a CageTime profile yet). Dec 28: official page added Niko Ceraglia vs. Salvatore Bellotta (lightweight), Diego Giangirolami vs. Gabriele Lionetti (flyweight) and Lorenzo De Nigris vs. Simone Ali (featherweight); all three added (Lorenzo De Nigris has no CageTime profile yet, so his name is not linked). Round counts not published."
    }
+  },
+  {
+   "id": "ufc-fight-night-mar-6-2027",
+   "name": "UFC Fight Night (Mar 6)",
+   "promotion": "UFC",
+   "date": "2027-03-06",
+   "startUTC": "2027-03-07T01:00:00Z",
+   "times": [
+    {
+     "label": "Main card",
+     "startUTC": "2027-03-07T01:00:00Z"
+    },
+    {
+     "label": "Prelims",
+     "startUTC": "2027-03-06T22:00:00Z"
+    }
+   ],
+   "venue": "UFC Apex, Las Vegas, Nevada, United States",
+   "broadcasters": {
+    "US": "Paramount+",
+    "UK": "TNT Sports / HBO Max",
+    "IE": "TNT Sports",
+    "CA": "Sportsnet+ / City TV / TVA Sports",
+    "AU": "Paramount+",
+    "IN": "Sony TEN 2",
+    "DE": "DAZN",
+    "BR": "Paramount+"
+   },
+   "sources": [
+    "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
+    "https://www.ufc.com/events",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.ufc.com/news/how-to-watch-ufc-in-australia-2026"
+   ],
+   "notes": "Added 2026-12-28 from the UFC.com event page: UFC Apex, Las Vegas; main card Sat Mar 6, 2027, 8:00 PM EST (Mar 7 01:00 UTC), prelims 5:00 PM EST (Mar 6 22:00 UTC). No bouts listed on UFC.com yet ('TBD vs TBD'). Broadcasters follow the current UFC Fight Night territory pattern; verify per event.",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
+    ],
+    "bouts": [],
+    "note": "No bouts announced on UFC.com yet (listed as 'TBD vs TBD' as of 2026-12-28)."
+   }
+  },
+  {
+   "name": "OKTAGON 104: Ostrava",
+   "promotion": "OKTAGON",
+   "date": "2027-03-06",
+   "startUTC": "2027-03-06T17:00:00Z",
+   "venue": "Mustang Arena, Ostrava, Czech Republic",
+   "broadcasters": {
+    "US": "OKTAGON.TV (PPV)",
+    "UK": "OKTAGON.TV (PPV)",
+    "CA": "OKTAGON.TV (PPV)",
+    "AU": "OKTAGON.TV (PPV)",
+    "IE": "OKTAGON.TV (PPV)",
+    "IN": "OKTAGON.TV (PPV)",
+    "DE": "RTL+",
+    "BR": "OKTAGON.TV (PPV)"
+   },
+   "sources": [
+    "https://oktagonmma.com/en/events/",
+    "https://oktagonmma.com/en/events/oktagon-104-ostrava/",
+    "https://oktagonmma.com/en/my-first-ppv/"
+   ],
+   "notes": "Added 2026-12-28 from the official OKTAGON event page: Mar 6, 2027, Mustang Arena, Ostrava; listed 17:00 (page structured data 17:00 UTC; same convention as OKTAGON 102/103, no separate main-card time published; verify local time). Broadcasters per OKTAGON's rights setup as for OKTAGON 100/102: PPV on OKTAGON.TV, RTL+ in Germany (DACH deal); verify in fight week.",
+   "id": "oktagon-104-ostrava",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://oktagonmma.com/en/events/oktagon-104-ostrava/"
+    ],
+    "bouts": [
+     {
+      "segment": "Main card",
+      "weightClass": "Heavyweight",
+      "title": "OKTAGON Heavyweight Championship",
+      "discipline": "MMA",
+      "a": "tap-78189-will-fleury",
+      "aName": "Will Fleury",
+      "b": "tap-95751-lazar-todev",
+      "bName": "Lazar Todev"
+     },
+     {
+      "segment": "Main card",
+      "weightClass": "Welterweight",
+      "discipline": "MMA",
+      "a": "tap-93432-ronald-paradeiser",
+      "aName": "Ronald Paradeiser",
+      "b": "tap-18860-david-kozma-nestling",
+      "bName": "David Kozma"
+     }
+    ],
+    "note": "4 entries on the official OKTAGON page (checked 2026-12-28); 2 shown here. Heavyweight title fight: Will Fleury vs. Lazar Todev. Also announced: Ronald Paradeiser vs. David Kozma (welterweight; shown), Radek Roušal vs. TBA (featherweight; opponent not announced) and Daniel Ligocki vs. Kennedy Rayomba (middleweight; neither has a CageTime profile). Round counts not published."
+   },
+   "times": [
+    {
+     "label": "Event start (official; no separate main-card time published)",
+     "startUTC": "2027-03-06T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cage-warriors-218-dublin",
+   "name": "Cage Warriors 218: Dublin",
+   "promotion": "Cage Warriors",
+   "date": "2027-03-06",
+   "startUTC": null,
+   "times": [
+    {
+     "label": "Countdown on official event page (likely prelims; main card time not yet published)",
+     "startUTC": "2027-03-06T17:00:00Z"
+    }
+   ],
+   "venue": "Hall 2, RDS Arena, Dublin, Ireland",
+   "broadcasters": {
+    "US": "UFC Fight Pass",
+    "UK": "UFC Fight Pass",
+    "CA": "UFC Fight Pass",
+    "AU": "UFC Fight Pass",
+    "IE": "UFC Fight Pass",
+    "IN": "UFC Fight Pass",
+    "DE": "UFC Fight Pass",
+    "BR": "UFC Fight Pass"
+   },
+   "sources": [
+    "https://cagewarriors.com/cw-218-dublin/",
+    "https://cagewarriors.com/cage-warriors-events/"
+   ],
+   "notes": "Added 2026-12-28 from cagewarriors.com: Sat Mar 6, 2027, Hall 2, RDS Arena, Dublin. Countdown on the official event page targets 17:00 UTC (5:00 PM GMT / likely prelims; main-card time not yet published). Broadcast live worldwide on UFC Fight Pass per Cage Warriors' official events page.",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://cagewarriors.com/cw-218-dublin/"
+    ],
+    "bouts": [],
+    "note": "Fight card not yet announced on cagewarriors.com (listed as 'TBC' as of 2026-12-28)."
+   }
+  },
+  {
+   "name": "ONE Friday Fights 185 & The Inner Circle 45",
+   "promotion": "ONE",
+   "date": "2027-01-29",
+   "startUTC": "2027-01-29T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-185/",
+    "https://www.onefc.com/events/the-inner-circle-45/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-01-29, Lumpinee Stadium, Bangkok. The Inner Circle 45 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 185 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-185",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-185/",
+     "https://www.onefc.com/events/the-inner-circle-45/"
+    ],
+    "bouts": [
+     {
+      "segment": "The Inner Circle 45",
+      "weightClass": "Bantamweight MMA",
+      "title": "ONE Bantamweight MMA World Championship",
+      "discipline": "MMA",
+      "a": "tap-175440-elbek-alishov",
+      "aName": "Elbek Alyshov",
+      "b": null,
+      "bName": "Carlo Bumina-ang"
+     }
+    ],
+    "note": "The Inner Circle 45 page (checked 2026-12-28) lists Elbek Alyshov vs. Carlo Bumina-ang (bantamweight MMA world championship; shown, Carlo Bumina-ang has no CageTime profile yet so his name is not linked), Liu Mengyang vs. Andre Martins (featherweight kickboxing) and Yi Yuxuan vs. Vladimir Kuzmin (bantamweight kickboxing); the kickboxing bouts are not shown (fighters without CageTime profiles). No bouts listed yet on the ONE Friday Fights 185 page. Records shown are professional MMA records; kickboxing records are not included."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-01-29T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 186 & The Inner Circle 46",
+   "promotion": "ONE",
+   "date": "2027-02-05",
+   "startUTC": "2027-02-05T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-186/",
+    "https://www.onefc.com/events/the-inner-circle-46/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-02-05, Lumpinee Stadium, Bangkok. The Inner Circle 46 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 186 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-186",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-186/",
+     "https://www.onefc.com/events/the-inner-circle-46/"
+    ],
+    "bouts": [
+     {
+      "segment": "The Inner Circle 46",
+      "weightClass": "Flyweight Muay Thai",
+      "title": "ONE Flyweight Muay Thai World Championship",
+      "discipline": "Muay Thai",
+      "a": "tap-445014-asadula-imangazaliev",
+      "aName": "Asadula Imangazaliev",
+      "b": "tap-471350-ubaid-hussain",
+      "bName": "Ubaid Hussain"
+     }
+    ],
+    "note": "The Inner Circle 46 page (checked 2026-12-28) lists Asadula Imangazaliev vs. Ubaid Hussain (flyweight Muay Thai world championship; shown). No bouts listed yet on the ONE Friday Fights 186 page. Records shown are professional MMA records; Muay Thai records are not included."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-02-05T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 187 & The Inner Circle 47",
+   "promotion": "ONE",
+   "date": "2027-02-12",
+   "startUTC": "2027-02-12T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-187/",
+    "https://www.onefc.com/events/the-inner-circle-47/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-02-12, Lumpinee Stadium, Bangkok. The Inner Circle 47 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 187 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-187",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-187/",
+     "https://www.onefc.com/events/the-inner-circle-47/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the ONE Friday Fights 187 or The Inner Circle 47 pages (checked 2026-12-28)."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-02-12T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 188 & The Inner Circle 48",
+   "promotion": "ONE",
+   "date": "2027-02-19",
+   "startUTC": "2027-02-19T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-188/",
+    "https://www.onefc.com/events/the-inner-circle-48/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-02-19, Lumpinee Stadium, Bangkok. The Inner Circle 48 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 188 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-188",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-188/",
+     "https://www.onefc.com/events/the-inner-circle-48/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the ONE Friday Fights 188 or The Inner Circle 48 pages (checked 2026-12-28)."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-02-19T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 189 & The Inner Circle 49",
+   "promotion": "ONE",
+   "date": "2027-02-26",
+   "startUTC": "2027-02-26T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-189/",
+    "https://www.onefc.com/events/the-inner-circle-49/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-02-26, Lumpinee Stadium, Bangkok. The Inner Circle 49 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 189 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-189",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-189/",
+     "https://www.onefc.com/events/the-inner-circle-49/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the ONE Friday Fights 189 or The Inner Circle 49 pages (checked 2026-12-28)."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-02-26T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Friday Fights 190 & The Inner Circle 50",
+   "promotion": "ONE",
+   "date": "2027-03-05",
+   "startUTC": "2027-03-05T11:30:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "beIN SPORTS",
+    "UK": "Sky Sports (app / YouTube)",
+    "CA": "beIN SPORTS",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports (app / YouTube)",
+    "IN": "Star Sports Select 2 / JioHotstar",
+    "DE": "watch.onefc.com (free)",
+    "BR": "ONE YouTube / Facebook / watch.onefc.com (free)"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-friday-fights-190/",
+    "https://www.onefc.com/events/the-inner-circle-50/",
+    "https://www.onefc.com/news/how-to-watch-the-inner-circle-35-and-one-friday-fights-175-live-on-october-16/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event pages: 2027-03-05, Lumpinee Stadium, Bangkok. The Inner Circle 50 starts 18:30 Bangkok (11:30 UTC) and ONE Friday Fights 190 starts 20:30 Bangkok (13:30 UTC) per ONE's schedule data. Broadcasters as for ONE Friday Fights 184 (ONE rights deals); verify.",
+   "id": "one-friday-fights-190",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-friday-fights-190/",
+     "https://www.onefc.com/events/the-inner-circle-50/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the ONE Friday Fights 190 or The Inner Circle 50 pages (checked 2026-12-28)."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE schedule (18:30 Bangkok; doubleheader opener)",
+     "startUTC": "2027-03-05T11:30:00Z"
+    }
+   ]
+  },
+  {
+   "name": "ONE Samurai 8",
+   "promotion": "ONE",
+   "date": "2027-02-11",
+   "startUTC": null,
+   "venue": "Yokohama Buntai, Yokohama, Japan",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.onefc.com/events/one-samurai-8/",
+    "https://www.onefc.com/events/"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event page: Thu Feb 11, 2027, 5:30 PM JST (08:30 UTC), Yokohama Buntai; ONE does not publish a separate main-card time. Broadcasters TBA: ONE has not published a per-country watch guide.",
+   "id": "one-samurai-8",
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (17:30 JST; may be prelims)",
+     "startUTC": "2027-02-11T08:30:00Z"
+    }
+   ],
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/one-samurai-8/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the official ONE page (checked 2026-12-28)."
+   }
+  },
+  {
+   "name": "ONE Fight Night 52",
+   "promotion": "ONE",
+   "date": "2027-02-20",
+   "startUTC": "2027-02-20T02:00:00Z",
+   "venue": "Lumpinee Stadium, Bangkok, Thailand",
+   "broadcasters": {
+    "US": "Prime Video",
+    "UK": "Sky Sports",
+    "CA": "Prime Video",
+    "AU": "ESPN (Disney+ / Foxtel / Kayo)",
+    "IE": "Sky Sports",
+    "IN": "JioHotstar / Star Sports Select 2",
+    "DE": "ONE free stream (watch.onefc.com / YouTube / Facebook)",
+    "BR": "Combate / SporTV"
+   },
+   "sources": [
+    "https://www.onefc.com/events/onefightnight52/",
+    "https://www.onefc.com/press-releases/prime-video-announces-new-multi-year-agreement-with-one-championship-for-exclusive-live-coverage-of-martial-arts-events-in-the-us-and-canada/",
+    "https://www.onefc.com/news/how-to-watch-one-fight-night-48-erdogan-vs-elliott-live/",
+    "https://www.onefc.com/press-releases/one-championship-and-sky-sports-announce-exclusive-partnership-to-broadcast-live-one-events-in-the-uk-and-ireland/",
+    "https://www.onefc.com/press-releases/espn-and-one-championship-enter-exclusive-multi-year-broadcast-agreement-for-australia-and-new-zealand/",
+    "https://media.sportbusiness.com/news/star-india-agrees-multi-year-rights-deal-with-one-championship/",
+    "https://ge.globo.com/combate/noticia/2025/04/01/combate-segue-como-a-casa-do-one-championship-no-brasil.ghtml"
+   ],
+   "notes": "Added 2026-12-28 from the official ONE event page: Feb 20, 2027 (9:00 AM Bangkok = 2:00 AM UTC; ONE has not published a separate main-card time; U.S. primetime on Feb 19), Lumpinee Stadium, Bangkok. Broadcasters per ONE's current rights deals as for ONE Fight Night 51; verify in fight week.",
+   "id": "one-fight-night-52",
+   "card": {
+    "status": "announced",
+    "updated": "2026-12-28",
+    "sources": [
+     "https://www.onefc.com/events/onefightnight52/"
+    ],
+    "bouts": [],
+    "note": "No bouts listed yet on the official ONE page (checked 2026-12-28)."
+   },
+   "times": [
+    {
+     "label": "Event start per ONE Championship schedule (09:00 Bangkok; may be prelims)",
+     "startUTC": "2027-02-20T02:00:00Z"
+    }
+   ]
   }
  ]
 }

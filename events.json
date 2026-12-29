@@ -55,7 +55,7 @@
       "bName": "Makhmud Muradov",
       "odds": {
        "a": 120,
-       "b": -163,
+       "b": -165,
        "books": 2
       }
      },
@@ -70,8 +70,8 @@
       "b": "tap-104264-gkhan-asku",
       "bName": "Gökhan Aksu",
       "odds": {
-       "a": -148,
-       "b": 107,
+       "a": -161,
+       "b": 117,
        "books": 2
       }
      },
@@ -86,8 +86,8 @@
       "b": "tap-267974-josef-hala",
       "bName": "Josef Hála",
       "odds": {
-       "a": 300,
-       "b": -450,
+       "a": 250,
+       "b": -400,
        "books": 1
       }
      },
@@ -115,8 +115,8 @@
       "b": "tap-130016-daniel-kvor",
       "bName": "Daniel Škvor",
       "odds": {
-       "a": -365,
-       "b": 249,
+       "a": -426,
+       "b": 273,
        "books": 2
       }
      },
@@ -146,7 +146,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/oktagon-4495",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -541,7 +541,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4512",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -742,7 +742,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1160,7 +1160,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1278,7 +1278,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -1579,7 +1579,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-4504",
-    "asOf": "2026-12-29 01:11 UTC",
+    "asOf": "2026-12-29 14:17 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },

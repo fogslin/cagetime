@@ -10,40 +10,9 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:oktagon-96-gogoladze-vs-klinkhammer@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261031T160000Z
-DTEND:20261031T190000Z
-SUMMARY:OKTAGON 96: Gogoladze vs. Ayari
-LOCATION:SAP Garden\, Munich\, Germany
-DESCRIPTION:RESULTS: https://getcagetime.com/results/oktagon-96-gogoladze-v
- s-klinkhammer/\nMain event: Amiran Gogoladze def. Jessin Ayari by Decision
-  (R5 5:00)\n\nTIMES\nEvent start (official\; no separate main-card time pu
- blished): Sat Oct 31 12:00 PM EDT (16:00 UTC)\n\nWHERE TO WATCH\nUnited St
- ates: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.
- TV (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: O
- KTAGON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n
- — Main card —\nAmiran Gogoladze vs. Jessin Ayari (Welterweight)\nRonal
- d Paradeiser vs. Tyrone Pfeifer (Welterweight)\nLazar Todev vs. Simon Biyo
- ng (Heavyweight)\nGökhan Aksu vs. Rene Runge (Catchweight (161 lb))\nMich
- ael Deiga-Scheck vs. Lukáš Chotěnovský (Featherweight)\n— Prelims 
- —\nMarek Bartl vs. Brian Manning (Middleweight)\nEndrit Brajshori vs. Ch
- ristian Mach (Welterweight)\nHenrique Madureira vs. Daniel Schordje (Feath
- erweight)\nIvan Klevets vs. Ronaldo Ferreira (Catchweight (159 lb))\nKevin
-  Hangs vs. Burak Kizilirmak (Welterweight)\nMarat Nessar vs. Abdulmalik Al
- iev (Lightweight)\n\nEvent page: https://getcagetime.com/events/oktagon-96
- -gogoladze-vs-klinkhammer/\nTimes and broadcasters can change\; check the 
- event page. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/oktagon-96-gogoladze-vs-klinkhammer/
-CATEGORIES:OKTAGON,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:oktagon-97-severino-vs-holzer@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261107T170000Z
 DTEND:20261107T200000Z
 SUMMARY:OKTAGON 97: Severino vs. Holzer
@@ -73,8 +42,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-98-legierski-vs-buchinger@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261121T170000Z
 DTEND:20261121T200000Z
 SUMMARY:OKTAGON 98: Legierski vs. Buchinger
@@ -103,8 +72,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-99@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:OKTAGON 99: Aras vs. Flores
@@ -135,24 +104,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oktagon-100-jotko-vs-muradov@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261229T170000Z
 DTEND:20261229T200000Z
 SUMMARY:OKTAGON 100: Jotko vs. Muradov
 LOCATION:O2 Arena\, Prague\, Czech Republic
-DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
- shed): Tue Dec 29 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited State
- s: OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV 
- (PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTA
- GON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— M
- ain card —\nKrzysztof Jotko vs. Makhmud Muradov (Middleweight)\nIvan Buc
- hinger vs. Gökhan Aksu (Lightweight)\nVladimír Lengál vs. Josef Hála (
- 165 lb)\nKarlos Vémola vs. Tomasz Narkun (Light Heavyweight)\nWill Fleury
-  vs. Daniel Škvor (Light Heavyweight)\nAttila Végh vs. Luke Barnatt\n\nE
- vent page: https://getcagetime.com/events/oktagon-100-jotko-vs-muradov/\nT
- imes and broadcasters can change\; check the event page. From CageTime (ge
- tcagetime.com).
+DESCRIPTION:RESULTS: https://getcagetime.com/results/oktagon-100-jotko-vs-m
+ uradov/\nMain event: Makhmud Muradov def. Krzysztof Jotko by Decision (R5 
+ 5:00)\n\nTIMES\nEvent start (official\; no separate main-card time publish
+ ed): Tue Dec 29 12:00 PM EST (17:00 UTC)\n\nWHERE TO WATCH\nUnited States:
+  OKTAGON.TV (PPV)\nUnited Kingdom: OKTAGON.TV (PPV)\nCanada: OKTAGON.TV (P
+ PV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAGO
+ N.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Mai
+ n card —\nKrzysztof Jotko vs. Makhmud Muradov (Middleweight)\nKarlos Vé
+ mola vs. Tomasz Narkun (Light Heavyweight)\nVladimír Lengál vs. Josef H
+ ála (165 lb)\nWill Fleury vs. Daniel Škvor (Light Heavyweight)\nAttila V
+ égh vs. Luke Barnatt\nValdrin Istrefi vs. Paweł Biernat (Heavyweight)\n
+ — Prelims —\nIvan Buchinger vs. Gökhan Aksu (Lightweight)\nMarco Nov
+ ák vs. Firas Daud (Catchweight (68.5 kg))\nRobin Chaloupka vs. Jan Holzer
+  (Middleweight)\nJana Lamačová vs. Eva Erdélyiová (Featherweight)\nVá
+ clav Žemla vs. Simon Seiler (Welterweight)\n\nEvent page: https://getcage
+ time.com/events/oktagon-100-jotko-vs-muradov/\nTimes and broadcasters can 
+ change\; check the event page. From CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-100-jotko-vs-muradov/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED
@@ -242,9 +216,10 @@ DESCRIPTION:TIMES\nEvent start (official\; no separate main-card time publi
  PPV)\nAustralia: OKTAGON.TV (PPV)\nIreland: OKTAGON.TV (PPV)\nIndia: OKTAG
  ON.TV (PPV)\nGermany: RTL+\nBrazil: OKTAGON.TV (PPV)\n\nFIGHT CARD\n— Ma
  in card —\nWill Fleury vs. Lazar Todev (Heavyweight)\nRonald Paradeiser 
- vs. David Kozma (Welterweight)\n\nEvent page: https://getcagetime.com/even
- ts/oktagon-104-ostrava/\nTimes and broadcasters can change\; check the eve
- nt page. From CageTime (getcagetime.com).
+ vs. David Kozma (Welterweight)\nFrederic Vosgröne vs. Ondřej Raška (Cat
+ chweight (87 kg))\n\nEvent page: https://getcagetime.com/events/oktagon-10
+ 4-ostrava/\nTimes and broadcasters can change\; check the event page. From
+  CageTime (getcagetime.com).
 URL:https://getcagetime.com/events/oktagon-104-ostrava/
 CATEGORIES:OKTAGON,MMA
 STATUS:CONFIRMED

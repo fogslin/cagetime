@@ -10,40 +10,9 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ufc-fight-night-moicano-vs-nolan@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
-DTSTART:20261101T000000Z
-DTEND:20261101T030000Z
-SUMMARY:UFC Fight Night: Moicano vs. Nolan
-LOCATION:Meta APEX\, Las Vegas\, USA
-DESCRIPTION:RESULTS: https://getcagetime.com/results/ufc-fight-night-moican
- o-vs-nolan/\nMain event: Tom Nolan def. Renato Moicano by KO/TKO (R3 1:28)
- \n\nTIMES\nPrelims: Sat Oct 31 5:00 PM EDT (21:00 UTC)\nMain card: Sat Oct
-  31 8:00 PM EDT (00:00 UTC)\n\nWHERE TO WATCH\nUnited States: Paramount+\n
- United Kingdom: TNT Sports / HBO Max\nCanada: Sportsnet+ / City TV / TVA S
- ports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 2\nGerm
- any: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nRenato Moi
- cano vs. Tom Nolan (Lightweight)\nRandy Brown vs. Jacobe Smith (Welterweig
- ht)\nOde Osbourne vs. Cody Durden (Flyweight)\nYana Santos vs. Luana Santo
- s (Women's Bantamweight)\nJean-Paul Lebosnoyani vs. Farman Hasanov (Welter
- weight)\n— Prelims —\nFrancis Marshall vs. Dakota Hope (Catchweight (1
- 48 lb))\nRodrigo Sezinando vs. Theodor Berggren (Welterweight)\nJulian Ero
- sa vs. Jeong Yeong Lee (Featherweight)\nZach Reese vs. Mickey Gall (Middle
- weight)\nNick Klein vs. Joe Kropschot (Middleweight)\nPiera Rodriguez vs. 
- Talita Alencar (Women's Strawweight)\nTainara Lisboa vs. Lucia Szabová (W
- omen's Flyweight)\n\nEvent page: https://getcagetime.com/events/ufc-fight-
- night-moicano-vs-nolan/\nTimes and broadcasters can change\; check the eve
- nt page. From CageTime (getcagetime.com).
-URL:https://getcagetime.com/events/ufc-fight-night-moicano-vs-nolan/
-CATEGORIES:UFC,MMA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261108T010000Z
 DTEND:20261108T040000Z
 SUMMARY:UFC Fight Night: Cortes-Acosta vs. Walker
@@ -75,8 +44,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-334-gane-vs-hokit@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261115T020000Z
 DTEND:20261115T050000Z
 SUMMARY:UFC 334: Gane vs. Hokit
@@ -109,8 +78,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-prochazka-vs-stirling@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:UFC Fight Night: Procházka vs. Stirling
@@ -140,8 +109,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-riyadh@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Riyadh: Adesanya vs. Kopylov
@@ -172,8 +141,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-oliveira-vs-lopes@getcagetime.com
-DTSTAMP:20261221T000000Z
-LAST-MODIFIED:20261221T000000Z
+DTSTAMP:20261231T000000Z
+LAST-MODIFIED:20261231T000000Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:UFC 335: Oliveira vs. Lopes
@@ -243,10 +212,11 @@ DESCRIPTION:TIMES\nPrelims: Sat Jan 23 5:00 PM EST (22:00 UTC)\nMain card:
  / TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 
  2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nGab
  riel Bonfim vs. Sean Brady (Welterweight)\nPat Sabatini vs. Vinicius Olive
- ira (Featherweight)\nYadier del Valle vs. Ezra Elliott (Featherweight)\n\n
- Event page: https://getcagetime.com/events/ufc-fight-night-bonfim-vs-brady
- -jan-2027/\nTimes and broadcasters can change\; check the event page. From
-  CageTime (getcagetime.com).
+ ira (Featherweight)\nCurtis Blaydes vs. Tyrell Fortune (Heavyweight)\nYadi
+ er del Valle vs. Ezra Elliott (Featherweight)\n\nEvent page: https://getca
+ getime.com/events/ufc-fight-night-bonfim-vs-brady-jan-2027/\nTimes and bro
+ adcasters can change\; check the event page. From CageTime (getcagetime.co
+ m).
 URL:https://getcagetime.com/events/ufc-fight-night-bonfim-vs-brady-jan-2027
  /
 CATEGORIES:UFC,MMA
@@ -355,7 +325,7 @@ DTSTAMP:20261221T000000Z
 LAST-MODIFIED:20261221T000000Z
 DTSTART:20270228T010000Z
 DTEND:20270228T040000Z
-SUMMARY:UFC Fight Night (Feb 27)
+SUMMARY:UFC Fight Night: Fiziev vs. Ribovics
 LOCATION:UFC Apex\, Las Vegas\, Nevada\, United States
 DESCRIPTION:TIMES\nPrelims: Sat Feb 27 5:00 PM EST (22:00 UTC)\nMain card: 
  Sat Feb 27 8:00 PM EST (01:00 UTC)\n\nWHERE TO WATCH\nUnited States: Param

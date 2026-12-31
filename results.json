@@ -1,7 +1,737 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-31",
  "note": "Results from Tapology event pages (fallback: the fighters' Tapology careers). result=null = no result published in those sources yet.",
  "events": [
+  {
+   "name": "Super RIZIN.6: Shiwasu No Owari Nagoya Gekokujo Matsuri",
+   "promotion": "RIZIN",
+   "date": "2026-12-31",
+   "times": [
+    {
+     "label": "Event start (official, 1:00 PM JST planned; main-card time not separately published)",
+     "startUTC": "2026-12-31T04:00:00Z"
+    }
+   ],
+   "venue": "Vantelin Dome Nagoya, Nagoya, Aichi, Japan",
+   "broadcasters": {
+    "US": "TBA",
+    "UK": "TBA",
+    "CA": "TBA",
+    "AU": "TBA",
+    "IE": "TBA",
+    "IN": "TBA",
+    "DE": "TBA",
+    "BR": "TBA"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/146050-rizin",
+    "https://jp.rizinff.com/_ct/17870447",
+    "https://jp.rizinff.com/_ct/17874052"
+   ],
+   "notes": "Official RIZIN page: Thu Dec 31, 2026, Vantelin Dome Nagoya; doors 11:00 AM, start 1:00 PM JST (planned; RIZIN says times will be confirmed). Broadcast/PPV details: \"to be announced on the official site\" (TBA). Earlier CageTime listed the Tapology time (12:00 AM ET = 2:00 PM JST). Results 2026-12-31 from Tapology (event marked completed; the official RIZIN card page does not publish results): 18/18 bouts. Razhabali Shaydullaev submitted Kyoma Akimoto (rear-naked choke, R3 2:23) to keep the featherweight title; Danny Sabatello beat Yrysbek Tilenov by unanimous decision to keep the bantamweight title; Shinya Aoki beat Taisei Sakuraba by unanimous decision. Vugar Karamov vs. Shunki Mitsui was ruled a no contest (Tapology: unanimous decision overturned). Luiz Gustavo vs. Mikuru Asakura had been cancelled before the event (Gustavo injury).",
+   "id": "rizin-new-year-s-eve-event",
+   "tapology": "https://www.tapology.com/fightcenter/events/146050-rizin",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight (66 kg)",
+     "rounds": 3,
+     "title": "RFF Featherweight Championship",
+     "discipline": "MMA",
+     "a": "tap-233061-razhab-shaydullaev",
+     "aName": "Razhabali Shaydullaev",
+     "b": "tap-339121-kyouma-akimoto",
+     "bName": "Kyoma Akimoto",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 3,
+      "time": "2:23",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-233061-razhab-shaydullaev",
+      "winnerName": "Razhabali Shaydullaev"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "title": "RIZIN Bantamweight Championship",
+     "discipline": "MMA",
+     "a": "tap-191637-danny-sabatello",
+     "aName": "Danny Sabatello",
+     "b": "tap-357301-yrysbek-tilenov",
+     "bName": "Yrysbek Tilenov",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-191637-danny-sabatello",
+      "winnerName": "Danny Sabatello"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (146 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-140868-chihiro-suzuki",
+     "aName": "Chihiro Suzuki",
+     "b": "tap-239502-ya-man",
+     "bName": "Ren Sugiyama",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-140868-chihiro-suzuki",
+      "winnerName": "Chihiro Suzuki"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (157 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-shinya-aoki-tobikan-judan",
+     "aName": "Shinya Aoki",
+     "b": "tap-469558-taisei-sakuraba-saku-jr",
+     "bName": "Taisei Sakuraba",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-shinya-aoki-tobikan-judan",
+      "winnerName": "Shinya Aoki"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-271208-tsuyoshi-sudario-takanofuji-sanzo",
+     "aName": "Tsuyoshi Sudario",
+     "b": "tap-456414-ed-polo-king",
+     "bName": "King Edokpolo",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Ground & Pound",
+      "round": 1,
+      "time": "4:14",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-271208-tsuyoshi-sudario-takanofuji-sanzo",
+      "winnerName": "Tsuyoshi Sudario"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (108 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-250331-saori-oshima",
+     "aName": "Saori Oshima",
+     "b": "tap-363577-natasha-kuziutina-kuzya",
+     "bName": "Natasha Kuziutina",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-363577-natasha-kuziutina-kuzya",
+      "winnerName": "Natasha Kuziutina"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Kleber Koike",
+     "bName": "Hyuma Yasui",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches & Elbows From Mount",
+      "round": 3,
+      "time": "4:38",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Kleber Koike"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Vugar Karamov",
+     "bName": "Shunki Mitsui",
+     "result": {
+      "outcome": "nc",
+      "winner": null,
+      "method": "No contest",
+      "detail": "Overturned",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (126 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "José Torres",
+     "bName": "Enzo Massami Iamazato",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punches (Standing TKO)",
+      "round": 1,
+      "time": "0:42",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Enzo Massami Iamazato"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (126 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-160832-hiroya",
+     "aName": "Hiroya Kondo",
+     "b": "tap-380730-jo-hiramoto",
+     "bName": "Joe Hiramoto",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 3,
+      "time": "1:14",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-160832-hiroya",
+      "winnerName": "Hiroya Kondo"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (130 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-310670-daichi-tomizawa",
+     "aName": "Daichi Tomizawa",
+     "b": "tap-574254-ryo-kawabata",
+     "bName": "Ryo Kawabata",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-574254-ryo-kawabata",
+      "winnerName": "Ryo Kawabata"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (126 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-94539-yutaro-muramoto",
+     "aName": "Yutaro Muramoto",
+     "b": "tap-118972-erson-yamamoto",
+     "bName": "Erson Yamamoto",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches (Standing TKO)",
+      "round": 2,
+      "time": "1:09",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-94539-yutaro-muramoto",
+      "winnerName": "Yutaro Muramoto"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (126 lb)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-461740-kyohei-takagi",
+     "aName": "Kyohei Takagi",
+     "b": "tap-215294-tatsuki-shinozuka",
+     "bName": "Tatsuki Shinotsuka",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-461740-kyohei-takagi",
+      "winnerName": "Kyohei Takagi"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Bantamweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Genji Umeno",
+     "bName": "Ryotaro Ihara",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Ryotaro Ihara"
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Catchweight (134 lb)",
+     "rounds": 2,
+     "discipline": "MMA",
+     "a": "tap-593462-akira-christian-matsuo",
+     "aName": "Christian Akira Matsuo",
+     "b": "tap-528652-sora-kaneko",
+     "bName": "Sora Kaneko",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 2,
+      "of": 2,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerId": "tap-528652-sora-kaneko",
+      "winnerName": "Sora Kaneko"
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Masashi Inada",
+     "bName": "Kosuke Kindaichi",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Punches From Scarf Hold",
+      "round": 1,
+      "time": "0:44",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Masashi Inada"
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Alan Yamaniha",
+     "bName": "Arihito Yamamoto",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 2,
+      "time": "1:08",
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Alan Yamaniha"
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Soru Hamaguchi",
+     "bName": "Daisuke Kobayashi",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "of": 3,
+      "source": "Tapology event results (official RIZIN card page lists the bouts but not results)",
+      "winnerName": "Soru Hamaguchi"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-31",
+   "resultCount": 18,
+   "cancelledBouts": [
+    {
+     "a": null,
+     "aName": "Luiz Gustavo",
+     "b": null,
+     "bName": "Mikuru Asakura"
+    }
+   ]
+  },
+  {
+   "name": "OKTAGON 100: Jotko vs. Muradov",
+   "promotion": "OKTAGON",
+   "date": "2026-12-29",
+   "startUTC": "2026-12-29T17:00:00Z",
+   "times": [
+    {
+     "label": "Event start (official; no separate main-card time published)",
+     "startUTC": "2026-12-29T17:00:00Z"
+    }
+   ],
+   "venue": "O2 Arena, Prague, Czech Republic",
+   "broadcasters": {
+    "US": "OKTAGON.TV (PPV)",
+    "UK": "OKTAGON.TV (PPV)",
+    "CA": "OKTAGON.TV (PPV)",
+    "AU": "OKTAGON.TV (PPV)",
+    "IE": "OKTAGON.TV (PPV)",
+    "IN": "OKTAGON.TV (PPV)",
+    "DE": "RTL+",
+    "BR": "OKTAGON.TV (PPV)"
+   },
+   "sources": [
+    "https://www.tapology.com/fightcenter/events/146639-oktagon-100",
+    "https://blogs.rdxsports.com/oktagon-mma-strikes-multi-year-deal-with-rtl-in-germany/",
+    "https://plus.rtl.de/rtlplus-root/oktagon-mma-main-root-service-f_19",
+    "https://oktagonmma.com/en/events/oktagon-100-prague/",
+    "https://oktagonmma.com/en/my-first-ppv/",
+    "https://oktagonmma.com/en/events/oktagon-100-prague/"
+   ],
+   "notes": "Start 17:00 local per the official event page. Official: PPV live stream on OKTAGON.TV worldwide (not geo-blocked), except Germany/Austria/Switzerland (RTL+, exclusive DACH deal) and Poland (TVP Sport). Results 2026-12-31 from the official OKTAGON 100 event page (winners, method, round and time), with method detail from Tapology: 11/11 bouts. Makhmud Muradov beat Krzysztof Jotko by unanimous decision (R5 5:00) to win the middleweight title; Tomasz Narkun beat Karlos Vémola by TKO (punches from crucifix, R1 2:50); Vladimír Lengál beat Josef Hála by KO (spinning back elbow, R3 2:19) for the stand-and-bang welterweight title; Ivan Buchinger submitted Gökhan Aksu (rear-naked choke, R2 4:06) for the interim lightweight title. Cancelled: Marek Mazuch vs. Robin Fošum (Fošum injury), Marc Doussis vs. Paweł Biernat (Doussis food poisoning; Biernat then fought Valdrin Istrefi), Michael Obodozie vs. Václav Žemla (Obodozie injury; Žemla then fought Simon Seiler).",
+   "odds": {
+    "source": "BestFightOdds",
+    "url": "https://www.bestfightodds.com/events/oktagon-4495",
+    "asOf": "2026-12-29 14:17 UTC",
+    "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
+   },
+   "id": "oktagon-100-jotko-vs-muradov",
+   "tapology": "https://www.tapology.com/fightcenter/events/146639-oktagon-100",
+   "bouts": [
+    {
+     "segment": "Main card",
+     "weightClass": "Middleweight",
+     "rounds": 5,
+     "title": "OKMMA Middleweight Championship",
+     "discipline": "MMA",
+     "a": "tap-26236-krzysztof-jotko",
+     "aName": "Krzysztof Jotko",
+     "b": "tap-34702-makhmud-muradov",
+     "bName": "Makhmud Muradov",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 5,
+      "time": "5:00",
+      "of": 5,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-34702-makhmud-muradov",
+      "winnerName": "Makhmud Muradov"
+     },
+     "odds": {
+      "a": 120,
+      "b": -165,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-karlos-vemola-the-terminator",
+     "aName": "Karlos Vémola",
+     "b": "tap-18008-tomasz-narkun-giraffe",
+     "bName": "Tomasz Narkun",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Punches From Crucifix",
+      "round": 1,
+      "time": "2:50",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-18008-tomasz-narkun-giraffe",
+      "winnerName": "Tomasz Narkun"
+     },
+     "odds": {
+      "a": -172,
+      "b": 126,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "165 lb",
+     "rounds": 5,
+     "title": "Stand And Bang 75kg Championship",
+     "discipline": "Boxing",
+     "a": "tap-305714-vladimir-lengal-vlado",
+     "aName": "Vladimír Lengál",
+     "b": "tap-267974-josef-hala",
+     "bName": "Josef Hála",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "KO/TKO",
+      "detail": "Spinning Back Elbow",
+      "round": 3,
+      "time": "2:19",
+      "of": 5,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-305714-vladimir-lengal-vlado",
+      "winnerName": "Vladimír Lengál"
+     },
+     "odds": {
+      "a": 250,
+      "b": -400,
+      "books": 1
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Light Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "a": "tap-78189-will-fleury",
+     "aName": "Will Fleury",
+     "b": "tap-130016-daniel-kvor",
+     "bName": "Daniel Škvor",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 1,
+      "time": "4:02",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-78189-will-fleury",
+      "winnerName": "Will Fleury"
+     },
+     "odds": {
+      "a": -426,
+      "b": 273,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Main card",
+     "rounds": 3,
+     "discipline": "Boxing",
+     "a": "tap-attila-vegh-pumukli",
+     "aName": "Attila Végh",
+     "b": "tap-21203-luke-barnatt-the-bigslow",
+     "bName": "Luke Barnatt",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-attila-vegh-pumukli",
+      "winnerName": "Attila Végh"
+     },
+     "odds": {
+      "a": -200,
+      "b": 150,
+      "books": 1
+     }
+    },
+    {
+     "segment": "Main card",
+     "weightClass": "Heavyweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Valdrin Istrefi",
+     "bName": "Paweł Biernat",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerName": "Valdrin Istrefi"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Lightweight",
+     "rounds": 5,
+     "title": "OKTAGON Interim Lightweight Championship",
+     "discipline": "MMA",
+     "a": "tap-4084-ivan-buchinger-buki",
+     "aName": "Ivan Buchinger",
+     "b": "tap-104264-gkhan-asku",
+     "bName": "Gökhan Aksu",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Rear Naked Choke",
+      "round": 2,
+      "time": "4:06",
+      "of": 5,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerId": "tap-4084-ivan-buchinger-buki",
+      "winnerName": "Ivan Buchinger"
+     },
+     "odds": {
+      "a": -161,
+      "b": 117,
+      "books": 2
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Catchweight (68.5 kg)",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Marco Novák",
+     "bName": "Firas Daud",
+     "result": {
+      "outcome": "win",
+      "winner": "b",
+      "method": "KO/TKO",
+      "detail": "Straight Right",
+      "round": 1,
+      "time": "2:21",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerName": "Firas Daud"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Middleweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Robin Chaloupka",
+     "bName": "Jan Holzer",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerName": "Robin Chaloupka"
+     },
+     "b": "tap-539975-jan-holzer"
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Featherweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Jana Lamačová",
+     "bName": "Eva Erdélyiová",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Decision",
+      "detail": "Unanimous",
+      "round": 3,
+      "time": "3:00",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerName": "Jana Lamačová"
+     }
+    },
+    {
+     "segment": "Prelims",
+     "weightClass": "Welterweight",
+     "rounds": 3,
+     "discipline": "MMA",
+     "aName": "Václav Žemla",
+     "bName": "Simon Seiler",
+     "result": {
+      "outcome": "win",
+      "winner": "a",
+      "method": "Submission",
+      "detail": "Guillotine Choke",
+      "round": 2,
+      "time": "0:27",
+      "of": 3,
+      "source": "oktagonmma.com official results; method detail from Tapology",
+      "winnerName": "Václav Žemla"
+     }
+    }
+   ],
+   "resultsChecked": "2026-12-31",
+   "resultCount": 11,
+   "cancelledBouts": [
+    {
+     "a": "tap-160041-marek-mazuch",
+     "aName": "Marek Mazuch",
+     "b": "tap-254816-robin-fosum",
+     "bName": "Robin Fošum"
+    },
+    {
+     "a": "tap-176334-marc-doussis",
+     "aName": "Marc Doussis",
+     "b": null,
+     "bName": "Paweł Biernat"
+    },
+    {
+     "a": null,
+     "aName": "Michael Obodozie",
+     "b": null,
+     "bName": "Václav Žemla"
+    }
+   ]
+  },
   {
    "name": "PFL Lyon: Lapilus vs. McKee",
    "promotion": "PFL",

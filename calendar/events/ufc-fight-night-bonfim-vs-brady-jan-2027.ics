@@ -10,8 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady-jan-2027@getcagetime.com
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
@@ -22,10 +22,11 @@ DESCRIPTION:TIMES\nPrelims: Sat Jan 23 5:00 PM EST (22:00 UTC)\nMain card:
  / TVA Sports\nAustralia: Paramount+\nIreland: TNT Sports\nIndia: Sony TEN 
  2\nGermany: DAZN\nBrazil: Paramount+\n\nFIGHT CARD\n— Main card —\nGab
  riel Bonfim vs. Sean Brady (Welterweight)\nPat Sabatini vs. Vinicius Olive
- ira (Featherweight)\nYadier del Valle vs. Ezra Elliott (Featherweight)\n\n
- Event page: https://getcagetime.com/events/ufc-fight-night-bonfim-vs-brady
- -jan-2027/\nTimes and broadcasters can change\; check the event page. From
-  CageTime (getcagetime.com).
+ ira (Featherweight)\nCurtis Blaydes vs. Tyrell Fortune (Heavyweight)\nYadi
+ er del Valle vs. Ezra Elliott (Featherweight)\n\nEvent page: https://getca
+ getime.com/events/ufc-fight-night-bonfim-vs-brady-jan-2027/\nTimes and bro
+ adcasters can change\; check the event page. From CageTime (getcagetime.co
+ m).
 URL:https://getcagetime.com/events/ufc-fight-night-bonfim-vs-brady-jan-2027
  /
 CATEGORIES:UFC,MMA

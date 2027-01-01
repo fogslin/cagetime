@@ -487,7 +487,7 @@
    "notes": "Bare-knuckle. 9:00 PM ET start per BKFC.com event page (matches Tapology); may be the free-fight start. Broadcasters TBA until BKFC publishes a broadcast notice (event page links BKFC+). BKFC.com currently lists 8 bouts; Stephen Townsel vs. Brady Meister and Gustavo Balart vs. Justyn Martinez (from Tapology) are not on BKFC.com's list. Dec 21: BKFC.com renamed the event \"BKFC 98 AT SEA STEWART vs DURAN\" (was \"BKFSEA BRUISE CRUISE STEWART vs DURAN\"); card, date and 9:00 PM ET start unchanged.",
    "card": {
     "status": "announced",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "sources": [
      "https://www.bkfc.com/events/bkfsea-bruise-cruise",
      "https://www.tapology.com/fightcenter/events/149588-bkfsea-bruise-cruise-stewart-vs-duran"
@@ -506,6 +506,16 @@
      },
      {
       "segment": "Main card",
+      "weightClass": "Cruiserweight",
+      "discipline": "Bare-knuckle",
+      "title": "Co-Main event",
+      "a": "tap-143181-josh-dyer",
+      "aName": "Josh Dyer",
+      "b": null,
+      "bName": "David Simpson"
+     },
+     {
+      "segment": "Main card",
       "discipline": "Bare-knuckle",
       "a": "tap-252132-nathan-rivera",
       "aName": "Nathan Rivera",
@@ -515,12 +525,12 @@
      },
      {
       "segment": "Main card",
+      "weightClass": "Welterweight",
       "discipline": "Bare-knuckle",
-      "a": "tap-428624-julio-perez",
-      "aName": "Julio Perez Rodriguez",
-      "b": "tap-104519-gabriel-mota",
-      "bName": "Gabriel Mota",
-      "weightClass": "Ironweight"
+      "a": "tap-240803-josh-kuhne",
+      "aName": "Josh Kuhne",
+      "b": null,
+      "bName": "Cameron VanCamp"
      },
      {
       "segment": "Main card",
@@ -533,12 +543,12 @@
      },
      {
       "segment": "Main card",
+      "weightClass": "Featherweight",
       "discipline": "Bare-knuckle",
       "a": null,
-      "aName": "Famez",
-      "b": null,
-      "bName": "Josh Marer",
-      "weightClass": "Lightweight"
+      "aName": "Robert Armas",
+      "b": "tap-253781-nicholas-saragosa",
+      "bName": "Nicholas Saragosa"
      },
      {
       "segment": "Main card",
@@ -553,32 +563,13 @@
       "segment": "Main card",
       "discipline": "Bare-knuckle",
       "a": null,
-      "aName": "Cole Ferrell",
+      "aName": "Famez",
       "b": null,
-      "bName": "Robert Armas",
-      "weightClass": "Featherweight"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Cruiserweight",
-      "discipline": "Bare-knuckle",
-      "title": "Co-Main event",
-      "a": "tap-143181-josh-dyer",
-      "aName": "Josh Dyer",
-      "b": null,
-      "bName": "David Simpson"
-     },
-     {
-      "segment": "Main card",
-      "weightClass": "Welterweight",
-      "discipline": "Bare-knuckle",
-      "a": "tap-240803-josh-kuhne",
-      "aName": "Josh Kuhne",
-      "b": null,
-      "bName": "Cameron VanCamp"
+      "bName": "Josh Marer",
+      "weightClass": "Lightweight"
      }
     ],
-    "note": "Records shown are professional MMA records (Tapology); bare-knuckle records are not included. Dec 31: BKFC.com no longer lists George Thorpe vs. Josh Kuhne, and now lists 9 bouts in this order: Stewart vs. Duran 2 (featherweight championship), Rivera vs. Meneses (featherweight), Perez vs. Mota (ironweight), Figueroa vs. Whitehead (featherweight), Famez vs. Marer (lightweight), Gambino vs. Denning (featherweight), Ferrell vs. Armas (featherweight), Dyer vs. Simpson (cruiserweight, co-main), Kuhne vs. VanCamp (welterweight). David Simpson and Cameron VanCamp have no CageTime profile yet, so their names are not linked. Mick Whitehead, Famez, Josh Marer, Cole Ferrell and Robert Armas also have no CageTime profile yet."
+    "note": "Records shown are professional MMA records (Tapology); bare-knuckle records are not included. Jan 1: BKFC.com no longer lists Julio Perez Rodriguez vs. Gabriel Mota or Cole Ferrell vs. Robert Armas, and now lists Robert Armas vs. Nicholas Saragosa (featherweight). BKFC.com now lists 8 bouts in this order: Stewart vs. Duran 2 (featherweight championship), Dyer vs. Simpson (cruiserweight, co-main), Rivera vs. Meneses (featherweight), Kuhne vs. VanCamp (welterweight), Figueroa vs. Whitehead (featherweight), Armas vs. Saragosa (featherweight), Gambino vs. Denning (featherweight), Famez vs. Marer (lightweight). David Simpson and Cameron VanCamp have no CageTime profile yet, so their names are not linked. Mick Whitehead, Famez, Josh Marer and Robert Armas also have no CageTime profile yet."
    },
    "id": "bkfsea-bruise-cruise-stewart-vs-duran-2",
    "times": [
@@ -864,7 +855,7 @@
       "bName": "Michael Morales",
       "odds": {
        "a": -182,
-       "b": 145,
+       "b": 142,
        "books": 5
       }
      }
@@ -888,7 +879,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/future-events-197",
-    "asOf": "2026-12-29 14:17 UTC",
+    "asOf": "2027-01-01 14:20 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
@@ -981,7 +972,7 @@
       "bName": "Benoit Saint Denis",
       "odds": {
        "a": -345,
-       "b": 250,
+       "b": 255,
        "books": 5
       }
      },
@@ -1006,7 +997,7 @@
    "odds": {
     "source": "BestFightOdds",
     "url": "https://www.bestfightodds.com/events/ufc-sydney-4436",
-    "asOf": "2026-12-29 14:17 UTC",
+    "asOf": "2027-01-01 14:20 UTC",
     "method": "consensus = median implied probability across the sportsbooks BestFightOdds listed for each fighter"
    }
   },
